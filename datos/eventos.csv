@@ -19434,3 +19434,155 @@ partido,jornada,fecha,equipo,lado,jugador,slug,posicion,evento,cantidad,v
 22547,13,2026-11-23 21:00,Elche,visitante,Martim Neto,martim-neto,Mediocampista,min,24.0,5
 22547,13,2026-11-23 21:00,Elche,visitante,Padilla,alvaro-padilla,Mediocampista,titular,0.0,5
 22547,13,2026-11-23 21:00,Elche,visitante,Ponce,ezequiel-ponce,Delantero,titular,0.0,5
+22557,14,2026-11-27 21:00,Levante,local,Ryan,mat-ryan,Portero,titular,1.0,5
+22557,14,2026-11-27 21:00,Levante,local,Ryan,mat-ryan,Portero,nota_cronista,5.0,5
+22557,14,2026-11-27 21:00,Levante,local,Ryan,mat-ryan,Portero,nota_sofascore,6.9,5
+22557,14,2026-11-27 21:00,Levante,local,Ryan,mat-ryan,Portero,min,90.0,5
+22557,14,2026-11-27 21:00,Levante,local,Mandi,aissa-mandi,Defensa,titular,1.0,5
+22557,14,2026-11-27 21:00,Levante,local,Mandi,aissa-mandi,Defensa,nota_cronista,4.0,5
+22557,14,2026-11-27 21:00,Levante,local,Mandi,aissa-mandi,Defensa,nota_sofascore,6.2,5
+22557,14,2026-11-27 21:00,Levante,local,Mandi,aissa-mandi,Defensa,min,90.0,5
+22557,14,2026-11-27 21:00,Levante,local,De la Fuente,adrian-de-la-fuente,Defensa,titular,1.0,5
+22557,14,2026-11-27 21:00,Levante,local,De la Fuente,adrian-de-la-fuente,Defensa,nota_cronista,5.0,5
+22557,14,2026-11-27 21:00,Levante,local,De la Fuente,adrian-de-la-fuente,Defensa,nota_sofascore,6.7,5
+22557,14,2026-11-27 21:00,Levante,local,De la Fuente,adrian-de-la-fuente,Defensa,min,90.0,5
+22557,14,2026-11-27 21:00,Levante,local,Víctor García,victor-garcia-1,Mediocampista,titular,1.0,5
+22557,14,2026-11-27 21:00,Levante,local,Víctor García,victor-garcia-1,Mediocampista,nota_cronista,6.0,5
+22557,14,2026-11-27 21:00,Levante,local,Víctor García,victor-garcia-1,Mediocampista,nota_sofascore,6.4,5
+22557,14,2026-11-27 21:00,Levante,local,Víctor García,victor-garcia-1,Mediocampista,min,75.0,5
+22557,14,2026-11-27 21:00,Levante,local,Nacho Pérez,nacho-perez-1,Defensa,titular,1.0,5
+22557,14,2026-11-27 21:00,Levante,local,Nacho Pérez,nacho-perez-1,Defensa,nota_cronista,6.0,5
+22557,14,2026-11-27 21:00,Levante,local,Nacho Pérez,nacho-perez-1,Defensa,nota_sofascore,6.8,5
+22557,14,2026-11-27 21:00,Levante,local,Nacho Pérez,nacho-perez-1,Defensa,min,90.0,5
+22557,14,2026-11-27 21:00,Levante,local,Marc Santos,marc-santos,Defensa,titular,1.0,5
+22557,14,2026-11-27 21:00,Levante,local,Marc Santos,marc-santos,Defensa,nota_cronista,7.0,5
+22557,14,2026-11-27 21:00,Levante,local,Marc Santos,marc-santos,Defensa,nota_sofascore,7.0,5
+22557,14,2026-11-27 21:00,Levante,local,Marc Santos,marc-santos,Defensa,min,90.0,5
+22557,14,2026-11-27 21:00,Levante,local,Oriol Rey,oriol-rey,Mediocampista,titular,1.0,5
+22557,14,2026-11-27 21:00,Levante,local,Oriol Rey,oriol-rey,Mediocampista,nota_cronista,6.0,5
+22557,14,2026-11-27 21:00,Levante,local,Oriol Rey,oriol-rey,Mediocampista,nota_sofascore,6.9,5
+22557,14,2026-11-27 21:00,Levante,local,Oriol Rey,oriol-rey,Mediocampista,min,50.0,5
+22557,14,2026-11-27 21:00,Levante,local,Oriol Rey,oriol-rey,Mediocampista,asis,1.0,5
+22557,14,2026-11-27 21:00,Levante,local,Olasagasti,jon-ander-olasagasti,Mediocampista,titular,1.0,5
+22557,14,2026-11-27 21:00,Levante,local,Olasagasti,jon-ander-olasagasti,Mediocampista,nota_cronista,7.0,5
+22557,14,2026-11-27 21:00,Levante,local,Olasagasti,jon-ander-olasagasti,Mediocampista,nota_sofascore,8.2,5
+22557,14,2026-11-27 21:00,Levante,local,Olasagasti,jon-ander-olasagasti,Mediocampista,min,90.0,5
+22557,14,2026-11-27 21:00,Levante,local,Olasagasti,jon-ander-olasagasti,Mediocampista,asis_sg,3.0,5
+22557,14,2026-11-27 21:00,Levante,local,Olasagasti,jon-ander-olasagasti,Mediocampista,amarillas,1.0,5
+22557,14,2026-11-27 21:00,Levante,local,Requena,dani-requena,Mediocampista,titular,1.0,5
+22557,14,2026-11-27 21:00,Levante,local,Requena,dani-requena,Mediocampista,nota_cronista,7.0,5
+22557,14,2026-11-27 21:00,Levante,local,Requena,dani-requena,Mediocampista,nota_sofascore,6.9,5
+22557,14,2026-11-27 21:00,Levante,local,Requena,dani-requena,Mediocampista,min,88.0,5
+22557,14,2026-11-27 21:00,Levante,local,Requena,dani-requena,Mediocampista,amarillas,1.0,5
+22557,14,2026-11-27 21:00,Levante,local,Thiago,thiago-fernandez,Mediocampista,titular,1.0,5
+22557,14,2026-11-27 21:00,Levante,local,Thiago,thiago-fernandez,Mediocampista,nota_cronista,6.0,5
+22557,14,2026-11-27 21:00,Levante,local,Thiago,thiago-fernandez,Mediocampista,nota_sofascore,6.7,5
+22557,14,2026-11-27 21:00,Levante,local,Thiago,thiago-fernandez,Mediocampista,min,90.0,5
+22557,14,2026-11-27 21:00,Levante,local,Iván Romero,ivan-romero,Delantero,titular,1.0,5
+22557,14,2026-11-27 21:00,Levante,local,Iván Romero,ivan-romero,Delantero,nota_cronista,7.0,5
+22557,14,2026-11-27 21:00,Levante,local,Iván Romero,ivan-romero,Delantero,nota_sofascore,7.5,5
+22557,14,2026-11-27 21:00,Levante,local,Iván Romero,ivan-romero,Delantero,min,75.0,5
+22557,14,2026-11-27 21:00,Levante,local,Iván Romero,ivan-romero,Delantero,goles,1.0,5
+22557,14,2026-11-27 21:00,Levante,local,Primo,alejandro-primo,Portero,titular,0.0,5
+22557,14,2026-11-27 21:00,Levante,local,Cuñat Campos,pablo-campos,Portero,titular,0.0,5
+22557,14,2026-11-27 21:00,Levante,local,Jorge Cabello,jorge-cabello,Defensa,titular,0.0,5
+22557,14,2026-11-27 21:00,Levante,local,Ndukwe,ifeanyi-ndukwe,Defensa,titular,0.0,5
+22557,14,2026-11-27 21:00,Levante,local,Sotelo,hugo-sotelo,Mediocampista,titular,0.0,5
+22557,14,2026-11-27 21:00,Levante,local,Cortés,paco-cortes,Mediocampista,titular,0.0,5
+22557,14,2026-11-27 21:00,Levante,local,Tape,axel-tape,Mediocampista,titular,0.0,5
+22557,14,2026-11-27 21:00,Levante,local,Bardeli,enzo-bardelli,Mediocampista,titular,0.0,5
+22557,14,2026-11-27 21:00,Levante,local,Bardeli,enzo-bardelli,Mediocampista,nota_cronista,4.0,5
+22557,14,2026-11-27 21:00,Levante,local,Bardeli,enzo-bardelli,Mediocampista,nota_sofascore,6.4,5
+22557,14,2026-11-27 21:00,Levante,local,Bardeli,enzo-bardelli,Mediocampista,min,40.0,5
+22557,14,2026-11-27 21:00,Levante,local,Usedo,manel-usedo,Mediocampista,titular,0.0,5
+22557,14,2026-11-27 21:00,Levante,local,Brugui,roger-brugue,Mediocampista,titular,0.0,5
+22557,14,2026-11-27 21:00,Levante,local,Brugui,roger-brugue,Mediocampista,nota_cronista,5.0,5
+22557,14,2026-11-27 21:00,Levante,local,Brugui,roger-brugue,Mediocampista,nota_sofascore,6.5,5
+22557,14,2026-11-27 21:00,Levante,local,Brugui,roger-brugue,Mediocampista,min,15.0,5
+22557,14,2026-11-27 21:00,Levante,local,Etta Eyong,etta-eyong,Delantero,titular,0.0,5
+22557,14,2026-11-27 21:00,Levante,local,Etta Eyong,etta-eyong,Delantero,nota_cronista,4.0,5
+22557,14,2026-11-27 21:00,Levante,local,Etta Eyong,etta-eyong,Delantero,nota_sofascore,6.5,5
+22557,14,2026-11-27 21:00,Levante,local,Etta Eyong,etta-eyong,Delantero,min,15.0,5
+22557,14,2026-11-27 21:00,Levante,local,Musuayi,yanis-musuayi,Delantero,titular,0.0,5
+22557,14,2026-11-27 21:00,Levante,local,Musuayi,yanis-musuayi,Delantero,nota_sofascore,6.4,5
+22557,14,2026-11-27 21:00,Levante,local,Musuayi,yanis-musuayi,Delantero,min,2.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Agirrezabala,julen-agirrezabala,Portero,titular,1.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Agirrezabala,julen-agirrezabala,Portero,nota_cronista,8.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Agirrezabala,julen-agirrezabala,Portero,nota_sofascore,7.2,5
+22557,14,2026-11-27 21:00,Racing,visitante,Agirrezabala,julen-agirrezabala,Portero,min,90.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Pablo Ramón,pablo-ramon,Defensa,titular,1.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Pablo Ramón,pablo-ramon,Defensa,nota_cronista,7.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Pablo Ramón,pablo-ramon,Defensa,nota_sofascore,6.9,5
+22557,14,2026-11-27 21:00,Racing,visitante,Pablo Ramón,pablo-ramon,Defensa,min,90.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Belocian,jeanul-belocian,Defensa,titular,1.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Belocian,jeanul-belocian,Defensa,nota_cronista,7.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Belocian,jeanul-belocian,Defensa,nota_sofascore,7.3,5
+22557,14,2026-11-27 21:00,Racing,visitante,Belocian,jeanul-belocian,Defensa,min,90.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Salinas,jorge-salinas,Defensa,titular,1.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Salinas,jorge-salinas,Defensa,nota_cronista,7.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Salinas,jorge-salinas,Defensa,nota_sofascore,6.9,5
+22557,14,2026-11-27 21:00,Racing,visitante,Salinas,jorge-salinas,Defensa,min,90.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Salinas,jorge-salinas,Defensa,asis,1.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Pedro Felipe,pedro-felipe,Defensa,titular,1.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Pedro Felipe,pedro-felipe,Defensa,nota_cronista,6.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Pedro Felipe,pedro-felipe,Defensa,nota_sofascore,6.4,5
+22557,14,2026-11-27 21:00,Racing,visitante,Pedro Felipe,pedro-felipe,Defensa,min,61.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Pedro Felipe,pedro-felipe,Defensa,amarillas,1.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Canales,sergio-canales,Mediocampista,titular,1.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Canales,sergio-canales,Mediocampista,nota_cronista,6.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Canales,sergio-canales,Mediocampista,nota_sofascore,6.8,5
+22557,14,2026-11-27 21:00,Racing,visitante,Canales,sergio-canales,Mediocampista,min,61.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Iñigo Vicente,inigo-vicente,Mediocampista,titular,1.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Iñigo Vicente,inigo-vicente,Mediocampista,nota_cronista,7.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Iñigo Vicente,inigo-vicente,Mediocampista,nota_sofascore,7.8,5
+22557,14,2026-11-27 21:00,Racing,visitante,Iñigo Vicente,inigo-vicente,Mediocampista,min,90.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Iñigo Vicente,inigo-vicente,Mediocampista,asis,1.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Iñigo Vicente,inigo-vicente,Mediocampista,asis_sg,1.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Iván Martín,ivan-martin,Mediocampista,titular,1.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Iván Martín,ivan-martin,Mediocampista,nota_cronista,6.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Iván Martín,ivan-martin,Mediocampista,nota_sofascore,7.1,5
+22557,14,2026-11-27 21:00,Racing,visitante,Iván Martín,ivan-martin,Mediocampista,min,90.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Prati,matteo-prati,Mediocampista,titular,1.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Prati,matteo-prati,Mediocampista,nota_cronista,6.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Prati,matteo-prati,Mediocampista,nota_sofascore,6.4,5
+22557,14,2026-11-27 21:00,Racing,visitante,Prati,matteo-prati,Mediocampista,min,61.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Luque,iker-luque,Mediocampista,titular,1.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Luque,iker-luque,Mediocampista,nota_cronista,6.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Luque,iker-luque,Mediocampista,nota_sofascore,6.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Luque,iker-luque,Mediocampista,min,79.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Luque,iker-luque,Mediocampista,amarillas,1.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Zabiri,yassir-zabiri,Delantero,titular,1.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Zabiri,yassir-zabiri,Delantero,nota_cronista,9.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Zabiri,yassir-zabiri,Delantero,nota_sofascore,7.2,5
+22557,14,2026-11-27 21:00,Racing,visitante,Zabiri,yassir-zabiri,Delantero,min,89.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Zabiri,yassir-zabiri,Delantero,goles,1.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Zabiri,yassir-zabiri,Delantero,tiros,4.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Eriksson,simon-eriksson,Portero,titular,0.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Aarón,aaron-martin,Defensa,titular,0.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Hernando,manu-hernando,Defensa,titular,0.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Facu González,facundo-gonzalez,Defensa,titular,0.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Sainz-Maza,nigo-sainz-maza,Mediocampista,titular,0.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Almeida,andre-almeida-1,Mediocampista,titular,0.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Almeida,andre-almeida-1,Mediocampista,nota_cronista,6.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Almeida,andre-almeida-1,Mediocampista,nota_sofascore,7.1,5
+22557,14,2026-11-27 21:00,Racing,visitante,Almeida,andre-almeida-1,Mediocampista,min,29.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Almeida,andre-almeida-1,Mediocampista,asis,1.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Almeida,andre-almeida-1,Mediocampista,asis_sg,1.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Vallecillo,andres-vallecillo,Mediocampista,titular,0.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Vallecillo,andres-vallecillo,Mediocampista,min,1.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Castellanos,jorge-castellanos,Mediocampista,titular,0.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Hugo Pérez,hugo-perez-2,Mediocampista,titular,0.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Hugo Pérez,hugo-perez-2,Mediocampista,nota_sofascore,6.7,5
+22557,14,2026-11-27 21:00,Racing,visitante,Hugo Pérez,hugo-perez-2,Mediocampista,min,29.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Villalibre,asier-villalibre,Delantero,titular,0.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Villalibre,asier-villalibre,Delantero,nota_cronista,7.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Villalibre,asier-villalibre,Delantero,nota_sofascore,6.6,5
+22557,14,2026-11-27 21:00,Racing,visitante,Villalibre,asier-villalibre,Delantero,min,11.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Arana,juan-carlos-arana,Delantero,titular,0.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Pablo García,pablo-garcia-1,Delantero,titular,0.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Pablo García,pablo-garcia-1,Delantero,nota_cronista,10.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Pablo García,pablo-garcia-1,Delantero,nota_sofascore,8.8,5
+22557,14,2026-11-27 21:00,Racing,visitante,Pablo García,pablo-garcia-1,Delantero,min,29.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Pablo García,pablo-garcia-1,Delantero,goles,2.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Pablo García,pablo-garcia-1,Delantero,tiros,2.0,5
+22557,14,2026-11-27 21:00,Racing,visitante,Guliashvili,giorgi-guliashvili,Delantero,titular,0.0,5

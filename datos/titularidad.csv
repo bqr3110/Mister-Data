@@ -1,6 +1,6 @@
 jugador,equipo,jornada,probabilidad,capturado
 Aaron Ndive Mayol Mayol,Valencia,14,40,2026-11-28
-Aarón Martín Aarón,Racing,14,10,2026-11-28
+Aarón Martín Aarón,Racing,15,10,2026-11-28
 Abde Ezzalzouli Abde,Betis,14,60,2026-11-28
 Abde Rebbach Rebbach,Alavés,14,50,2026-11-28
 Abdel Abqar Abqar,Getafe,14,10,2026-11-28
@@ -14,10 +14,10 @@ Adrià Altimira Altimira,Deportivo,14,70,2026-11-28
 Adrià Pedrosa Pedrosa,Rayo,14,70,2026-11-28
 Adrián Niño Niño,Málaga,14,70,2026-11-28
 Adrián Rodríguez Adrián,Alavés,14,5,2026-11-28
-Adrián de la Fuente De la Fuente,Levante,14,70,2026-11-28
+Adrián de la Fuente De la Fuente,Levante,15,70,2026-11-28
 Aihen Muñoz Aihen,Real Sociedad,14,20,2026-11-28
 Aimar Oroz Oroz,Osasuna,14,70,2026-11-28
-Aissa Mandi Mandi,Levante,14,60,2026-11-28
+Aissa Mandi Mandi,Levante,15,70,2026-11-28
 Aitor Fernández Aitor,Osasuna,14,0,2026-11-28
 Aitor Mañas Aitor Mañas,Alavés,14,10,2026-11-28
 Aitor Paredes Paredes,Athletic,14,50,2026-11-28
@@ -28,7 +28,7 @@ Aleix Febas Febas,Celta,14,60,2026-11-28
 Alejandro Balde Balde,Barcelona,14,10,2026-11-28
 Alejandro Catena Catena,Osasuna,14,0,2026-11-28
 Alejandro Iturbe Iturbe,Elche,14,10,2026-11-28
-Alejandro Primo Primo,Levante,14,0,2026-11-28
+Alejandro Primo Primo,Levante,15,0,2026-11-28
 Alejandro Rego Rego,Athletic,14,20,2026-11-28
 Alejandro Santiago Álex Santiago,Espanyol,14,70,2026-11-28
 Alemão Alemão,Rayo,14,20,2026-11-28
@@ -47,11 +47,11 @@ Andoni Gorosabel Gorosabel,Espanyol,14,10,2026-11-28
 Andreas Christensen A. Christensen,Barcelona,14,10,2026-11-28
 Andrei Ratiu Ratiu,Rayo,14,90,2026-11-28
 Andriy Lunin Lunin,Real Madrid,14,5,2026-11-28
-André Almeida Almeida,Racing,14,30,2026-11-28
+André Almeida Almeida,Racing,15,40,2026-11-28
 Andrés Antañón Antañón,Celta,14,30,2026-11-28
 Andrés Castrín Castrín,Sevilla,14,50,2026-11-28
 Andrés García Andrés García,Getafe,14,70,2026-11-28
-Andrés Martín Andrés Martín,Racing,14,0,2026-11-28
+Andrés Martín Andrés Martín,Racing,15,0,2026-11-28
 Angel Recio Recio,Málaga,14,70,2026-11-28
 Angeliño Angeliño,Deportivo,14,20,2026-11-28
 Ante Budimir Budimir,Osasuna,14,95,2026-11-28
@@ -68,10 +68,10 @@ Arnaut Danjuma Danjuma,Valencia,14,50,2026-11-28
 Arouna Sangante Sangante,Sevilla,14,50,2026-11-28
 Arsen Zakharyan Zakharyan,Real Sociedad,14,20,2026-11-28
 Asier Osambela Osambela,Osasuna,14,30,2026-11-28
-Asier Villalibre Villalibre,Racing,14,10,2026-11-28
+Asier Villalibre Villalibre,Racing,15,10,2026-11-28
 Augusto Batalla Batalla,Rayo,14,0,2026-11-28
 Aurélien Tchouaméni Tchouaméni,Real Madrid,14,70,2026-11-28
-Axel Tape Tape,Levante,14,0,2026-11-28
+Axel Tape Tape,Levante,15,0,2026-11-28
 Aymeric Laporte Laporte,Athletic,14,80,2026-11-28
 Ayoze Pérez Ayoze,Villarreal,14,40,2026-11-28
 Bambo Diaby Bambo,Elche,14,0,2026-11-28
@@ -113,7 +113,7 @@ Dani Cárdenas Cárdenas,Rayo,14,10,2026-11-28
 Dani Lorenzo Lorenzo,Málaga,14,50,2026-11-28
 Dani Martínez Dani Martínez,Atlético,14,20,2026-11-28
 Dani Olmo Olmo,Barcelona,14,80,2026-11-28
-Dani Requena Requena,Levante,14,80,2026-11-28
+Dani Requena Requena,Levante,15,80,2026-11-28
 Dani Vivian Vivian,Athletic,14,0,2026-11-28
 Daniel Carvajal Carvajal,Getafe,14,30,2026-11-28
 Daniel Raba Raba,Valencia,14,50,2026-11-28
@@ -140,14 +140,15 @@ Emil Audero Audero,Rayo,14,90,2026-11-28
 Endrick Endrick,Real Madrid,14,0,2026-11-28
 Eneko Jauregi Jauregi,Málaga,14,0,2026-11-28
 Enes Ünal Enes Ünal,Getafe,14,90,2026-11-28
-Enzo Bardelli Bardeli,Levante,14,40,2026-11-28
+Enzo Bardelli Bardeli,Levante,15,50,2026-11-28
 Eric Garcia Eric Garcia,Barcelona,14,80,2026-11-28
 Ezequiel Ponce Ponce,Elche,14,10,2026-11-28
 Facundo Bernal Bernal,Betis,14,30,2026-11-28
 Facundo Buonanotte Buonanotte,Elche,14,30,2026-11-28
-Facundo González Facu González,Racing,14,30,2026-11-28
+Facundo González Facu González,Racing,15,30,2026-11-28
 Federico Redondo Redondo,Elche,14,70,2026-11-28
 Federico Valverde Valverde,Real Madrid,14,90,2026-11-28
+Ferland Mendy Mendy,Real Madrid,14,0,2026-11-28
 Fermín López Fermín,Barcelona,14,0,2026-11-28
 Fernando Calero Calero,Málaga,14,20,2026-11-28
 Fernando Niño Fer Niño,Elche,14,70,2026-11-28
@@ -171,7 +172,7 @@ Gerard Moreno Gerard,Villarreal,14,30,2026-11-28
 Germán Parreño,Deportivo,14,0,2026-11-28
 Germán Valera Valera,Elche,14,90,2026-11-28
 Giacomo Quagliata Quagliata,Deportivo,14,80,2026-11-28
-Giorgi Guliashvili Guliashvili,Racing,14,10,2026-11-28
+Giorgi Guliashvili Guliashvili,Racing,15,10,2026-11-28
 Giorgi Kochorashvili Kochorashvili,Sevilla,14,30,2026-11-28
 Giovani Lo Celso Lo Celso,Betis,14,10,2026-11-28
 Giuliano Simeone Giuliano,Atlético,14,90,2026-11-28
@@ -188,34 +189,35 @@ Hugo Burcio Burcio,Celta,14,40,2026-11-28
 Hugo Duro Duro,Valencia,14,30,2026-11-28
 Hugo González Hugo González,Celta,14,0,2026-11-28
 Hugo Novoa Novoa,Alavés,14,0,2026-11-28
+Hugo Pérez Hugo Pérez,Racing,15,20,2026-11-28
 Hugo Rincón Rincón,Athletic,14,70,2026-11-28
-Hugo Sotelo Sotelo,Levante,14,40,2026-11-28
+Hugo Sotelo Sotelo,Levante,15,40,2026-11-28
 Hugo Álvarez Hugo Álvarez,Celta,14,70,2026-11-28
 Héctor Bellerín Bellerín,Betis,14,70,2026-11-28
 Héctor Fort Fort,Real Sociedad,14,50,2026-11-28
 Iago Aspas Aspas,Celta,14,40,2026-11-28
 Ibrahima Konaté Konaté,Real Madrid,14,70,2026-11-28
-Ifeanyi Ndukwe Ndukwe,Levante,14,50,2026-11-28
+Ifeanyi Ndukwe Ndukwe,Levante,15,50,2026-11-28
 Igor Zubeldia Zubeldia,Real Sociedad,14,50,2026-11-28
 Iker Córdoba Córdoba,Valencia,14,0,2026-11-28
 Iker Losada Losada,Betis,14,0,2026-11-28
-Iker Luque Luque,Racing,14,80,2026-11-28
+Iker Luque Luque,Racing,15,80,2026-11-28
 Iker Muñoz Iker Muñoz,Osasuna,14,30,2026-11-28
 Ilaix Moriba Moriba,Celta,14,80,2026-11-28
-Ilias Akhomach Akhomach,Villarreal,14,20,2026-11-28
+Ilias Akhomach Akhomach,Villarreal,14,0,2026-11-28
 Ionut Radu Radu,Celta,14,95,2026-11-28
 Isaac Romero Romero,Sevilla,14,40,2026-11-28
 Isco Alarcón Isco,Betis,14,70,2026-11-28
 Isi Palazón Isi,Rayo,14,60,2026-11-28
 Iván Azón Iván Azón,Getafe,14,40,2026-11-28
 Iván Balliu Balliu,Rayo,14,10,2026-11-28
-Iván Martín Iván Martín,Racing,14,80,2026-11-28
-Iván Romero Iván Romero,Levante,14,60,2026-11-28
+Iván Martín Iván Martín,Racing,15,80,2026-11-28
+Iván Romero Iván Romero,Levante,15,70,2026-11-28
 Iván Villar Iván Villar,Celta,14,0,2026-11-28
 Izan Merino Merino,Málaga,14,30,2026-11-28
 Iñaki Williams I. Williams,Athletic,14,90,2026-11-28
 Iñigo Arguibide Arguibide,Osasuna,14,40,2026-11-28
-Iñigo Vicente Iñigo Vicente,Racing,14,90,2026-11-28
+Iñigo Vicente Iñigo Vicente,Racing,15,90,2026-11-28
 Jan Oblak Oblak,Atlético,14,95,2026-11-28
 Javi Galán Galán,Celta,14,70,2026-11-28
 Javi Guerra Javi Guerra,Valencia,14,90,2026-11-28
@@ -225,9 +227,9 @@ Javi Rodríguez Javi Rodríguez,Celta,14,70,2026-11-28
 Javi Rueda Rueda,Celta,14,60,2026-11-28
 Javier Hernández Javier Hernández,Espanyol,14,50,2026-11-28
 Jean Ives Valou Valou,Getafe,14,50,2026-11-28
-Jeanuël Belocian Belocian,Racing,14,80,2026-11-28
+Jeanuël Belocian Belocian,Racing,15,80,2026-11-28
 Jens Cajuste Cajuste,Málaga,14,10,2026-11-28
-Jeremy Toljan Toljan,Levante,14,0,2026-11-28
+Jeremy Toljan Toljan,Levante,15,0,2026-11-28
 Jesús Areso Areso,Athletic,14,30,2026-11-28
 Jesús Vázquez Jesús Vázquez,Valencia,14,0,2026-11-28
 Jiri Letácek Letácek,Getafe,14,5,2026-11-28
@@ -239,7 +241,7 @@ Jofre Carreras Jofre,Espanyol,14,10,2026-11-28
 Johan Mojica Mojica,Getafe,14,90,2026-11-28
 Johaneko Louis-Jean Johaneko,Athletic,14,30,2026-11-28
 Johnny Cardoso Cardoso,Atlético,14,50,2026-11-28
-Jon Ander Olasagasti Olasagasti,Levante,14,80,2026-11-28
+Jon Ander Olasagasti Olasagasti,Levante,15,90,2026-11-28
 Jon Aramburu Aramburu,Real Sociedad,14,50,2026-11-28
 Jon Gorrotxategi Gorrotxategi,Real Sociedad,14,60,2026-11-28
 Jon Guridi Guridi,Sevilla,14,50,2026-11-28
@@ -247,13 +249,13 @@ Jon Martín Jon Martín,Real Sociedad,14,70,2026-11-28
 Jon Moncayola Moncayola,Osasuna,14,80,2026-11-28
 Jon Pacheco Pacheco,Real Sociedad,14,10,2026-11-28
 Jonathan Asp Jensen Asp Jensen,Deportivo,14,10,2026-11-28
-Jonathan David Jonathan David,Atlético,14,40,2026-11-28
+Jonathan David Jonathan David,Atlético,14,50,2026-11-28
 Jonathan Dubasin Dubasin,Osasuna,14,30,2026-11-28
 Jones El-Abdellaoui El-Abdellaoui,Celta,14,20,2026-11-28
 Jonny Castro Jonny,Alavés,14,60,2026-11-28
-Jorge Cabello Jorge Cabello,Levante,14,20,2026-11-28
+Jorge Cabello Jorge Cabello,Levante,15,20,2026-11-28
 Jorge Herrando Herrando,Osasuna,14,70,2026-11-28
-Jorge Salinas Salinas,Racing,14,90,2026-11-28
+Jorge Salinas Salinas,Racing,15,90,2026-11-28
 Jorge de Frutos De Frutos,Rayo,14,90,2026-11-28
 Josan Ferrández Josan,Elche,14,10,2026-11-28
 José Antonio Morante Morante,Betis,14,0,2026-11-28
@@ -264,22 +266,22 @@ José Salinas Salinas,Málaga,14,50,2026-11-28
 José Ángel Carmona Carmona,Sevilla,14,0,2026-11-28
 Jozhua Vertrouwd Vertrouwd,Rayo,14,20,2026-11-28
 Juan Berrocal Berrocal,Málaga,14,10,2026-11-28
-Juan Carlos Arana Arana,Racing,14,5,2026-11-28
+Juan Carlos Arana Arana,Racing,15,5,2026-11-28
 Juan Cruz Juan Cruz,Málaga,14,40,2026-11-28
-Juan Foyth Foyth,Villarreal,14,10,2026-11-28
+Juan Foyth Foyth,Villarreal,14,0,2026-11-28
 Juan Iglesias Iglesias,Sevilla,14,95,2026-11-28
 Juan Musso Musso,Atlético,14,5,2026-11-28
 Jude Bellingham Bellingham,Real Madrid,14,90,2026-11-28
-Julen Agirrezabala Agirrezabala,Racing,14,95,2026-11-28
+Julen Agirrezabala Agirrezabala,Racing,15,95,2026-11-28
 Julen Lobete Lobete,Málaga,14,0,2026-11-28
 Jules Koundé Koundé,Barcelona,14,30,2026-11-28
 Julio Díaz Julio Díaz,Sevilla,14,10,2026-11-28
-Julián Álvarez Alvarez,Atlético,14,70,2026-11-28
+Julián Álvarez Alvarez,Atlético,14,60,2026-11-28
 Junior Firpo Junior,Betis,14,40,2026-11-28
 Justin de Haas De Haas,Valencia,14,30,2026-11-28
 Kang-In Lee Kang-In Lee,Atlético,14,70,2026-11-28
 Karim Adeyemi Adeyemi,Barcelona,14,40,2026-11-28
-Karl Etta Eyong Etta Eyong,Levante,14,50,2026-11-28
+Karl Etta Eyong Etta Eyong,Levante,15,40,2026-11-28
 Kayne van Oevelen Van Oevelen,Valencia,14,5,2026-11-28
 Kevin Lomónaco Lomónaco,Elche,14,10,2026-11-28
 Kevin Sánchez Kevin Sánchez,Deportivo,14,0,2026-11-28
@@ -289,7 +291,7 @@ Kiko Femenia Femenia,Getafe,14,40,2026-11-28
 Koke Resurrección Koke,Atlético,14,50,2026-11-28
 Kylian Mbappé Mbappé,Real Madrid,14,95,2026-11-28
 Lamine Yamal Yamal,Barcelona,14,90,2026-11-28
-Laro Gómez Laro Gómez,Racing,14,0,2026-11-28
+Laro Gómez Laro Gómez,Racing,15,0,2026-11-28
 Leandro Cabrera Cabrera,Espanyol,14,90,2026-11-28
 Leo Román Leo Román,Deportivo,14,90,2026-11-28
 Logan Costa Logan Costa,Villarreal,14,80,2026-11-28
@@ -306,12 +308,12 @@ Luiz Felipe Luiz Felipe,Rayo,14,0,2026-11-28
 Luiz Junior Luiz Junior,Villarreal,14,20,2026-11-28
 Luka Sucic L. Sucic,Real Sociedad,14,80,2026-11-28
 Luken Beitia Beitia,Real Sociedad,14,0,2026-11-28
-Maguette Gueye Maguette,Racing,14,0,2026-11-28
+Maguette Gueye Maguette,Racing,15,0,2026-11-28
 Mamadou Sarr M. Sarr,Real Sociedad,14,60,2026-11-28
 Manu Bueno Manu Bueno,Sevilla,14,0,2026-11-28
 Manu González Manu González,Betis,14,0,2026-11-28
-Manu Hernando Hernando,Racing,14,20,2026-11-28
-Manu Sánchez Manu Sánchez,Levante,14,0,2026-11-28
+Manu Hernando Hernando,Racing,15,20,2026-11-28
+Manu Sánchez Manu Sánchez,Levante,15,0,2026-11-28
 Marash Kumbulla Kumbulla,Rayo,14,0,2026-11-28
 Marc Aguado Aguado,Elche,14,10,2026-11-28
 Marc Bartra Bartra,Betis,14,80,2026-11-28
@@ -320,7 +322,7 @@ Marc Casadó Casadó,Deportivo,14,70,2026-11-28
 Marc Cucurella Cucurella,Real Madrid,14,70,2026-11-28
 Marc Pubill Pubill,Atlético,14,50,2026-11-28
 Marc Roca Marc Roca,Betis,14,80,2026-11-28
-Marc Santos Marc Santos,Levante,14,90,2026-11-28
+Marc Santos Marc Santos,Levante,15,90,2026-11-28
 Marcos Alonso M. Alonso,Celta,14,60,2026-11-28
 Marcos Fernández Marcos,Espanyol,14,30,2026-11-28
 Marcos Llorente M. Llorente,Atlético,14,80,2026-11-28
@@ -332,9 +334,9 @@ Marko Dmitrovic Dmitrovic,Espanyol,14,20,2026-11-28
 Maroan Sannadi Sannadi,Athletic,14,0,2026-11-28
 Martim Neto Martim Neto,Elche,14,50,2026-11-28
 Martín Satriano Satriano,Getafe,14,70,2026-11-28
-Mathew Ryan Ryan,Levante,14,95,2026-11-28
+Mathew Ryan Ryan,Levante,15,95,2026-11-28
 Matia Barzic Barzic,Elche,14,0,2026-11-28
-Matteo Prati Prati,Racing,14,80,2026-11-28
+Matteo Prati Prati,Racing,15,60,2026-11-28
 Matías Dituro Dituro,Elche,14,90,2026-11-28
 Miguel Loureiro Loureiro,Deportivo,14,70,2026-11-28
 Miguel Rodríguez Miguel,Alavés,14,10,2026-11-28
@@ -347,7 +349,7 @@ Moi Gómez Moi Gómez,Osasuna,14,80,2026-11-28
 Morten Hjulmand Hjulmand,Atlético,14,50,2026-11-28
 Mouctar Diakhaby Diakhaby,Valencia,14,20,2026-11-28
 Mujaid Sadick Mujaid,Rayo,14,80,2026-11-28
-Nacho Pérez Nacho Pérez,Levante,14,90,2026-11-28
+Nacho Pérez Nacho Pérez,Levante,15,90,2026-11-28
 Nahuel Tenaglia Tenaglia,Alavés,14,90,2026-11-28
 Natan Natan,Betis,14,80,2026-11-28
 Nathan-Dylan Saliba Saliba,Villarreal,14,0,2026-11-28
@@ -363,20 +365,20 @@ Odysseas Vlachodimos Vlachodimos,Sevilla,14,95,2026-11-28
 Oihan Sancet Sancet,Athletic,14,70,2026-11-28
 Omar El Hilali El Hilali,Espanyol,14,80,2026-11-28
 Orel Mangala Mangala,Getafe,14,80,2026-11-28
-Oriol Rey Oriol Rey,Levante,14,60,2026-11-28
+Oriol Rey Oriol Rey,Levante,15,10,2026-11-28
 Orri Steinn Óskarsson Óskarsson,Real Sociedad,14,70,2026-11-28
 Pablo Barrios Barrios,Atlético,14,80,2026-11-28
-Pablo Cuñat Campos Cuñat Campos,Levante,14,5,2026-11-28
+Pablo Cuñat Campos Cuñat Campos,Levante,15,5,2026-11-28
 Pablo Durán Durán,Celta,14,50,2026-11-28
 Pablo Fornals Fornals,Betis,14,80,2026-11-28
-Pablo García Pablo García,Racing,14,30,2026-11-28
+Pablo García Pablo García,Racing,15,50,2026-11-28
 Pablo Gavi Gavi,Barcelona,14,30,2026-11-28
 Pablo Ibáñez Ibáñez,Alavés,14,80,2026-11-28
 Pablo Maffeo Maffeo,Valencia,14,70,2026-11-28
 Pablo Martínez Pablo Martínez,Málaga,14,70,2026-11-28
 Pablo Marín Marín,Real Sociedad,14,20,2026-11-28
-Pablo Ramón Pablo Ramón,Racing,14,90,2026-11-28
-Paco Cortés Cortés,Levante,14,10,2026-11-28
+Pablo Ramón Pablo Ramón,Racing,15,90,2026-11-28
+Paco Cortés Cortés,Levante,15,10,2026-11-28
 Pape Gueye Pape Gueye,Villarreal,14,60,2026-11-28
 Pathé Ciss Pathé Ciss,Rayo,14,80,2026-11-28
 Pau Cubarsí Cubarsí,Barcelona,14,80,2026-11-28
@@ -384,13 +386,13 @@ Pau Navarro Pau Navarro,Villarreal,14,0,2026-11-28
 Pedri González Pedri,Barcelona,14,80,2026-11-28
 Pedro Bigas Bigas,Elche,14,30,2026-11-28
 Pedro Díaz Pedro Díaz,Rayo,14,50,2026-11-28
-Pedro Felipe Pedro Felipe,Racing,14,70,2026-11-28
+Pedro Felipe Pedro Felipe,Racing,15,70,2026-11-28
 Peio Canales Canales,Athletic,14,50,2026-11-28
 Pelayo Fernández Pelayo,Rayo,14,5,2026-11-28
 Pepelu Pepelu,Valencia,14,90,2026-11-28
 Peque Peque,Sevilla,14,10,2026-11-28
 Pere Milla Pere Milla,Espanyol,14,60,2026-11-28
-Petar Ratkov Ratkov,Levante,14,0,2026-11-28
+Petar Ratkov Ratkov,Levante,15,30,2026-11-28
 Pierre-Emerick Aubameyang Aubameyang,Deportivo,14,70,2026-11-28
 Pol Lozano Lozano,Espanyol,14,70,2026-11-28
 Péter Gulácsi Gulacsi,Villarreal,14,80,2026-11-28
@@ -417,7 +419,7 @@ Rockson Yeboah Yeboah,Osasuna,14,0,2026-11-28
 Rodri Hernández Rodri,Barcelona,14,20,2026-11-28
 Rodrigo Mendoza Mendoza,Atlético,14,10,2026-11-28
 Rodrigo Riquelme Riquelme,Betis,14,40,2026-11-28
-Roger Brugué Brugui,Levante,14,80,2026-11-28
+Roger Brugué Brugui,Levante,15,80,2026-11-28
 Roger Hinojo Hinojo,Espanyol,14,50,2026-11-28
 Romain Del Castillo Del Castillo,Osasuna,14,20,2026-11-28
 Roy Revivo Revivo,Elche,14,90,2026-11-28
@@ -433,17 +435,17 @@ Sebastián Cáceres Cáceres,Celta,14,70,2026-11-28
 Selu Diallo Diallo,Alavés,14,0,2026-11-28
 Sergi Cardona S. Cardona,Villarreal,14,30,2026-11-28
 Sergio Camello Camello,Rayo,14,80,2026-11-28
-Sergio Canales Canales,Racing,14,90,2026-11-28
+Sergio Canales Canales,Racing,15,60,2026-11-28
 Sergio Carreira Carreira,Celta,14,50,2026-11-28
 Sergio Gómez Sergio Gómez,Real Sociedad,14,80,2026-11-28
 Sergio Herrera Herrera,Osasuna,14,95,2026-11-28
-Simon Eriksson Eriksson,Racing,14,5,2026-11-28
+Simon Eriksson Eriksson,Racing,15,5,2026-11-28
 Stole Dimitrievski Dimitrievski,Valencia,14,95,2026-11-28
 Tajon Buchanan Buchanan,Villarreal,14,70,2026-11-28
 Takefusa Kubo Kubo,Real Sociedad,14,50,2026-11-28
 Tani Oluwaseyi Oluwaseyi,Villarreal,14,50,2026-11-28
 Tete Morente Tete Morente,Elche,14,30,2026-11-28
-Thiago Fernández Thiago,Levante,14,70,2026-11-28
+Thiago Fernández Thiago,Levante,15,70,2026-11-28
 Thiago Pitarch Thiago,Real Madrid,14,0,2026-11-28
 Thibaut Courtois Courtois,Real Madrid,14,95,2026-11-28
 Thomas Lemar Lemar,Elche,14,0,2026-11-28
@@ -464,15 +466,15 @@ Vanja Drkusic Drkusic,Espanyol,14,30,2026-11-28
 Ville Koski Koski,Alavés,14,90,2026-11-28
 Vinicius Junior Vinicius,Real Madrid,14,50,2026-11-28
 Víctor Chust Chust,Elche,14,90,2026-11-28
-Víctor García Víctor García,Levante,14,30,2026-11-28
+Víctor García Víctor García,Levante,15,30,2026-11-28
 Williot Swedberg Swedberg,Celta,14,70,2026-11-28
 Wojciech Szczesny Szczesny,Barcelona,14,0,2026-11-28
 Xavi Espart Espart,Barcelona,14,0,2026-11-28
 Ximo Navarro Ximo,Deportivo,14,30,2026-11-28
 Yan Diomande Y. Diomande,Real Madrid,14,50,2026-11-28
 Yangel Herrera Herrera,Real Sociedad,14,0,2026-11-28
-Yanis Musuayi Musuayi,Levante,14,10,2026-11-28
-Yassir Zabiri Zabiri,Racing,14,95,2026-11-28
+Yanis Musuayi Musuayi,Levante,15,10,2026-11-28
+Yassir Zabiri Zabiri,Racing,15,95,2026-11-28
 Yeray Álvarez Yeray,Athletic,14,50,2026-11-28
 Yeremay Hernández Yeremay,Deportivo,14,70,2026-11-28
 Yoel Lago Lago,Celta,14,0,2026-11-28
@@ -492,7 +494,7 @@ Zakaria Eddahchouri Eddahchouri,Deportivo,14,0,2026-11-28
 Álvaro Fernández Álvaro,Deportivo,14,10,2026-11-28
 Álvaro Fidalgo Fidalgo,Betis,14,10,2026-11-28
 Álvaro García Álvaro García,Rayo,14,70,2026-11-28
-Álvaro Mantilla Mantilla,Racing,14,0,2026-11-28
+Álvaro Mantilla Mantilla,Racing,15,0,2026-11-28
 Álvaro Núñez Á. Núñez,Celta,14,40,2026-11-28
 Álvaro Valles Valles,Betis,14,95,2026-11-28
 Ángel Fortuño Fortuño,Espanyol,14,80,2026-11-28
@@ -500,5 +502,5 @@ Zakaria Eddahchouri Eddahchouri,Deportivo,14,0,2026-11-28
 Ángel Pérez Ángel Pérez,Alavés,14,90,2026-11-28
 Éder Militão Militão,Real Madrid,14,30,2026-11-28
 Íñigo Ruiz de Galarreta R. de Galarreta,Athletic,14,50,2026-11-28
-Íñigo Sainz-Maza Sainz-Maza,Racing,14,10,2026-11-28
+Íñigo Sainz-Maza Sainz-Maza,Racing,15,10,2026-11-28
 Óscar Valentín Valentín,Rayo,14,10,2026-11-28
