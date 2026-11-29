@@ -19586,3 +19586,625 @@ partido,jornada,fecha,equipo,lado,jugador,slug,posicion,evento,cantidad,v
 22557,14,2026-11-27 21:00,Racing,visitante,Pablo García,pablo-garcia-1,Delantero,goles,2.0,5
 22557,14,2026-11-27 21:00,Racing,visitante,Pablo García,pablo-garcia-1,Delantero,tiros,2.0,5
 22557,14,2026-11-27 21:00,Racing,visitante,Guliashvili,giorgi-guliashvili,Delantero,titular,0.0,5
+22555,14,2026-11-28 18:30,Elche,local,Dituro,matias-dituro,Portero,titular,1.0,5
+22555,14,2026-11-28 18:30,Elche,local,Dituro,matias-dituro,Portero,nota_cronista,4.0,5
+22555,14,2026-11-28 18:30,Elche,local,Dituro,matias-dituro,Portero,nota_sofascore,5.4,5
+22555,14,2026-11-28 18:30,Elche,local,Dituro,matias-dituro,Portero,min,90.0,5
+22555,14,2026-11-28 18:30,Elche,local,Chust,victor-chust,Defensa,titular,1.0,5
+22555,14,2026-11-28 18:30,Elche,local,Chust,victor-chust,Defensa,nota_cronista,5.0,5
+22555,14,2026-11-28 18:30,Elche,local,Chust,victor-chust,Defensa,nota_sofascore,7.6,5
+22555,14,2026-11-28 18:30,Elche,local,Chust,victor-chust,Defensa,min,90.0,5
+22555,14,2026-11-28 18:30,Elche,local,Sangaré,buba-sangare,Defensa,titular,1.0,5
+22555,14,2026-11-28 18:30,Elche,local,Sangaré,buba-sangare,Defensa,nota_cronista,9.0,5
+22555,14,2026-11-28 18:30,Elche,local,Sangaré,buba-sangare,Defensa,nota_sofascore,7.8,5
+22555,14,2026-11-28 18:30,Elche,local,Sangaré,buba-sangare,Defensa,min,90.0,5
+22555,14,2026-11-28 18:30,Elche,local,Sangaré,buba-sangare,Defensa,goles,1.0,5
+22555,14,2026-11-28 18:30,Elche,local,Sangaré,buba-sangare,Defensa,amarillas,1.0,5
+22555,14,2026-11-28 18:30,Elche,local,Revivo,roy-revivo,Defensa,titular,1.0,5
+22555,14,2026-11-28 18:30,Elche,local,Revivo,roy-revivo,Defensa,nota_cronista,5.0,5
+22555,14,2026-11-28 18:30,Elche,local,Revivo,roy-revivo,Defensa,nota_sofascore,6.1,5
+22555,14,2026-11-28 18:30,Elche,local,Revivo,roy-revivo,Defensa,min,85.0,5
+22555,14,2026-11-28 18:30,Elche,local,Revivo,roy-revivo,Defensa,amarillas,1.0,5
+22555,14,2026-11-28 18:30,Elche,local,Villar,gonzalo-villar,Mediocampista,titular,1.0,5
+22555,14,2026-11-28 18:30,Elche,local,Villar,gonzalo-villar,Mediocampista,nota_cronista,5.0,5
+22555,14,2026-11-28 18:30,Elche,local,Villar,gonzalo-villar,Mediocampista,nota_sofascore,6.8,5
+22555,14,2026-11-28 18:30,Elche,local,Villar,gonzalo-villar,Mediocampista,min,76.0,5
+22555,14,2026-11-28 18:30,Elche,local,Valera,german-valera,Mediocampista,titular,1.0,5
+22555,14,2026-11-28 18:30,Elche,local,Valera,german-valera,Mediocampista,nota_cronista,6.0,5
+22555,14,2026-11-28 18:30,Elche,local,Valera,german-valera,Mediocampista,nota_sofascore,7.2,5
+22555,14,2026-11-28 18:30,Elche,local,Valera,german-valera,Mediocampista,min,90.0,5
+22555,14,2026-11-28 18:30,Elche,local,Martim Neto,martim-neto,Mediocampista,titular,1.0,5
+22555,14,2026-11-28 18:30,Elche,local,Martim Neto,martim-neto,Mediocampista,nota_cronista,9.0,5
+22555,14,2026-11-28 18:30,Elche,local,Martim Neto,martim-neto,Mediocampista,nota_sofascore,7.7,5
+22555,14,2026-11-28 18:30,Elche,local,Martim Neto,martim-neto,Mediocampista,min,62.0,5
+22555,14,2026-11-28 18:30,Elche,local,Martim Neto,martim-neto,Mediocampista,goles,1.0,5
+22555,14,2026-11-28 18:30,Elche,local,Martim Neto,martim-neto,Mediocampista,asis_sg,1.0,5
+22555,14,2026-11-28 18:30,Elche,local,Redondo,federico-redondo,Mediocampista,titular,1.0,5
+22555,14,2026-11-28 18:30,Elche,local,Redondo,federico-redondo,Mediocampista,nota_cronista,0.0,5
+22555,14,2026-11-28 18:30,Elche,local,Redondo,federico-redondo,Mediocampista,nota_sofascore,5.3,5
+22555,14,2026-11-28 18:30,Elche,local,Redondo,federico-redondo,Mediocampista,min,90.0,5
+22555,14,2026-11-28 18:30,Elche,local,Cepeda,lucas-cepeda,Delantero,titular,1.0,5
+22555,14,2026-11-28 18:30,Elche,local,Cepeda,lucas-cepeda,Delantero,nota_cronista,6.0,5
+22555,14,2026-11-28 18:30,Elche,local,Cepeda,lucas-cepeda,Delantero,nota_sofascore,6.7,5
+22555,14,2026-11-28 18:30,Elche,local,Cepeda,lucas-cepeda,Delantero,min,76.0,5
+22555,14,2026-11-28 18:30,Elche,local,Morcillo,javi-morcillo,Mediocampista,titular,1.0,5
+22555,14,2026-11-28 18:30,Elche,local,Morcillo,javi-morcillo,Mediocampista,nota_cronista,5.0,5
+22555,14,2026-11-28 18:30,Elche,local,Morcillo,javi-morcillo,Mediocampista,nota_sofascore,6.8,5
+22555,14,2026-11-28 18:30,Elche,local,Morcillo,javi-morcillo,Mediocampista,min,90.0,5
+22555,14,2026-11-28 18:30,Elche,local,Fer Niño,fernando-nino,Delantero,titular,1.0,5
+22555,14,2026-11-28 18:30,Elche,local,Fer Niño,fernando-nino,Delantero,nota_cronista,5.0,5
+22555,14,2026-11-28 18:30,Elche,local,Fer Niño,fernando-nino,Delantero,nota_sofascore,6.4,5
+22555,14,2026-11-28 18:30,Elche,local,Fer Niño,fernando-nino,Delantero,min,85.0,5
+22555,14,2026-11-28 18:30,Elche,local,Iturbe,alejandro-iturbe,Portero,titular,0.0,5
+22555,14,2026-11-28 18:30,Elche,local,Bigas,pedro-bigas,Defensa,titular,0.0,5
+22555,14,2026-11-28 18:30,Elche,local,Barzic,matia-barzic,Defensa,titular,0.0,5
+22555,14,2026-11-28 18:30,Elche,local,Lomónaco,kevin-lomonaco,Defensa,titular,0.0,5
+22555,14,2026-11-28 18:30,Elche,local,Josan,josan,Mediocampista,titular,0.0,5
+22555,14,2026-11-28 18:30,Elche,local,Josan,josan,Mediocampista,nota_cronista,5.0,5
+22555,14,2026-11-28 18:30,Elche,local,Josan,josan,Mediocampista,nota_sofascore,6.8,5
+22555,14,2026-11-28 18:30,Elche,local,Josan,josan,Mediocampista,min,14.0,5
+22555,14,2026-11-28 18:30,Elche,local,Diangana,grady-diangana,Mediocampista,titular,0.0,5
+22555,14,2026-11-28 18:30,Elche,local,Diangana,grady-diangana,Mediocampista,nota_cronista,6.0,5
+22555,14,2026-11-28 18:30,Elche,local,Diangana,grady-diangana,Mediocampista,nota_sofascore,6.6,5
+22555,14,2026-11-28 18:30,Elche,local,Diangana,grady-diangana,Mediocampista,min,28.0,5
+22555,14,2026-11-28 18:30,Elche,local,Tete Morente,tete-morente,Mediocampista,titular,0.0,5
+22555,14,2026-11-28 18:30,Elche,local,Aguado,marc-aguado,Mediocampista,titular,0.0,5
+22555,14,2026-11-28 18:30,Elche,local,Buonanotte,facundo-buonanotte,Mediocampista,titular,0.0,5
+22555,14,2026-11-28 18:30,Elche,local,Ali Houary,,Mediocampista,titular,0.0,5
+22555,14,2026-11-28 18:30,Elche,local,Ali Houary,,Mediocampista,nota_cronista,4.0,5
+22555,14,2026-11-28 18:30,Elche,local,Ali Houary,,Mediocampista,nota_sofascore,6.4,5
+22555,14,2026-11-28 18:30,Elche,local,Ali Houary,,Mediocampista,min,14.0,5
+22555,14,2026-11-28 18:30,Elche,local,Ponce,ezequiel-ponce,Delantero,titular,0.0,5
+22555,14,2026-11-28 18:30,Elche,local,Ponce,ezequiel-ponce,Delantero,nota_cronista,4.0,5
+22555,14,2026-11-28 18:30,Elche,local,Ponce,ezequiel-ponce,Delantero,nota_sofascore,6.4,5
+22555,14,2026-11-28 18:30,Elche,local,Ponce,ezequiel-ponce,Delantero,min,5.0,5
+22555,14,2026-11-28 18:30,Elche,local,Ponce,ezequiel-ponce,Delantero,amarillas,1.0,5
+22555,14,2026-11-28 18:30,Elche,local,Osorio,abiel-osorio,Delantero,titular,0.0,5
+22555,14,2026-11-28 18:30,Elche,local,Osorio,abiel-osorio,Delantero,nota_cronista,4.0,5
+22555,14,2026-11-28 18:30,Elche,local,Osorio,abiel-osorio,Delantero,nota_sofascore,6.4,5
+22555,14,2026-11-28 18:30,Elche,local,Osorio,abiel-osorio,Delantero,min,5.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Oblak,jan-oblak,Portero,titular,1.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Oblak,jan-oblak,Portero,nota_cronista,7.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Oblak,jan-oblak,Portero,nota_sofascore,5.5,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Oblak,jan-oblak,Portero,min,90.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,M. Llorente,marcos-llorente,Defensa,titular,1.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,M. Llorente,marcos-llorente,Defensa,nota_cronista,8.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,M. Llorente,marcos-llorente,Defensa,nota_sofascore,7.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,M. Llorente,marcos-llorente,Defensa,min,90.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,M. Llorente,marcos-llorente,Defensa,amarillas,1.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Grimaldo,alex-grimaldo,Defensa,titular,1.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Grimaldo,alex-grimaldo,Defensa,nota_cronista,10.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Grimaldo,alex-grimaldo,Defensa,nota_sofascore,7.2,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Grimaldo,alex-grimaldo,Defensa,min,90.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Grimaldo,alex-grimaldo,Defensa,goles,1.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Grimaldo,alex-grimaldo,Defensa,asis_sg,1.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Grimaldo,alex-grimaldo,Defensa,amarillas,1.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Hancko,david-hancko,Defensa,titular,1.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Hancko,david-hancko,Defensa,nota_cronista,5.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Hancko,david-hancko,Defensa,nota_sofascore,6.8,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Hancko,david-hancko,Defensa,min,90.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Pubill,marc-pubill,Defensa,titular,1.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Pubill,marc-pubill,Defensa,nota_cronista,4.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Pubill,marc-pubill,Defensa,nota_sofascore,6.3,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Pubill,marc-pubill,Defensa,min,90.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Pubill,marc-pubill,Defensa,amarillas,1.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Kang-In Lee,lee-kang-in,Mediocampista,titular,1.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Kang-In Lee,lee-kang-in,Mediocampista,nota_cronista,9.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Kang-In Lee,lee-kang-in,Mediocampista,nota_sofascore,7.3,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Kang-In Lee,lee-kang-in,Mediocampista,min,70.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Kang-In Lee,lee-kang-in,Mediocampista,goles,1.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Baena,lex-baena,Mediocampista,titular,1.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Baena,lex-baena,Mediocampista,nota_cronista,8.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Baena,lex-baena,Mediocampista,nota_sofascore,7.3,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Baena,lex-baena,Mediocampista,min,56.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Baena,lex-baena,Mediocampista,asis,1.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Giuliano,giuliano-simeone,Mediocampista,titular,1.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Giuliano,giuliano-simeone,Mediocampista,nota_cronista,8.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Giuliano,giuliano-simeone,Mediocampista,nota_sofascore,7.4,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Giuliano,giuliano-simeone,Mediocampista,min,85.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Barrios,pablo-barrios,Mediocampista,titular,1.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Barrios,pablo-barrios,Mediocampista,nota_cronista,8.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Barrios,pablo-barrios,Mediocampista,nota_sofascore,6.9,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Barrios,pablo-barrios,Mediocampista,min,70.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Hjulmand,morten-hjulmand,Mediocampista,titular,1.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Hjulmand,morten-hjulmand,Mediocampista,nota_cronista,7.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Hjulmand,morten-hjulmand,Mediocampista,nota_sofascore,7.1,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Hjulmand,morten-hjulmand,Mediocampista,min,56.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Alvarez,julian-lvarez,Delantero,titular,1.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Alvarez,julian-lvarez,Delantero,nota_cronista,9.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Alvarez,julian-lvarez,Delantero,nota_sofascore,9.1,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Alvarez,julian-lvarez,Delantero,min,90.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Alvarez,julian-lvarez,Delantero,goles,1.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Alvarez,julian-lvarez,Delantero,tiros,2.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Musso,juan-musso,Portero,titular,0.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Esquivel,salvi-esquivel,Portero,titular,0.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Le Normand,robin-le-normand,Defensa,titular,0.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Le Normand,robin-le-normand,Defensa,nota_cronista,5.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Le Normand,robin-le-normand,Defensa,nota_sofascore,6.8,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Le Normand,robin-le-normand,Defensa,min,5.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Dani Martínez,dani-martinez,Defensa,titular,0.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Hueso,romeo-hueso,Defensa,titular,0.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Koke,koke-resurreccion,Mediocampista,titular,0.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Koke,koke-resurreccion,Mediocampista,nota_cronista,6.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Koke,koke-resurreccion,Mediocampista,nota_sofascore,7.2,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Koke,koke-resurreccion,Mediocampista,min,34.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Mendoza,rodrigo-mendoza,Mediocampista,titular,0.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Mendoza,rodrigo-mendoza,Mediocampista,nota_cronista,5.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Mendoza,rodrigo-mendoza,Mediocampista,nota_sofascore,7.1,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Mendoza,rodrigo-mendoza,Mediocampista,min,20.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Cardoso,johnny-cardoso,Mediocampista,titular,0.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Cardoso,johnny-cardoso,Mediocampista,nota_cronista,6.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Cardoso,johnny-cardoso,Mediocampista,nota_sofascore,6.7,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Cardoso,johnny-cardoso,Mediocampista,min,20.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Vargas,obed-vargas,Mediocampista,titular,0.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Jonathan David,jonathan-david,Delantero,titular,0.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Jonathan David,jonathan-david,Delantero,nota_cronista,5.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Jonathan David,jonathan-david,Delantero,nota_sofascore,6.4,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Jonathan David,jonathan-david,Delantero,min,34.0,5
+22555,14,2026-11-28 18:30,Atlético,visitante,Ortiz,arnau-ortiz,Delantero,titular,0.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Herrero,alfonso-herrero,Portero,titular,1.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Herrero,alfonso-herrero,Portero,nota_cronista,2.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Herrero,alfonso-herrero,Portero,nota_sofascore,7.7,5
+22558,14,2026-11-28 16:15,Málaga,local,Herrero,alfonso-herrero,Portero,min,90.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Salinas,jose-salinas,Defensa,titular,1.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Salinas,jose-salinas,Defensa,nota_cronista,2.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Salinas,jose-salinas,Defensa,nota_sofascore,6.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Salinas,jose-salinas,Defensa,min,45.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Murillo,diego-murillo,Defensa,titular,1.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Murillo,diego-murillo,Defensa,nota_cronista,3.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Murillo,diego-murillo,Defensa,nota_sofascore,7.4,5
+22558,14,2026-11-28 16:15,Málaga,local,Murillo,diego-murillo,Defensa,min,90.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Murillo,diego-murillo,Defensa,amarillas,1.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Puga,carlos-puga,Defensa,titular,1.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Puga,carlos-puga,Defensa,nota_cronista,4.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Puga,carlos-puga,Defensa,nota_sofascore,6.4,5
+22558,14,2026-11-28 16:15,Málaga,local,Puga,carlos-puga,Defensa,min,90.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Recio,angel-recio,Defensa,titular,1.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Recio,angel-recio,Defensa,nota_cronista,3.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Recio,angel-recio,Defensa,nota_sofascore,5.9,5
+22558,14,2026-11-28 16:15,Málaga,local,Recio,angel-recio,Defensa,min,90.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Joaquín,joaquin-munoz,Mediocampista,titular,1.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Joaquín,joaquin-munoz,Mediocampista,nota_cronista,4.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Joaquín,joaquin-munoz,Mediocampista,nota_sofascore,6.5,5
+22558,14,2026-11-28 16:15,Málaga,local,Joaquín,joaquin-munoz,Mediocampista,min,76.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Joaquín,joaquin-munoz,Mediocampista,asis_sg,1.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Cajuste,jens-cajuste,Mediocampista,titular,1.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Cajuste,jens-cajuste,Mediocampista,nota_cronista,5.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Cajuste,jens-cajuste,Mediocampista,nota_sofascore,7.6,5
+22558,14,2026-11-28 16:15,Málaga,local,Cajuste,jens-cajuste,Mediocampista,min,72.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Cajuste,jens-cajuste,Mediocampista,goles,1.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Larrubia,david-larrubia,Mediocampista,titular,1.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Larrubia,david-larrubia,Mediocampista,nota_cronista,4.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Larrubia,david-larrubia,Mediocampista,nota_sofascore,6.6,5
+22558,14,2026-11-28 16:15,Málaga,local,Larrubia,david-larrubia,Mediocampista,min,90.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Larrubia,david-larrubia,Mediocampista,asis,1.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Merino,izan-merino,Mediocampista,titular,1.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Merino,izan-merino,Mediocampista,nota_cronista,4.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Merino,izan-merino,Mediocampista,nota_sofascore,6.4,5
+22558,14,2026-11-28 16:15,Málaga,local,Merino,izan-merino,Mediocampista,min,66.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Lorenzo,dani-lorenzo-1,Mediocampista,titular,1.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Lorenzo,dani-lorenzo-1,Mediocampista,nota_cronista,2.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Lorenzo,dani-lorenzo-1,Mediocampista,nota_sofascore,6.3,5
+22558,14,2026-11-28 16:15,Málaga,local,Lorenzo,dani-lorenzo-1,Mediocampista,min,45.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Niño,adrian-nino,Delantero,titular,1.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Niño,adrian-nino,Delantero,nota_cronista,8.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Niño,adrian-nino,Delantero,nota_sofascore,8.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Niño,adrian-nino,Delantero,min,90.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Niño,adrian-nino,Delantero,goles,2.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Niño,adrian-nino,Delantero,tiros,2.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Carlos López,carlos-lopez,Portero,titular,0.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Galilea,einar-galilea,Defensa,titular,0.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Calero,fernando-calero,Defensa,titular,0.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Berrocal,juan-berrocal,Defensa,titular,0.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Aznou,adam-aznou,Defensa,titular,0.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Pablo Martínez,pablo-martinez,Mediocampista,titular,0.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Pablo Martínez,pablo-martinez,Mediocampista,nota_cronista,7.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Pablo Martínez,pablo-martinez,Mediocampista,nota_sofascore,6.3,5
+22558,14,2026-11-28 16:15,Málaga,local,Pablo Martínez,pablo-martinez,Mediocampista,min,45.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Enríquez,ramon-enriquez,Mediocampista,titular,0.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Enríquez,ramon-enriquez,Mediocampista,nota_cronista,5.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Enríquez,ramon-enriquez,Mediocampista,nota_sofascore,6.7,5
+22558,14,2026-11-28 16:15,Málaga,local,Enríquez,ramon-enriquez,Mediocampista,min,24.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Juan Cruz,juan-cruz-2,Mediocampista,titular,0.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Juan Cruz,juan-cruz-2,Mediocampista,nota_cronista,4.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Juan Cruz,juan-cruz-2,Mediocampista,nota_sofascore,6.7,5
+22558,14,2026-11-28 16:15,Málaga,local,Juan Cruz,juan-cruz-2,Mediocampista,min,14.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Dotor,carlos-dotor,Mediocampista,titular,0.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Rafa Rodríguez,rafa-rodriguez,Mediocampista,titular,0.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Rafa Rodríguez,rafa-rodriguez,Mediocampista,nota_cronista,5.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Rafa Rodríguez,rafa-rodriguez,Mediocampista,nota_sofascore,6.3,5
+22558,14,2026-11-28 16:15,Málaga,local,Rafa Rodríguez,rafa-rodriguez,Mediocampista,min,18.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Jauregi,eneko-jauregi,Delantero,titular,0.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Chupete,chupete,Delantero,titular,0.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Chupete,chupete,Delantero,nota_cronista,6.0,5
+22558,14,2026-11-28 16:15,Málaga,local,Chupete,chupete,Delantero,nota_sofascore,6.2,5
+22558,14,2026-11-28 16:15,Málaga,local,Chupete,chupete,Delantero,min,45.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Unai Simón,unai-simon,Portero,titular,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Unai Simón,unai-simon,Portero,nota_cronista,7.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Unai Simón,unai-simon,Portero,nota_sofascore,5.7,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Unai Simón,unai-simon,Portero,min,90.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Laporte,aymeric-laporte,Defensa,titular,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Laporte,aymeric-laporte,Defensa,nota_cronista,3.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Laporte,aymeric-laporte,Defensa,nota_sofascore,6.4,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Laporte,aymeric-laporte,Defensa,min,90.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Yuri,yuri-berchiche,Defensa,titular,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Yuri,yuri-berchiche,Defensa,nota_cronista,6.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Yuri,yuri-berchiche,Defensa,nota_sofascore,7.3,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Yuri,yuri-berchiche,Defensa,min,87.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Paredes,aitor-paredes,Defensa,titular,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Paredes,aitor-paredes,Defensa,nota_cronista,5.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Paredes,aitor-paredes,Defensa,nota_sofascore,6.8,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Paredes,aitor-paredes,Defensa,min,90.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Rincón,hugo-rincon,Defensa,titular,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Rincón,hugo-rincon,Defensa,nota_cronista,6.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Rincón,hugo-rincon,Defensa,nota_sofascore,7.1,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Rincón,hugo-rincon,Defensa,min,90.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Rincón,hugo-rincon,Defensa,goles,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Rincón,hugo-rincon,Defensa,asis_sg,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,R. de Galarreta,inigo-ruiz-de-galarreta,Mediocampista,titular,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,R. de Galarreta,inigo-ruiz-de-galarreta,Mediocampista,nota_cronista,6.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,R. de Galarreta,inigo-ruiz-de-galarreta,Mediocampista,nota_sofascore,7.3,5
+22558,14,2026-11-28 16:15,Athletic,visitante,R. de Galarreta,inigo-ruiz-de-galarreta,Mediocampista,min,45.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,R. de Galarreta,inigo-ruiz-de-galarreta,Mediocampista,asis_sg,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,R. de Galarreta,inigo-ruiz-de-galarreta,Mediocampista,amarillas,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Berenguer,alex-berenguer,Mediocampista,titular,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Berenguer,alex-berenguer,Mediocampista,nota_cronista,7.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Berenguer,alex-berenguer,Mediocampista,nota_sofascore,6.9,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Berenguer,alex-berenguer,Mediocampista,min,72.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Berenguer,alex-berenguer,Mediocampista,goles,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Berenguer,alex-berenguer,Mediocampista,asis_sg,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Berenguer,alex-berenguer,Mediocampista,tiros,2.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Sancet,oihan-sancet,Mediocampista,titular,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Sancet,oihan-sancet,Mediocampista,nota_cronista,7.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Sancet,oihan-sancet,Mediocampista,nota_sofascore,7.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Sancet,oihan-sancet,Mediocampista,min,62.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Sancet,oihan-sancet,Mediocampista,goles,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Sancet,oihan-sancet,Mediocampista,tiros,3.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Gerenabarrena,benat-gerenabarrena,Mediocampista,titular,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Gerenabarrena,benat-gerenabarrena,Mediocampista,nota_cronista,6.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Gerenabarrena,benat-gerenabarrena,Mediocampista,nota_sofascore,7.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Gerenabarrena,benat-gerenabarrena,Mediocampista,min,72.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,I. Williams,inaki-williams,Delantero,titular,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,I. Williams,inaki-williams,Delantero,nota_cronista,6.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,I. Williams,inaki-williams,Delantero,nota_sofascore,7.3,5
+22558,14,2026-11-28 16:15,Athletic,visitante,I. Williams,inaki-williams,Delantero,min,90.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,I. Williams,inaki-williams,Delantero,asis,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,I. Williams,inaki-williams,Delantero,asis_sg,2.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,I. Williams,inaki-williams,Delantero,tiros,2.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,N. Williams,nico-williams,Delantero,titular,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,N. Williams,nico-williams,Delantero,nota_cronista,8.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,N. Williams,nico-williams,Delantero,nota_sofascore,7.7,5
+22558,14,2026-11-28 16:15,Athletic,visitante,N. Williams,nico-williams,Delantero,min,90.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,N. Williams,nico-williams,Delantero,goles,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,N. Williams,nico-williams,Delantero,asis,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,N. Williams,nico-williams,Delantero,asis_sg,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,N. Williams,nico-williams,Delantero,amarillas,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,N. Williams,nico-williams,Delantero,tiros,2.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Padilla,alex-padilla,Portero,titular,0.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Yeray,yeray-alvarez,Defensa,titular,0.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Areso,jesus-areso,Defensa,titular,0.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Johaneko,johaneko-louis-jean,Defensa,titular,0.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Johaneko,johaneko-louis-jean,Defensa,nota_sofascore,6.9,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Johaneko,johaneko-louis-jean,Defensa,min,3.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Navarro,robert-navarro,Mediocampista,titular,0.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Navarro,robert-navarro,Mediocampista,nota_cronista,4.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Navarro,robert-navarro,Mediocampista,nota_sofascore,6.4,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Navarro,robert-navarro,Mediocampista,min,28.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Navarro,robert-navarro,Mediocampista,amarillas,1.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Prados,benat-prados,Mediocampista,titular,0.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Prados,benat-prados,Mediocampista,nota_cronista,4.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Prados,benat-prados,Mediocampista,nota_sofascore,6.8,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Prados,benat-prados,Mediocampista,min,18.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Serrano,nico-serrano,Mediocampista,titular,0.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Jauregizar,mikel-jauregizar,Mediocampista,titular,0.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Canales,peio-canales,Mediocampista,titular,0.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Canales,peio-canales,Mediocampista,nota_cronista,4.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Canales,peio-canales,Mediocampista,nota_sofascore,6.8,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Canales,peio-canales,Mediocampista,min,45.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Rego,alejandro-rego,Mediocampista,titular,0.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Rego,alejandro-rego,Mediocampista,nota_cronista,3.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Rego,alejandro-rego,Mediocampista,nota_sofascore,6.4,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Rego,alejandro-rego,Mediocampista,min,18.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Djaló,lvaro-djalo,Delantero,titular,0.0,5
+22558,14,2026-11-28 16:15,Athletic,visitante,Vizcay,txus-vizcay,Delantero,titular,0.0,5
+22559,14,2026-11-28 14:00,Betis,local,Valles,alvaro-valles,Portero,titular,1.0,5
+22559,14,2026-11-28 14:00,Betis,local,Valles,alvaro-valles,Portero,nota_cronista,5.0,5
+22559,14,2026-11-28 14:00,Betis,local,Valles,alvaro-valles,Portero,nota_sofascore,7.0,5
+22559,14,2026-11-28 14:00,Betis,local,Valles,alvaro-valles,Portero,min,90.0,5
+22559,14,2026-11-28 14:00,Betis,local,Bartra,marc-bartra,Defensa,titular,1.0,5
+22559,14,2026-11-28 14:00,Betis,local,Bartra,marc-bartra,Defensa,nota_cronista,5.0,5
+22559,14,2026-11-28 14:00,Betis,local,Bartra,marc-bartra,Defensa,nota_sofascore,6.9,5
+22559,14,2026-11-28 14:00,Betis,local,Bartra,marc-bartra,Defensa,min,90.0,5
+22559,14,2026-11-28 14:00,Betis,local,Bellerín,hector-bellerin,Defensa,titular,1.0,5
+22559,14,2026-11-28 14:00,Betis,local,Bellerín,hector-bellerin,Defensa,nota_cronista,4.0,5
+22559,14,2026-11-28 14:00,Betis,local,Bellerín,hector-bellerin,Defensa,nota_sofascore,7.1,5
+22559,14,2026-11-28 14:00,Betis,local,Bellerín,hector-bellerin,Defensa,min,63.0,5
+22559,14,2026-11-28 14:00,Betis,local,Junior,junior-firpo,Defensa,titular,1.0,5
+22559,14,2026-11-28 14:00,Betis,local,Junior,junior-firpo,Defensa,nota_cronista,3.0,5
+22559,14,2026-11-28 14:00,Betis,local,Junior,junior-firpo,Defensa,nota_sofascore,6.6,5
+22559,14,2026-11-28 14:00,Betis,local,Junior,junior-firpo,Defensa,min,45.0,5
+22559,14,2026-11-28 14:00,Betis,local,Junior,junior-firpo,Defensa,amarillas,1.0,5
+22559,14,2026-11-28 14:00,Betis,local,Natan,natan,Defensa,titular,1.0,5
+22559,14,2026-11-28 14:00,Betis,local,Natan,natan,Defensa,nota_cronista,6.0,5
+22559,14,2026-11-28 14:00,Betis,local,Natan,natan,Defensa,nota_sofascore,6.8,5
+22559,14,2026-11-28 14:00,Betis,local,Natan,natan,Defensa,min,90.0,5
+22559,14,2026-11-28 14:00,Betis,local,Isco,isco-alarcon,Mediocampista,titular,1.0,5
+22559,14,2026-11-28 14:00,Betis,local,Isco,isco-alarcon,Mediocampista,nota_cronista,5.0,5
+22559,14,2026-11-28 14:00,Betis,local,Isco,isco-alarcon,Mediocampista,nota_sofascore,8.2,5
+22559,14,2026-11-28 14:00,Betis,local,Isco,isco-alarcon,Mediocampista,min,90.0,5
+22559,14,2026-11-28 14:00,Betis,local,Isco,isco-alarcon,Mediocampista,amarillas,1.0,5
+22559,14,2026-11-28 14:00,Betis,local,Isco,isco-alarcon,Mediocampista,tiros,3.0,5
+22559,14,2026-11-28 14:00,Betis,local,Fornals,pablo-fornals,Mediocampista,titular,1.0,5
+22559,14,2026-11-28 14:00,Betis,local,Fornals,pablo-fornals,Mediocampista,nota_cronista,3.0,5
+22559,14,2026-11-28 14:00,Betis,local,Fornals,pablo-fornals,Mediocampista,nota_sofascore,7.3,5
+22559,14,2026-11-28 14:00,Betis,local,Fornals,pablo-fornals,Mediocampista,min,79.0,5
+22559,14,2026-11-28 14:00,Betis,local,Marc Roca,marc-roca,Mediocampista,titular,1.0,5
+22559,14,2026-11-28 14:00,Betis,local,Marc Roca,marc-roca,Mediocampista,nota_cronista,4.0,5
+22559,14,2026-11-28 14:00,Betis,local,Marc Roca,marc-roca,Mediocampista,nota_sofascore,7.4,5
+22559,14,2026-11-28 14:00,Betis,local,Marc Roca,marc-roca,Mediocampista,min,90.0,5
+22559,14,2026-11-28 14:00,Betis,local,Cucho,cucho-hernandez,Delantero,titular,1.0,5
+22559,14,2026-11-28 14:00,Betis,local,Cucho,cucho-hernandez,Delantero,nota_cronista,4.0,5
+22559,14,2026-11-28 14:00,Betis,local,Cucho,cucho-hernandez,Delantero,nota_sofascore,6.5,5
+22559,14,2026-11-28 14:00,Betis,local,Cucho,cucho-hernandez,Delantero,min,63.0,5
+22559,14,2026-11-28 14:00,Betis,local,Antony,antony,Delantero,titular,1.0,5
+22559,14,2026-11-28 14:00,Betis,local,Antony,antony,Delantero,nota_cronista,4.0,5
+22559,14,2026-11-28 14:00,Betis,local,Antony,antony,Delantero,nota_sofascore,6.8,5
+22559,14,2026-11-28 14:00,Betis,local,Antony,antony,Delantero,min,63.0,5
+22559,14,2026-11-28 14:00,Betis,local,Abde,abde-ezzalzouli,Delantero,titular,1.0,5
+22559,14,2026-11-28 14:00,Betis,local,Abde,abde-ezzalzouli,Delantero,nota_cronista,3.0,5
+22559,14,2026-11-28 14:00,Betis,local,Abde,abde-ezzalzouli,Delantero,nota_sofascore,6.7,5
+22559,14,2026-11-28 14:00,Betis,local,Abde,abde-ezzalzouli,Delantero,min,90.0,5
+22559,14,2026-11-28 14:00,Betis,local,Abde,abde-ezzalzouli,Delantero,amarillas,1.0,5
+22559,14,2026-11-28 14:00,Betis,local,Conde,diego-conde,Portero,titular,0.0,5
+22559,14,2026-11-28 14:00,Betis,local,D. Llorente,diego-javier-llorente,Defensa,titular,0.0,5
+22559,14,2026-11-28 14:00,Betis,local,Fran García,fran-garcia,Defensa,titular,0.0,5
+22559,14,2026-11-28 14:00,Betis,local,Fran García,fran-garcia,Defensa,nota_cronista,4.0,5
+22559,14,2026-11-28 14:00,Betis,local,Fran García,fran-garcia,Defensa,nota_sofascore,6.5,5
+22559,14,2026-11-28 14:00,Betis,local,Fran García,fran-garcia,Defensa,min,45.0,5
+22559,14,2026-11-28 14:00,Betis,local,Ortiz,ngel-ortiz,Defensa,titular,0.0,5
+22559,14,2026-11-28 14:00,Betis,local,Valentín Gómez,valentin-gomez,Defensa,titular,0.0,5
+22559,14,2026-11-28 14:00,Betis,local,Ruibal,aitor-ruibal,Defensa,titular,0.0,5
+22559,14,2026-11-28 14:00,Betis,local,Ruibal,aitor-ruibal,Defensa,nota_cronista,4.0,5
+22559,14,2026-11-28 14:00,Betis,local,Ruibal,aitor-ruibal,Defensa,nota_sofascore,7.0,5
+22559,14,2026-11-28 14:00,Betis,local,Ruibal,aitor-ruibal,Defensa,min,27.0,5
+22559,14,2026-11-28 14:00,Betis,local,Fidalgo,lvaro-fidalgo,Mediocampista,titular,0.0,5
+22559,14,2026-11-28 14:00,Betis,local,Riquelme,rodrigo-riquelme,Mediocampista,titular,0.0,5
+22559,14,2026-11-28 14:00,Betis,local,Deossa,nelson-deossa,Mediocampista,titular,0.0,5
+22559,14,2026-11-28 14:00,Betis,local,Deossa,nelson-deossa,Mediocampista,nota_cronista,4.0,5
+22559,14,2026-11-28 14:00,Betis,local,Deossa,nelson-deossa,Mediocampista,nota_sofascore,6.9,5
+22559,14,2026-11-28 14:00,Betis,local,Deossa,nelson-deossa,Mediocampista,min,11.0,5
+22559,14,2026-11-28 14:00,Betis,local,Deossa,nelson-deossa,Mediocampista,amarillas,1.0,5
+22559,14,2026-11-28 14:00,Betis,local,Bernal,facundo-bernal,Mediocampista,titular,0.0,5
+22559,14,2026-11-28 14:00,Betis,local,Morante,jose-antonio-morante,Mediocampista,titular,0.0,5
+22559,14,2026-11-28 14:00,Betis,local,Morante,jose-antonio-morante,Mediocampista,nota_cronista,5.0,5
+22559,14,2026-11-28 14:00,Betis,local,Morante,jose-antonio-morante,Mediocampista,nota_sofascore,6.4,5
+22559,14,2026-11-28 14:00,Betis,local,Morante,jose-antonio-morante,Mediocampista,min,27.0,5
+22559,14,2026-11-28 14:00,Betis,local,Parrott,troy-parrott,Delantero,titular,0.0,5
+22559,14,2026-11-28 14:00,Betis,local,Parrott,troy-parrott,Delantero,nota_cronista,3.0,5
+22559,14,2026-11-28 14:00,Betis,local,Parrott,troy-parrott,Delantero,nota_sofascore,6.3,5
+22559,14,2026-11-28 14:00,Betis,local,Parrott,troy-parrott,Delantero,min,27.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Audero,emil-audero,Portero,titular,1.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Audero,emil-audero,Portero,nota_cronista,8.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Audero,emil-audero,Portero,nota_sofascore,8.3,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Audero,emil-audero,Portero,min,90.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Lejeune,florian-lejeune,Defensa,titular,1.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Lejeune,florian-lejeune,Defensa,nota_cronista,8.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Lejeune,florian-lejeune,Defensa,nota_sofascore,7.6,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Lejeune,florian-lejeune,Defensa,min,90.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Pedrosa,adria-pedrosa,Defensa,titular,1.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Pedrosa,adria-pedrosa,Defensa,nota_cronista,7.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Pedrosa,adria-pedrosa,Defensa,nota_sofascore,6.9,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Pedrosa,adria-pedrosa,Defensa,min,90.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Ratiu,andrei-florin,Defensa,titular,1.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Ratiu,andrei-florin,Defensa,nota_cronista,7.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Ratiu,andrei-florin,Defensa,nota_sofascore,7.5,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Ratiu,andrei-florin,Defensa,min,90.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Álvaro García,alvaro-garcia,Mediocampista,titular,1.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Álvaro García,alvaro-garcia,Mediocampista,nota_cronista,7.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Álvaro García,alvaro-garcia,Mediocampista,nota_sofascore,6.7,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Álvaro García,alvaro-garcia,Mediocampista,min,65.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Unai López,unai-lopez,Mediocampista,titular,1.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Unai López,unai-lopez,Mediocampista,nota_cronista,7.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Unai López,unai-lopez,Mediocampista,nota_sofascore,6.9,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Unai López,unai-lopez,Mediocampista,min,90.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Unai López,unai-lopez,Mediocampista,amarillas,1.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,De Frutos,jorge-de-frutos,Mediocampista,titular,1.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,De Frutos,jorge-de-frutos,Mediocampista,nota_cronista,8.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,De Frutos,jorge-de-frutos,Mediocampista,nota_sofascore,7.8,5
+22559,14,2026-11-28 14:00,Rayo,visitante,De Frutos,jorge-de-frutos,Mediocampista,min,90.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,De Frutos,jorge-de-frutos,Mediocampista,goles,1.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Isi,isi-palazon,Mediocampista,titular,1.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Isi,isi-palazon,Mediocampista,nota_cronista,6.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Isi,isi-palazon,Mediocampista,nota_sofascore,7.1,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Isi,isi-palazon,Mediocampista,min,73.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Isi,isi-palazon,Mediocampista,asis,1.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Isi,isi-palazon,Mediocampista,asis_sg,2.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Pathé Ciss,pathe-ciss,Mediocampista,titular,1.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Pathé Ciss,pathe-ciss,Mediocampista,nota_cronista,7.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Pathé Ciss,pathe-ciss,Mediocampista,nota_sofascore,7.7,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Pathé Ciss,pathe-ciss,Mediocampista,min,90.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Bouare,gnangoro-bouare,Mediocampista,titular,1.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Bouare,gnangoro-bouare,Mediocampista,nota_cronista,7.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Bouare,gnangoro-bouare,Mediocampista,nota_sofascore,6.8,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Bouare,gnangoro-bouare,Mediocampista,min,86.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Camello,sergio-camello,Delantero,titular,1.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Camello,sergio-camello,Delantero,nota_cronista,7.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Camello,sergio-camello,Delantero,nota_sofascore,6.5,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Camello,sergio-camello,Delantero,min,73.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Camello,sergio-camello,Delantero,amarillas,1.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Camello,sergio-camello,Delantero,tiros,3.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Cárdenas,dani-cardenas,Portero,titular,0.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Mujaid,mujaid-sadick,Defensa,titular,0.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Kumbulla,marash-kumbulla,Defensa,titular,0.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Balliu,ivan-balliu,Defensa,titular,0.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Vertrouwd,jozhua-vertrouwd,Defensa,titular,0.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Pedro Díaz,pedro-diaz,Mediocampista,titular,0.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Pedro Díaz,pedro-diaz,Mediocampista,nota_cronista,5.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Pedro Díaz,pedro-diaz,Mediocampista,nota_sofascore,6.7,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Pedro Díaz,pedro-diaz,Mediocampista,min,17.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Valentín,scar-valentin,Mediocampista,titular,0.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Valentín,scar-valentin,Mediocampista,nota_cronista,5.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Valentín,scar-valentin,Mediocampista,nota_sofascore,6.5,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Valentín,scar-valentin,Mediocampista,min,4.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Tsitaishvili,georgiy-tsitaishvili,Mediocampista,titular,0.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Tsitaishvili,georgiy-tsitaishvili,Mediocampista,nota_cronista,6.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Tsitaishvili,georgiy-tsitaishvili,Mediocampista,nota_sofascore,6.7,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Tsitaishvili,georgiy-tsitaishvili,Mediocampista,min,25.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Fran Pérez,fran-perez,Mediocampista,titular,0.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Rayane,rayane-belaid,Mediocampista,titular,0.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Nteka,randy-nteka,Delantero,titular,0.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Nteka,randy-nteka,Delantero,nota_cronista,5.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Nteka,randy-nteka,Delantero,nota_sofascore,6.3,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Nteka,randy-nteka,Delantero,min,17.0,5
+22559,14,2026-11-28 14:00,Rayo,visitante,Alemão,alemo,Delantero,titular,0.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Courtois,thibaut-courtois,Portero,titular,1.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Courtois,thibaut-courtois,Portero,nota_cronista,5.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Courtois,thibaut-courtois,Portero,nota_sofascore,6.1,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Courtois,thibaut-courtois,Portero,min,90.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Konaté,ibrahima-konate,Defensa,titular,1.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Konaté,ibrahima-konate,Defensa,nota_cronista,5.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Konaté,ibrahima-konate,Defensa,nota_sofascore,6.5,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Konaté,ibrahima-konate,Defensa,min,90.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Konaté,ibrahima-konate,Defensa,amarillas,1.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Cucurella,marc-cucurella,Defensa,titular,1.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Cucurella,marc-cucurella,Defensa,nota_cronista,6.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Cucurella,marc-cucurella,Defensa,nota_sofascore,7.8,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Cucurella,marc-cucurella,Defensa,min,90.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Huijsen,dean-huijsen,Defensa,titular,1.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Huijsen,dean-huijsen,Defensa,nota_cronista,4.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Huijsen,dean-huijsen,Defensa,nota_sofascore,7.5,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Huijsen,dean-huijsen,Defensa,min,90.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Valverde,federico-valverde,Mediocampista,titular,1.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Valverde,federico-valverde,Mediocampista,nota_cronista,5.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Valverde,federico-valverde,Mediocampista,nota_sofascore,6.9,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Valverde,federico-valverde,Mediocampista,min,90.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Brahim,brahim-diaz,Mediocampista,titular,1.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Brahim,brahim-diaz,Mediocampista,nota_cronista,5.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Brahim,brahim-diaz,Mediocampista,nota_sofascore,6.3,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Brahim,brahim-diaz,Mediocampista,min,45.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Bellingham,jude-bellingham,Mediocampista,titular,1.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Bellingham,jude-bellingham,Mediocampista,nota_cronista,5.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Bellingham,jude-bellingham,Mediocampista,nota_sofascore,6.5,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Bellingham,jude-bellingham,Mediocampista,min,88.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Bellingham,jude-bellingham,Mediocampista,asis,1.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Tchouaméni,aurelien-tchouameni,Mediocampista,titular,1.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Tchouaméni,aurelien-tchouameni,Mediocampista,nota_cronista,4.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Tchouaméni,aurelien-tchouameni,Mediocampista,nota_sofascore,6.9,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Tchouaméni,aurelien-tchouameni,Mediocampista,min,45.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Güler,arda-gler,Mediocampista,titular,1.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Güler,arda-gler,Mediocampista,nota_cronista,6.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Güler,arda-gler,Mediocampista,nota_sofascore,7.7,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Güler,arda-gler,Mediocampista,min,60.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Güler,arda-gler,Mediocampista,asis_sg,1.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Mbappé,kylian-mbappe,Delantero,titular,1.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Mbappé,kylian-mbappe,Delantero,nota_cronista,5.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Mbappé,kylian-mbappe,Delantero,nota_sofascore,8.1,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Mbappé,kylian-mbappe,Delantero,min,90.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Mbappé,kylian-mbappe,Delantero,goles,1.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Mbappé,kylian-mbappe,Delantero,asis_sg,1.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Mbappé,kylian-mbappe,Delantero,tiros,4.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Vinicius,vinicius-junior,Delantero,titular,1.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Vinicius,vinicius-junior,Delantero,nota_cronista,5.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Vinicius,vinicius-junior,Delantero,nota_sofascore,7.3,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Vinicius,vinicius-junior,Delantero,min,90.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Vinicius,vinicius-junior,Delantero,asis_sg,1.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Lunin,andriy-lunin,Portero,titular,0.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Mestre,sergio-mestre,Portero,titular,0.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Rüdiger,antonio-rudiger,Defensa,titular,0.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Dumfries,denzel-dumfries,Defensa,titular,0.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Militão,der-milito,Defensa,titular,0.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Mendy,ferland-mendy,Defensa,titular,0.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,A. F. Carreras,lvaro-fernandez-1,Defensa,titular,0.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Bernardo Silva,bernardo-silva,Mediocampista,titular,0.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Bernardo Silva,bernardo-silva,Mediocampista,nota_cronista,5.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Bernardo Silva,bernardo-silva,Mediocampista,nota_sofascore,7.4,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Bernardo Silva,bernardo-silva,Mediocampista,min,45.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Bernardo Silva,bernardo-silva,Mediocampista,amarillas,1.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Camavinga,eduardo-camavinga,Mediocampista,titular,0.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Thiago,thiago-pitarch,Mediocampista,titular,0.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Carlos Espí,carlos-espi,Delantero,titular,0.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Carlos Espí,carlos-espi,Delantero,nota_cronista,7.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Carlos Espí,carlos-espi,Delantero,nota_sofascore,6.1,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Carlos Espí,carlos-espi,Delantero,min,30.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Carlos Espí,carlos-espi,Delantero,tiros,2.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Y. Diomande,yan-diomande,Delantero,titular,0.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Y. Diomande,yan-diomande,Delantero,nota_cronista,8.0,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Y. Diomande,yan-diomande,Delantero,nota_sofascore,8.9,5
+22560,14,2026-11-28 21:00,Real Madrid,local,Y. Diomande,yan-diomande,Delantero,min,45.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Sivera,antonio-sivera,Portero,titular,1.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Sivera,antonio-sivera,Portero,nota_cronista,7.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Sivera,antonio-sivera,Portero,nota_sofascore,7.8,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Sivera,antonio-sivera,Portero,min,90.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Sivera,antonio-sivera,Portero,amarillas,1.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Jonny,jonny-castro,Defensa,titular,1.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Jonny,jonny-castro,Defensa,nota_cronista,6.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Jonny,jonny-castro,Defensa,nota_sofascore,6.9,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Jonny,jonny-castro,Defensa,min,90.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Jonny,jonny-castro,Defensa,amarillas,1.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Tenaglia,nahuel-tenaglia,Defensa,titular,1.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Tenaglia,nahuel-tenaglia,Defensa,nota_cronista,7.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Tenaglia,nahuel-tenaglia,Defensa,nota_sofascore,7.3,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Tenaglia,nahuel-tenaglia,Defensa,min,90.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Ángel Pérez,angel-perez-1,Mediocampista,titular,1.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Ángel Pérez,angel-perez-1,Mediocampista,nota_cronista,8.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Ángel Pérez,angel-perez-1,Mediocampista,nota_sofascore,8.4,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Ángel Pérez,angel-perez-1,Mediocampista,min,77.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Ángel Pérez,angel-perez-1,Mediocampista,goles,1.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Koski,ville-koski,Defensa,titular,1.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Koski,ville-koski,Defensa,nota_cronista,7.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Koski,ville-koski,Defensa,nota_sofascore,7.3,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Koski,ville-koski,Defensa,min,90.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Denis Suárez,denis-suarez,Mediocampista,titular,1.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Denis Suárez,denis-suarez,Mediocampista,nota_cronista,7.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Denis Suárez,denis-suarez,Mediocampista,nota_sofascore,6.9,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Denis Suárez,denis-suarez,Mediocampista,min,59.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Blanco,antonio-blanco,Mediocampista,titular,1.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Blanco,antonio-blanco,Mediocampista,nota_cronista,6.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Blanco,antonio-blanco,Mediocampista,nota_sofascore,6.6,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Blanco,antonio-blanco,Mediocampista,min,90.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Ibáñez,pablo-ibanez,Mediocampista,titular,1.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Ibáñez,pablo-ibanez,Mediocampista,nota_cronista,7.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Ibáñez,pablo-ibanez,Mediocampista,nota_sofascore,6.9,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Ibáñez,pablo-ibanez,Mediocampista,min,64.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Rebbach,abde-rebbach,Mediocampista,titular,1.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Rebbach,abde-rebbach,Mediocampista,nota_cronista,7.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Rebbach,abde-rebbach,Mediocampista,nota_sofascore,6.7,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Rebbach,abde-rebbach,Mediocampista,min,64.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Mariano,mariano-diaz,Delantero,titular,1.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Mariano,mariano-diaz,Delantero,nota_cronista,7.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Mariano,mariano-diaz,Delantero,nota_sofascore,7.2,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Mariano,mariano-diaz,Delantero,min,77.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Mariano,mariano-diaz,Delantero,asis,1.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Mariano,mariano-diaz,Delantero,asis_sg,1.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Toni Martinez,antonio-martinez,Delantero,titular,1.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Toni Martinez,antonio-martinez,Delantero,nota_cronista,8.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Toni Martinez,antonio-martinez,Delantero,nota_sofascore,7.5,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Toni Martinez,antonio-martinez,Delantero,min,90.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Toni Martinez,antonio-martinez,Delantero,goles,1.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Adrián,adrian-rodriguez,Portero,titular,0.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Montero,ruben-montero,Portero,titular,0.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Youssef,youssef-enriquez,Defensa,titular,0.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Youssef,youssef-enriquez,Defensa,nota_cronista,5.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Youssef,youssef-enriquez,Defensa,nota_sofascore,6.6,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Youssef,youssef-enriquez,Defensa,min,13.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Valentini,nicolas-valentini,Defensa,titular,0.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Valentini,nicolas-valentini,Defensa,nota_cronista,6.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Valentini,nicolas-valentini,Defensa,nota_sofascore,6.8,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Valentini,nicolas-valentini,Defensa,min,26.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Oláiz,xanet-olaiz,Defensa,titular,0.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Aleñá,carles-alena,Mediocampista,titular,0.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Guevara,ander-guevara,Mediocampista,titular,0.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Guevara,ander-guevara,Mediocampista,nota_cronista,6.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Guevara,ander-guevara,Mediocampista,nota_sofascore,6.5,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Guevara,ander-guevara,Mediocampista,min,31.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Diallo,selu-diallo,Mediocampista,titular,0.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Diallo,selu-diallo,Mediocampista,nota_cronista,6.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Diallo,selu-diallo,Mediocampista,nota_sofascore,6.3,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Diallo,selu-diallo,Mediocampista,min,26.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Diallo,selu-diallo,Mediocampista,amarillas,1.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Boyé,lucas-boye,Delantero,titular,0.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Miguel,miguel-rodriguez-1,Delantero,titular,0.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Aitor Mañas,aitor-manas,Delantero,titular,0.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Aitor Mañas,aitor-manas,Delantero,nota_cronista,5.0,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Aitor Mañas,aitor-manas,Delantero,nota_sofascore,6.2,5
+22560,14,2026-11-28 21:00,Alavés,visitante,Aitor Mañas,aitor-manas,Delantero,min,13.0,5
