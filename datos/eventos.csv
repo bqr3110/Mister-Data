@@ -20641,3 +20641,166 @@ partido,jornada,fecha,equipo,lado,jugador,slug,posicion,evento,cantidad,v
 22589,14,2026-11-29 14:00,Osasuna,visitante,Raúl García,raul-garcia-1,Delantero,nota_sofascore,6.4,5
 22589,14,2026-11-29 14:00,Osasuna,visitante,Raúl García,raul-garcia-1,Delantero,min,4.0,5
 22589,14,2026-11-29 14:00,Osasuna,visitante,Del Castillo,romain-del-castillo,Delantero,titular,0.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Remiro,alex-remiro,Portero,titular,1.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Remiro,alex-remiro,Portero,nota_cronista,3.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Remiro,alex-remiro,Portero,nota_sofascore,4.3,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Remiro,alex-remiro,Portero,min,90.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Sergio Gómez,sergio-gomez,Defensa,titular,1.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Sergio Gómez,sergio-gomez,Defensa,nota_cronista,5.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Sergio Gómez,sergio-gomez,Defensa,nota_sofascore,6.5,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Sergio Gómez,sergio-gomez,Defensa,min,90.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Jon Martín,jon-martin,Defensa,titular,1.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Jon Martín,jon-martin,Defensa,nota_cronista,5.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Jon Martín,jon-martin,Defensa,nota_sofascore,7.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Jon Martín,jon-martin,Defensa,min,90.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Aramburu,jon-aramburu,Defensa,titular,1.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Aramburu,jon-aramburu,Defensa,nota_cronista,4.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Aramburu,jon-aramburu,Defensa,nota_sofascore,5.7,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Aramburu,jon-aramburu,Defensa,min,61.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Aramburu,jon-aramburu,Defensa,amarillas,1.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,M. Sarr,mamadou-sarr,Defensa,titular,1.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,M. Sarr,mamadou-sarr,Defensa,nota_cronista,4.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,M. Sarr,mamadou-sarr,Defensa,nota_sofascore,6.7,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,M. Sarr,mamadou-sarr,Defensa,min,90.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Carlos Soler,carlos-soler,Mediocampista,titular,1.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Carlos Soler,carlos-soler,Mediocampista,nota_cronista,5.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Carlos Soler,carlos-soler,Mediocampista,nota_sofascore,7.1,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Carlos Soler,carlos-soler,Mediocampista,min,73.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Kubo,takefusa-kubo,Mediocampista,titular,1.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Kubo,takefusa-kubo,Mediocampista,nota_cronista,6.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Kubo,takefusa-kubo,Mediocampista,nota_sofascore,6.8,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Kubo,takefusa-kubo,Mediocampista,min,73.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Kubo,takefusa-kubo,Mediocampista,asis_sg,1.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,L. Sucic,luka-sucic,Mediocampista,titular,1.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,L. Sucic,luka-sucic,Mediocampista,nota_cronista,8.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,L. Sucic,luka-sucic,Mediocampista,nota_sofascore,7.5,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,L. Sucic,luka-sucic,Mediocampista,min,90.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,L. Sucic,luka-sucic,Mediocampista,goles,1.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,L. Sucic,luka-sucic,Mediocampista,tiros,2.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Gorrotxategi,jon-gorrotxategi,Mediocampista,titular,1.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Gorrotxategi,jon-gorrotxategi,Mediocampista,nota_cronista,5.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Gorrotxategi,jon-gorrotxategi,Mediocampista,nota_sofascore,6.7,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Gorrotxategi,jon-gorrotxategi,Mediocampista,min,82.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Guedes,goncalo-guedes,Delantero,titular,1.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Guedes,goncalo-guedes,Delantero,nota_cronista,7.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Guedes,goncalo-guedes,Delantero,nota_sofascore,6.5,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Guedes,goncalo-guedes,Delantero,min,90.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Guedes,goncalo-guedes,Delantero,tiros,2.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Óskarsson,orri-steinn-skarsson,Delantero,titular,1.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Óskarsson,orri-steinn-skarsson,Delantero,nota_cronista,5.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Óskarsson,orri-steinn-skarsson,Delantero,nota_sofascore,6.5,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Óskarsson,orri-steinn-skarsson,Delantero,min,45.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Marrero,unai-marrero,Portero,titular,0.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Fraga,aitor-fraga,Portero,titular,0.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Zubeldia,igor-zubeldia,Defensa,titular,0.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Aihen,aihen-munoz,Defensa,titular,0.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Pacheco,jon-pacheco,Defensa,titular,0.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Fort,hector-fort,Defensa,titular,0.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Fort,hector-fort,Defensa,nota_cronista,5.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Fort,hector-fort,Defensa,nota_sofascore,6.4,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Fort,hector-fort,Defensa,min,29.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Dani Díaz,dani-diaz,Mediocampista,titular,0.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Dani Díaz,dani-diaz,Mediocampista,nota_sofascore,7.4,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Kita,kazunari-kita,Defensa,titular,0.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Turrientes,benat-turrientes,Mediocampista,titular,0.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Turrientes,benat-turrientes,Mediocampista,nota_sofascore,6.6,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Turrientes,benat-turrientes,Mediocampista,min,8.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Zakharyan,arsen-zakharyan,Mediocampista,titular,0.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Zakharyan,arsen-zakharyan,Mediocampista,nota_cronista,5.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Zakharyan,arsen-zakharyan,Mediocampista,nota_sofascore,6.3,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Zakharyan,arsen-zakharyan,Mediocampista,min,17.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Marín,pablo-marin,Mediocampista,titular,0.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Lebarbier,alex-lebarbier,Mediocampista,titular,0.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Ochieng,job-ochieng,Mediocampista,titular,0.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Oyarzabal,mikel-oyarzabal,Delantero,titular,0.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Oyarzabal,mikel-oyarzabal,Delantero,nota_cronista,7.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Oyarzabal,mikel-oyarzabal,Delantero,nota_sofascore,7.5,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Oyarzabal,mikel-oyarzabal,Delantero,min,45.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Oyarzabal,mikel-oyarzabal,Delantero,asis,2.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Oyarzabal,mikel-oyarzabal,Delantero,asis_sg,1.0,5
+22588,14,2026-11-29 21:00,Real Sociedad,local,Oyarzabal,mikel-oyarzabal,Delantero,tiros,3.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Vlachodimos,odysseas-vlachodimos,Portero,titular,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Vlachodimos,odysseas-vlachodimos,Portero,nota_cronista,7.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Vlachodimos,odysseas-vlachodimos,Portero,nota_sofascore,6.4,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Vlachodimos,odysseas-vlachodimos,Portero,min,90.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Vlachodimos,odysseas-vlachodimos,Portero,amarillas,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Iglesias,juan-iglesias,Defensa,titular,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Iglesias,juan-iglesias,Defensa,nota_cronista,9.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Iglesias,juan-iglesias,Defensa,nota_sofascore,7.2,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Iglesias,juan-iglesias,Defensa,min,90.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Iglesias,juan-iglesias,Defensa,asis,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Kike Salas,kike-salas,Defensa,titular,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Kike Salas,kike-salas,Defensa,nota_cronista,7.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Kike Salas,kike-salas,Defensa,nota_sofascore,7.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Kike Salas,kike-salas,Defensa,min,90.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Kike Salas,kike-salas,Defensa,amarillas,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Suazo,gabriel-suazo,Defensa,titular,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Suazo,gabriel-suazo,Defensa,nota_cronista,7.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Suazo,gabriel-suazo,Defensa,nota_sofascore,7.3,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Suazo,gabriel-suazo,Defensa,min,90.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Castrín,andres-castrin,Defensa,titular,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Castrín,andres-castrin,Defensa,nota_cronista,7.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Castrín,andres-castrin,Defensa,nota_sofascore,6.5,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Castrín,andres-castrin,Defensa,min,90.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Castrín,andres-castrin,Defensa,amarillas,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Guridi,jon-guridi,Mediocampista,titular,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Guridi,jon-guridi,Mediocampista,nota_cronista,7.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Guridi,jon-guridi,Mediocampista,nota_sofascore,6.3,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Guridi,jon-guridi,Mediocampista,min,61.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Agoume,lucien-agoume,Mediocampista,titular,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Agoume,lucien-agoume,Mediocampista,nota_cronista,8.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Agoume,lucien-agoume,Mediocampista,nota_sofascore,7.5,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Agoume,lucien-agoume,Mediocampista,min,90.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Agoume,lucien-agoume,Mediocampista,asis,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Agoume,lucien-agoume,Mediocampista,asis_sg,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Félix Correia,felix-correia,Mediocampista,titular,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Félix Correia,felix-correia,Mediocampista,nota_cronista,7.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Félix Correia,felix-correia,Mediocampista,nota_sofascore,7.6,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Félix Correia,felix-correia,Mediocampista,min,80.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Félix Correia,felix-correia,Mediocampista,goles,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Fofana,youssouf-fofana,Mediocampista,titular,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Fofana,youssouf-fofana,Mediocampista,nota_cronista,8.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Fofana,youssouf-fofana,Mediocampista,nota_sofascore,7.5,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Fofana,youssouf-fofana,Mediocampista,min,89.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Fofana,youssouf-fofana,Mediocampista,goles,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Fofana,youssouf-fofana,Mediocampista,asis_sg,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Fofana,youssouf-fofana,Mediocampista,amarillas,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Vargas,ruben-vargas,Mediocampista,titular,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Vargas,ruben-vargas,Mediocampista,nota_cronista,8.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Vargas,ruben-vargas,Mediocampista,nota_sofascore,7.4,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Vargas,ruben-vargas,Mediocampista,min,80.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Vargas,ruben-vargas,Mediocampista,goles,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Stassin,lucas-stassin,Delantero,titular,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Stassin,lucas-stassin,Delantero,nota_cronista,6.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Stassin,lucas-stassin,Delantero,nota_sofascore,5.8,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Stassin,lucas-stassin,Delantero,min,61.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Rafa,rafael-romero,Portero,titular,0.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Fran González,fran-gonzalez-2,Portero,titular,0.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Cardoso,fabio-cardoso,Defensa,titular,0.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Julio Díaz,julio-diaz,Defensa,titular,0.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Sangante,arouna-sangante,Defensa,titular,0.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Sangante,arouna-sangante,Defensa,min,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Adrián Pérez,adrian-perez-3,Defensa,titular,0.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Kochorashvili,giorgi-kochorashvili-1,Mediocampista,titular,0.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Kochorashvili,giorgi-kochorashvili-1,Mediocampista,nota_cronista,7.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Kochorashvili,giorgi-kochorashvili-1,Mediocampista,nota_sofascore,6.4,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Kochorashvili,giorgi-kochorashvili-1,Mediocampista,min,29.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Manu Bueno,manu-bueno,Mediocampista,titular,0.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Ejuke,chidera-ejuke,Mediocampista,titular,0.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Ejuke,chidera-ejuke,Mediocampista,nota_cronista,5.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Ejuke,chidera-ejuke,Mediocampista,nota_sofascore,6.4,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Ejuke,chidera-ejuke,Mediocampista,min,10.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Scuri,marc-scuri,Mediocampista,titular,0.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Peque,peque,Mediocampista,titular,0.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Peque,peque,Mediocampista,nota_cronista,6.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Peque,peque,Mediocampista,nota_sofascore,7.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Peque,peque,Mediocampista,min,10.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Peque,peque,Mediocampista,asis,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Peque,peque,Mediocampista,asis_sg,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Romero,isaac-romero,Delantero,titular,0.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Romero,isaac-romero,Delantero,nota_cronista,8.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Romero,isaac-romero,Delantero,nota_sofascore,7.4,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Romero,isaac-romero,Delantero,min,29.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Romero,isaac-romero,Delantero,goles,1.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Romero,isaac-romero,Delantero,tiros,2.0,5
+22588,14,2026-11-29 21:00,Sevilla,visitante,Ure,robbie-ure,Delantero,titular,0.0,5
