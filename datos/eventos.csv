@@ -20804,3 +20804,146 @@ partido,jornada,fecha,equipo,lado,jugador,slug,posicion,evento,cantidad,v
 22588,14,2026-11-29 21:00,Sevilla,visitante,Romero,isaac-romero,Delantero,goles,1.0,5
 22588,14,2026-11-29 21:00,Sevilla,visitante,Romero,isaac-romero,Delantero,tiros,2.0,5
 22588,14,2026-11-29 21:00,Sevilla,visitante,Ure,robbie-ure,Delantero,titular,0.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Fortuño,ngel-fortuno,Portero,titular,1.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Fortuño,ngel-fortuno,Portero,nota_cronista,8.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Fortuño,ngel-fortuno,Portero,nota_sofascore,7.4,5
+22556,14,2026-11-30 21:00,Espanyol,local,Fortuño,ngel-fortuno,Portero,min,90.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Cabrera,leandro-cabrera,Defensa,titular,1.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Cabrera,leandro-cabrera,Defensa,nota_cronista,5.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Cabrera,leandro-cabrera,Defensa,nota_sofascore,7.4,5
+22556,14,2026-11-30 21:00,Espanyol,local,Cabrera,leandro-cabrera,Defensa,min,90.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Cabrera,leandro-cabrera,Defensa,amarillas,1.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,El Hilali,omar-el-hilali,Defensa,titular,1.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,El Hilali,omar-el-hilali,Defensa,nota_cronista,5.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,El Hilali,omar-el-hilali,Defensa,nota_sofascore,7.1,5
+22556,14,2026-11-30 21:00,Espanyol,local,El Hilali,omar-el-hilali,Defensa,min,90.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Hartman,quilindschy-hartman,Defensa,titular,1.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Hartman,quilindschy-hartman,Defensa,nota_cronista,5.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Hartman,quilindschy-hartman,Defensa,nota_sofascore,6.9,5
+22556,14,2026-11-30 21:00,Espanyol,local,Hartman,quilindschy-hartman,Defensa,min,90.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Hartman,quilindschy-hartman,Defensa,asis_sg,1.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Hinojo,roger-hinojo,Defensa,titular,1.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Hinojo,roger-hinojo,Defensa,nota_cronista,5.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Hinojo,roger-hinojo,Defensa,nota_sofascore,7.2,5
+22556,14,2026-11-30 21:00,Espanyol,local,Hinojo,roger-hinojo,Defensa,min,83.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Lozano,pol-lozano,Mediocampista,titular,1.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Lozano,pol-lozano,Mediocampista,nota_cronista,6.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Lozano,pol-lozano,Mediocampista,nota_sofascore,7.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Lozano,pol-lozano,Mediocampista,min,90.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Bryan,bryan-zaragoza,Mediocampista,titular,1.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Bryan,bryan-zaragoza,Mediocampista,nota_cronista,5.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Bryan,bryan-zaragoza,Mediocampista,nota_sofascore,6.5,5
+22556,14,2026-11-30 21:00,Espanyol,local,Bryan,bryan-zaragoza,Mediocampista,min,74.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Bryan,bryan-zaragoza,Mediocampista,asis_sg,1.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Bauzà,rafel-bauza,Mediocampista,titular,1.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Bauzà,rafel-bauza,Mediocampista,nota_cronista,6.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Bauzà,rafel-bauza,Mediocampista,nota_sofascore,6.9,5
+22556,14,2026-11-30 21:00,Espanyol,local,Bauzà,rafel-bauza,Mediocampista,min,74.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Álex Santiago,alejandro-santiago,Mediocampista,titular,1.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Álex Santiago,alejandro-santiago,Mediocampista,nota_cronista,5.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Álex Santiago,alejandro-santiago,Mediocampista,nota_sofascore,6.6,5
+22556,14,2026-11-30 21:00,Espanyol,local,Álex Santiago,alejandro-santiago,Mediocampista,min,62.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Álex Santiago,alejandro-santiago,Mediocampista,asis_sg,1.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Álex Santiago,alejandro-santiago,Mediocampista,amarillas,1.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Puado,javi-puado,Delantero,titular,1.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Puado,javi-puado,Delantero,nota_cronista,5.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Puado,javi-puado,Delantero,nota_sofascore,6.2,5
+22556,14,2026-11-30 21:00,Espanyol,local,Puado,javi-puado,Delantero,min,62.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Roberto,roberto-fernandez-1,Delantero,titular,1.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Roberto,roberto-fernandez-1,Delantero,nota_cronista,6.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Roberto,roberto-fernandez-1,Delantero,nota_sofascore,6.8,5
+22556,14,2026-11-30 21:00,Espanyol,local,Roberto,roberto-fernandez-1,Delantero,min,90.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Dmitrovic,marko-dmitrovic,Portero,titular,0.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Serred,,Portero,titular,0.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,U. Núñez,unai-nunez,Defensa,titular,0.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Gorosabel,andoni-gorosabel,Defensa,titular,0.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Drkusic,vanja-drkusic,Defensa,titular,0.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Pere Milla,pere-milla,Mediocampista,titular,0.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Edu Expósito,edu-exposito,Mediocampista,titular,0.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Edu Expósito,edu-exposito,Mediocampista,nota_cronista,5.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Edu Expósito,edu-exposito,Mediocampista,nota_sofascore,7.3,5
+22556,14,2026-11-30 21:00,Espanyol,local,Edu Expósito,edu-exposito,Mediocampista,min,16.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Edu Expósito,edu-exposito,Mediocampista,asis_sg,1.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Jofre,jofre-carreras,Mediocampista,titular,0.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Jofre,jofre-carreras,Mediocampista,nota_cronista,6.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Jofre,jofre-carreras,Mediocampista,nota_sofascore,6.5,5
+22556,14,2026-11-30 21:00,Espanyol,local,Jofre,jofre-carreras,Mediocampista,min,16.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Javier Hernández,javier-hernandez,Mediocampista,titular,0.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Javier Hernández,javier-hernandez,Mediocampista,nota_cronista,5.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Javier Hernández,javier-hernandez,Mediocampista,nota_sofascore,6.5,5
+22556,14,2026-11-30 21:00,Espanyol,local,Javier Hernández,javier-hernandez,Mediocampista,min,28.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Moscardo,gabriel-moscardo,Mediocampista,titular,0.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Marcos,marcos-fernandez-1,Delantero,titular,0.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Marcos,marcos-fernandez-1,Delantero,nota_cronista,5.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Marcos,marcos-fernandez-1,Delantero,nota_sofascore,6.6,5
+22556,14,2026-11-30 21:00,Espanyol,local,Marcos,marcos-fernandez-1,Delantero,min,7.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Dolan,tyrhys-dolan,Mediocampista,titular,0.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Dolan,tyrhys-dolan,Mediocampista,nota_cronista,6.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Dolan,tyrhys-dolan,Mediocampista,nota_sofascore,6.7,5
+22556,14,2026-11-30 21:00,Espanyol,local,Dolan,tyrhys-dolan,Mediocampista,min,28.0,5
+22556,14,2026-11-30 21:00,Espanyol,local,Makar,makar-vladislavovich-kotovshchikov,Delantero,titular,0.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Soria,david-soria,Portero,titular,1.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Soria,david-soria,Portero,nota_cronista,8.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Soria,david-soria,Portero,nota_sofascore,8.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Soria,david-soria,Portero,min,90.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Mojica,johan-mojica,Defensa,titular,1.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Mojica,johan-mojica,Defensa,nota_cronista,6.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Mojica,johan-mojica,Defensa,nota_sofascore,6.9,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Mojica,johan-mojica,Defensa,min,90.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Gudelj,nemanja-gudelj,Mediocampista,titular,1.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Gudelj,nemanja-gudelj,Mediocampista,nota_cronista,5.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Gudelj,nemanja-gudelj,Mediocampista,nota_sofascore,7.1,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Gudelj,nemanja-gudelj,Mediocampista,min,90.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Andrés García,andres-garcia,Defensa,titular,1.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Andrés García,andres-garcia,Defensa,nota_cronista,5.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Andrés García,andres-garcia,Defensa,nota_sofascore,7.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Andrés García,andres-garcia,Defensa,min,90.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Andrés García,andres-garcia,Defensa,amarillas,1.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Romero,zaid-romero,Defensa,titular,1.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Romero,zaid-romero,Defensa,nota_cronista,6.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Romero,zaid-romero,Defensa,nota_sofascore,7.6,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Romero,zaid-romero,Defensa,min,90.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Boselli,sebastian-boselli,Defensa,titular,1.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Boselli,sebastian-boselli,Defensa,nota_cronista,5.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Boselli,sebastian-boselli,Defensa,nota_sofascore,7.7,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Boselli,sebastian-boselli,Defensa,min,90.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Terrats,terrats,Mediocampista,titular,1.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Terrats,terrats,Mediocampista,nota_cronista,6.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Terrats,terrats,Mediocampista,nota_sofascore,6.8,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Terrats,terrats,Mediocampista,min,90.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Mangala,orel-mangala,Mediocampista,titular,1.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Mangala,orel-mangala,Mediocampista,nota_cronista,5.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Mangala,orel-mangala,Mediocampista,nota_sofascore,7.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Mangala,orel-mangala,Mediocampista,min,90.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Mangala,orel-mangala,Mediocampista,amarillas,1.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Mario Martín,mario-martin,Mediocampista,titular,1.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Mario Martín,mario-martin,Mediocampista,nota_cronista,5.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Mario Martín,mario-martin,Mediocampista,nota_sofascore,6.6,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Mario Martín,mario-martin,Mediocampista,min,70.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Enes Ünal,enes-unal,Delantero,titular,1.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Enes Ünal,enes-unal,Delantero,nota_cronista,5.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Enes Ünal,enes-unal,Delantero,nota_sofascore,7.1,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Enes Ünal,enes-unal,Delantero,min,70.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Satriano,martin-satriano,Delantero,titular,1.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Satriano,martin-satriano,Delantero,nota_cronista,5.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Satriano,martin-satriano,Delantero,nota_sofascore,6.1,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Satriano,martin-satriano,Delantero,min,90.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Satriano,martin-satriano,Delantero,amarillas,1.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Ferrer,diego-ferrer,Portero,titular,0.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Letácek,jiri-letacek,Portero,titular,0.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Femenia,kiko-femenia,Defensa,titular,0.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Abqar,abdel-abqar,Defensa,titular,0.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Sazonov,saba-sazonov,Defensa,titular,0.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Valou,jean-ives-valou,Defensa,titular,0.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Davinchi,davinchi,Defensa,titular,0.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Francho,francho-serrano,Mediocampista,titular,0.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Francho,francho-serrano,Mediocampista,nota_cronista,6.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Francho,francho-serrano,Mediocampista,nota_sofascore,6.5,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Francho,francho-serrano,Mediocampista,min,20.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Risco,alberto-risco,Mediocampista,titular,0.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Mayoral,borja-mayoral,Delantero,titular,0.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Iván Azón,ivan-azon,Delantero,titular,0.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Iván Azón,ivan-azon,Delantero,nota_cronista,6.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Iván Azón,ivan-azon,Delantero,nota_sofascore,6.8,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Iván Azón,ivan-azon,Delantero,min,20.0,5
+22556,14,2026-11-30 21:00,Getafe,visitante,Danfakha,ibrahima-danfakha-,Delantero,titular,0.0,5
