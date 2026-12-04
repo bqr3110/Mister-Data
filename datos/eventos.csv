@@ -21256,3 +21256,73 @@ partido,jornada,fecha,equipo,lado,jugador,slug,posicion,evento,cantidad,v
 22678,23,2026-12-02 19:00,Real Madrid,visitante,Carlos Espí,carlos-espi,Delantero,nota_cronista,5.0,5
 22678,23,2026-12-02 19:00,Real Madrid,visitante,Carlos Espí,carlos-espi,Delantero,nota_sofascore,6.6,5
 22678,23,2026-12-02 19:00,Real Madrid,visitante,Carlos Espí,carlos-espi,Delantero,min,7.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Sivera,antonio-sivera,Portero,titular,1.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Sivera,antonio-sivera,Portero,nota_sofascore,6.5,5
+22592,15,2026-12-04 21:00,Alavés,local,Jonny,jonny-castro,Defensa,titular,1.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Jonny,jonny-castro,Defensa,nota_sofascore,6.6,5
+22592,15,2026-12-04 21:00,Alavés,local,Tenaglia,nahuel-tenaglia,Defensa,titular,1.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Tenaglia,nahuel-tenaglia,Defensa,nota_sofascore,6.7,5
+22592,15,2026-12-04 21:00,Alavés,local,Ángel Pérez,angel-perez-1,Defensa,titular,1.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Ángel Pérez,angel-perez-1,Defensa,nota_sofascore,6.6,5
+22592,15,2026-12-04 21:00,Alavés,local,Koski,ville-koski,Defensa,titular,1.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Koski,ville-koski,Defensa,nota_sofascore,6.6,5
+22592,15,2026-12-04 21:00,Alavés,local,Denis Suárez,denis-suarez,Mediocampista,titular,1.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Denis Suárez,denis-suarez,Mediocampista,nota_sofascore,6.5,5
+22592,15,2026-12-04 21:00,Alavés,local,Blanco,antonio-blanco,Mediocampista,titular,1.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Blanco,antonio-blanco,Mediocampista,nota_sofascore,6.3,5
+22592,15,2026-12-04 21:00,Alavés,local,Ibáñez,pablo-ibanez,Mediocampista,titular,1.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Ibáñez,pablo-ibanez,Mediocampista,nota_sofascore,6.6,5
+22592,15,2026-12-04 21:00,Alavés,local,Rebbach,abde-rebbach,Mediocampista,titular,1.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Rebbach,abde-rebbach,Mediocampista,nota_sofascore,6.7,5
+22592,15,2026-12-04 21:00,Alavés,local,Toni Martinez,antonio-martinez,Delantero,titular,1.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Toni Martinez,antonio-martinez,Delantero,nota_sofascore,6.8,5
+22592,15,2026-12-04 21:00,Alavés,local,Boyé,lucas-boye,Delantero,titular,1.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Boyé,lucas-boye,Delantero,nota_sofascore,6.8,5
+22592,15,2026-12-04 21:00,Alavés,local,Boyé,lucas-boye,Delantero,goles,1.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Adrián,adrian-rodriguez,Portero,titular,0.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Youssef,youssef-enriquez,Defensa,titular,0.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Valentini,nicolas-valentini,Defensa,titular,0.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Ballestero,carlos-ballestero-1,Defensa,titular,0.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Oláiz,xanet-olaiz,Defensa,titular,0.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Aleñá,carles-alena,Mediocampista,titular,0.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Guevara,ander-guevara,Mediocampista,titular,0.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Protesoni,carlos-benavidez,Mediocampista,titular,0.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Diallo,selu-diallo,Mediocampista,titular,0.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Mariano,mariano-diaz,Delantero,titular,0.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Miguel,miguel-rodriguez-1,Delantero,titular,0.0,5
+22592,15,2026-12-04 21:00,Alavés,local,Aitor Mañas,aitor-manas,Delantero,titular,0.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Fortuño,ngel-fortuno,Portero,titular,1.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Fortuño,ngel-fortuno,Portero,nota_sofascore,6.4,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,El Hilali,omar-el-hilali,Defensa,titular,1.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,El Hilali,omar-el-hilali,Defensa,nota_sofascore,6.3,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Drkusic,vanja-drkusic,Defensa,titular,1.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Drkusic,vanja-drkusic,Defensa,nota_sofascore,6.2,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Riedel,clemens-riedel,Defensa,titular,1.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Riedel,clemens-riedel,Defensa,nota_sofascore,6.3,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Pere Milla,pere-milla,Mediocampista,titular,1.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Pere Milla,pere-milla,Mediocampista,nota_sofascore,6.4,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Edu Expósito,edu-exposito,Mediocampista,titular,1.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Edu Expósito,edu-exposito,Mediocampista,nota_sofascore,6.5,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Javier Hernández,javier-hernandez,Mediocampista,titular,1.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Javier Hernández,javier-hernandez,Mediocampista,nota_sofascore,6.4,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Moscardo,gabriel-moscardo,Mediocampista,titular,1.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Moscardo,gabriel-moscardo,Mediocampista,nota_sofascore,6.7,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Álex Santiago,alejandro-santiago,Mediocampista,titular,1.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Álex Santiago,alejandro-santiago,Mediocampista,nota_sofascore,6.4,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Roberto,roberto-fernandez-1,Delantero,titular,1.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Roberto,roberto-fernandez-1,Delantero,nota_sofascore,6.4,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Dolan,tyrhys-dolan,Delantero,titular,1.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Dolan,tyrhys-dolan,Delantero,nota_sofascore,6.2,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Dmitrovic,marko-dmitrovic,Portero,titular,0.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Serred,,Portero,titular,0.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Cabrera,leandro-cabrera,Defensa,titular,0.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,U. Núñez,unai-nunez,Defensa,titular,0.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Gorosabel,andoni-gorosabel,Defensa,titular,0.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Hartman,quilindschy-hartman,Defensa,titular,0.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Lozano,pol-lozano,Mediocampista,titular,0.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Bryan,bryan-zaragoza,Mediocampista,titular,0.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Jofre,jofre-carreras,Mediocampista,titular,0.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Bauzà,rafel-bauza,Mediocampista,titular,0.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Puado,javi-puado,Delantero,titular,0.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Marcos,marcos-fernandez-1,Delantero,titular,0.0,5
+22592,15,2026-12-04 21:00,Espanyol,visitante,Makar,makar-vladislavovich-kotovshchikov,Delantero,titular,0.0,5
