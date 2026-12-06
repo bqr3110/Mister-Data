@@ -21740,3 +21740,167 @@ partido,jornada,fecha,equipo,lado,jugador,slug,posicion,evento,cantidad,v
 22599,15,2026-12-05 18:30,Real Sociedad,visitante,Óskarsson,ficha,Delantero,titular,0.0,5
 22599,15,2026-12-05 18:30,Real Sociedad,visitante,Óskarsson,ficha,Delantero,nota_sofascore,6.6,5
 22599,15,2026-12-05 18:30,Real Sociedad,visitante,Óskarsson,ficha,Delantero,min,15.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Joan Garcia,ficha,Portero,titular,1.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Joan Garcia,ficha,Portero,nota_cronista,7.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Joan Garcia,ficha,Portero,nota_sofascore,7.4,5
+22593,15,2026-12-05 21:00,Barcelona,local,Joan Garcia,ficha,Portero,min,90.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Joan Garcia,ficha,Portero,asis_sg,1.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Cancelo,ficha,Defensa,titular,1.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Cancelo,ficha,Defensa,nota_cronista,6.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Cancelo,ficha,Defensa,nota_sofascore,6.2,5
+22593,15,2026-12-05 21:00,Barcelona,local,Cancelo,ficha,Defensa,min,90.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Cancelo,ficha,Defensa,asis,1.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Koundé,ficha,Defensa,titular,1.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Koundé,ficha,Defensa,nota_cronista,6.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Koundé,ficha,Defensa,nota_sofascore,6.2,5
+22593,15,2026-12-05 21:00,Barcelona,local,Koundé,ficha,Defensa,min,90.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Eric Garcia,ficha,Defensa,titular,1.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Eric Garcia,ficha,Defensa,nota_cronista,7.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Eric Garcia,ficha,Defensa,nota_sofascore,7.3,5
+22593,15,2026-12-05 21:00,Barcelona,local,Eric Garcia,ficha,Defensa,min,80.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Cubarsí,ficha,Defensa,titular,1.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Cubarsí,ficha,Defensa,nota_cronista,7.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Cubarsí,ficha,Defensa,nota_sofascore,6.9,5
+22593,15,2026-12-05 21:00,Barcelona,local,Cubarsí,ficha,Defensa,min,90.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Rodri,ficha,Mediocampista,titular,1.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Rodri,ficha,Mediocampista,nota_cronista,7.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Rodri,ficha,Mediocampista,nota_sofascore,7.6,5
+22593,15,2026-12-05 21:00,Barcelona,local,Rodri,ficha,Mediocampista,min,72.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Gavi,ficha,Mediocampista,titular,1.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Gavi,ficha,Mediocampista,nota_cronista,8.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Gavi,ficha,Mediocampista,nota_sofascore,8.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Gavi,ficha,Mediocampista,min,56.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Gavi,ficha,Mediocampista,goles,1.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Gavi,ficha,Mediocampista,tiros,2.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Fermín,ficha,Mediocampista,titular,1.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Fermín,ficha,Mediocampista,nota_cronista,7.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Fermín,ficha,Mediocampista,nota_sofascore,7.6,5
+22593,15,2026-12-05 21:00,Barcelona,local,Fermín,ficha,Mediocampista,min,90.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Fermín,ficha,Mediocampista,asis,1.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Fermín,ficha,Mediocampista,asis_sg,1.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Fermín,ficha,Mediocampista,amarillas,1.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Gabriel Jesús,ficha,Delantero,titular,1.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Gabriel Jesús,ficha,Delantero,nota_cronista,5.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Gabriel Jesús,ficha,Delantero,nota_sofascore,6.1,5
+22593,15,2026-12-05 21:00,Barcelona,local,Gabriel Jesús,ficha,Delantero,min,56.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Gordon,ficha,Delantero,titular,1.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Gordon,ficha,Delantero,nota_cronista,8.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Gordon,ficha,Delantero,nota_sofascore,7.9,5
+22593,15,2026-12-05 21:00,Barcelona,local,Gordon,ficha,Delantero,min,72.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Gordon,ficha,Delantero,goles,1.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Adeyemi,ficha,Delantero,titular,1.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Adeyemi,ficha,Delantero,nota_cronista,7.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Adeyemi,ficha,Delantero,nota_sofascore,7.4,5
+22593,15,2026-12-05 21:00,Barcelona,local,Adeyemi,ficha,Delantero,min,90.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Adeyemi,ficha,Delantero,asis,1.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Adeyemi,ficha,Delantero,asis_sg,2.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Szczesny,ficha,Portero,titular,0.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Livakovic,ficha,Portero,titular,0.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Balde,ficha,Defensa,titular,0.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Martín,ficha,Defensa,titular,0.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Martín,ficha,Defensa,nota_cronista,6.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Martín,ficha,Defensa,nota_sofascore,6.6,5
+22593,15,2026-12-05 21:00,Barcelona,local,Martín,ficha,Defensa,min,18.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Martín,ficha,Defensa,asis_sg,1.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Álex Campos,alex-campos-1,Defensa,titular,0.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Olmo,ficha,Mediocampista,titular,0.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Olmo,ficha,Mediocampista,nota_cronista,6.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Olmo,ficha,Mediocampista,nota_sofascore,6.7,5
+22593,15,2026-12-05 21:00,Barcelona,local,Olmo,ficha,Mediocampista,min,18.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Pedri,ficha,Mediocampista,titular,0.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Pedri,ficha,Mediocampista,nota_cronista,7.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Pedri,ficha,Mediocampista,nota_sofascore,6.5,5
+22593,15,2026-12-05 21:00,Barcelona,local,Pedri,ficha,Mediocampista,min,34.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Goren,orian-goren,Mediocampista,titular,0.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Fariñas,ficha,Mediocampista,titular,0.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Fariñas,ficha,Mediocampista,nota_cronista,5.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Fariñas,ficha,Mediocampista,nota_sofascore,6.5,5
+22593,15,2026-12-05 21:00,Barcelona,local,Fariñas,ficha,Mediocampista,min,10.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Raphinha,ficha,Delantero,titular,0.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Raphinha,ficha,Delantero,nota_cronista,9.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Raphinha,ficha,Delantero,nota_sofascore,8.4,5
+22593,15,2026-12-05 21:00,Barcelona,local,Raphinha,ficha,Delantero,min,34.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Raphinha,ficha,Delantero,goles,2.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Raphinha,ficha,Delantero,tiros,2.0,5
+22593,15,2026-12-05 21:00,Barcelona,local,Bisiwu,ficha,Delantero,titular,0.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Radu,ficha,Portero,titular,1.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Radu,ficha,Portero,nota_cronista,5.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Radu,ficha,Portero,nota_sofascore,5.8,5
+22593,15,2026-12-05 21:00,Celta,visitante,Radu,ficha,Portero,min,90.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,M. Alonso,ficha,Defensa,titular,1.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,M. Alonso,ficha,Defensa,nota_cronista,5.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,M. Alonso,ficha,Defensa,nota_sofascore,6.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,M. Alonso,ficha,Defensa,min,45.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,M. Alonso,ficha,Defensa,amarillas,1.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Carreira,ficha,Defensa,titular,1.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Carreira,ficha,Defensa,nota_cronista,5.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Carreira,ficha,Defensa,nota_sofascore,6.7,5
+22593,15,2026-12-05 21:00,Celta,visitante,Carreira,ficha,Defensa,min,90.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Carreira,ficha,Defensa,asis_sg,1.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Á. Núñez,ficha,Defensa,titular,1.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Á. Núñez,ficha,Defensa,nota_cronista,5.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Á. Núñez,ficha,Defensa,nota_sofascore,6.3,5
+22593,15,2026-12-05 21:00,Celta,visitante,Á. Núñez,ficha,Defensa,min,45.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Javi Rodríguez,ficha,Defensa,titular,1.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Javi Rodríguez,ficha,Defensa,nota_cronista,5.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Javi Rodríguez,ficha,Defensa,nota_sofascore,6.1,5
+22593,15,2026-12-05 21:00,Celta,visitante,Javi Rodríguez,ficha,Defensa,min,90.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Rueda,ficha,Defensa,titular,1.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Rueda,ficha,Defensa,nota_cronista,6.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Rueda,ficha,Defensa,nota_sofascore,7.3,5
+22593,15,2026-12-05 21:00,Celta,visitante,Rueda,ficha,Defensa,min,90.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Rueda,ficha,Defensa,amarillas,1.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Rueda,ficha,Defensa,tiros,2.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Cáceres,ficha,Defensa,titular,1.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Cáceres,ficha,Defensa,nota_cronista,6.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Cáceres,ficha,Defensa,nota_sofascore,6.1,5
+22593,15,2026-12-05 21:00,Celta,visitante,Cáceres,ficha,Defensa,min,90.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Moriba,ficha,Mediocampista,titular,1.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Moriba,ficha,Mediocampista,nota_cronista,6.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Moriba,ficha,Mediocampista,nota_sofascore,6.9,5
+22593,15,2026-12-05 21:00,Celta,visitante,Moriba,ficha,Mediocampista,min,90.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Moriba,ficha,Mediocampista,amarillas,1.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Driouech,ficha,Delantero,titular,1.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Driouech,ficha,Delantero,nota_cronista,5.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Driouech,ficha,Delantero,nota_sofascore,6.9,5
+22593,15,2026-12-05 21:00,Celta,visitante,Driouech,ficha,Delantero,min,45.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Antañón,ficha,Mediocampista,titular,1.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Antañón,ficha,Mediocampista,nota_cronista,5.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Antañón,ficha,Mediocampista,nota_sofascore,6.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Antañón,ficha,Mediocampista,min,58.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Durán,ficha,Delantero,titular,1.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Durán,ficha,Delantero,nota_cronista,6.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Durán,ficha,Delantero,nota_sofascore,6.5,5
+22593,15,2026-12-05 21:00,Celta,visitante,Durán,ficha,Delantero,min,73.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Iván Villar,ficha,Portero,titular,0.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Bayindir,ficha,Portero,titular,0.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Galán,ficha,Defensa,titular,0.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Galán,ficha,Defensa,nota_cronista,5.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Galán,ficha,Defensa,nota_sofascore,5.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Galán,ficha,Defensa,min,45.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Galán,ficha,Defensa,amarillas,1.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Starfelt,ficha,Defensa,titular,0.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Lago,ficha,Defensa,titular,0.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Febas,ficha,Mediocampista,titular,0.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Hugo Álvarez,ficha,Mediocampista,titular,0.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Hugo Álvarez,ficha,Mediocampista,nota_cronista,6.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Hugo Álvarez,ficha,Mediocampista,nota_sofascore,6.4,5
+22593,15,2026-12-05 21:00,Celta,visitante,Hugo Álvarez,ficha,Mediocampista,min,45.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Swedberg,ficha,Mediocampista,titular,0.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Swedberg,ficha,Mediocampista,nota_cronista,6.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Swedberg,ficha,Mediocampista,nota_sofascore,7.5,5
+22593,15,2026-12-05 21:00,Celta,visitante,Swedberg,ficha,Mediocampista,min,45.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Swedberg,ficha,Mediocampista,goles,1.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Swedberg,ficha,Mediocampista,asis_sg,2.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,El-Abdellaoui,ficha,Mediocampista,titular,0.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Burcio,ficha,Mediocampista,titular,0.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Burcio,ficha,Mediocampista,nota_cronista,5.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Burcio,ficha,Mediocampista,nota_sofascore,6.8,5
+22593,15,2026-12-05 21:00,Celta,visitante,Burcio,ficha,Mediocampista,min,32.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Burcio,ficha,Mediocampista,amarillas,1.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Aspas,ficha,Delantero,titular,0.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Aspas,ficha,Delantero,nota_cronista,5.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Aspas,ficha,Delantero,nota_sofascore,6.7,5
+22593,15,2026-12-05 21:00,Celta,visitante,Aspas,ficha,Delantero,min,17.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Iglesias,ficha,Delantero,titular,0.0,5
+22593,15,2026-12-05 21:00,Celta,visitante,Jutglà,ficha,Delantero,titular,0.0,5
