@@ -22477,3 +22477,170 @@ partido,jornada,fecha,equipo,lado,jugador,slug,posicion,evento,cantidad,v
 22595,15,2026-12-06 14:00,Elche,visitante,Ponce,ficha,Delantero,min,17.0,5
 22595,15,2026-12-06 14:00,Elche,visitante,Osorio,ficha,Delantero,titular,0.0,5
 22595,15,2026-12-06 14:00,Elche,visitante,Piera,juan-piera-1,Delantero,titular,0.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Vlachodimos,ficha,Portero,titular,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Vlachodimos,ficha,Portero,nota_cronista,7.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Vlachodimos,ficha,Portero,nota_sofascore,6.5,5
+22598,15,2026-12-07 21:00,Sevilla,local,Vlachodimos,ficha,Portero,min,90.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Iglesias,ficha,Defensa,titular,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Iglesias,ficha,Defensa,nota_cronista,8.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Iglesias,ficha,Defensa,nota_sofascore,7.2,5
+22598,15,2026-12-07 21:00,Sevilla,local,Iglesias,ficha,Defensa,min,84.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Iglesias,ficha,Defensa,asis,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Iglesias,ficha,Defensa,asis_sg,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Kike Salas,ficha,Defensa,titular,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Kike Salas,ficha,Defensa,nota_cronista,7.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Kike Salas,ficha,Defensa,nota_sofascore,6.4,5
+22598,15,2026-12-07 21:00,Sevilla,local,Kike Salas,ficha,Defensa,min,90.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Kike Salas,ficha,Defensa,asis,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Kike Salas,ficha,Defensa,asis_sg,2.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Suazo,ficha,Defensa,titular,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Suazo,ficha,Defensa,nota_cronista,8.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Suazo,ficha,Defensa,nota_sofascore,8.4,5
+22598,15,2026-12-07 21:00,Sevilla,local,Suazo,ficha,Defensa,min,90.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Suazo,ficha,Defensa,goles,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Castrín,ficha,Defensa,titular,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Castrín,ficha,Defensa,nota_cronista,7.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Castrín,ficha,Defensa,nota_sofascore,6.9,5
+22598,15,2026-12-07 21:00,Sevilla,local,Castrín,ficha,Defensa,min,90.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Agoume,ficha,Mediocampista,titular,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Agoume,ficha,Mediocampista,nota_cronista,7.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Agoume,ficha,Mediocampista,nota_sofascore,7.6,5
+22598,15,2026-12-07 21:00,Sevilla,local,Agoume,ficha,Mediocampista,min,74.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Kochorashvili,ficha,Mediocampista,titular,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Kochorashvili,ficha,Mediocampista,nota_cronista,7.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Kochorashvili,ficha,Mediocampista,nota_sofascore,7.8,5
+22598,15,2026-12-07 21:00,Sevilla,local,Kochorashvili,ficha,Mediocampista,min,90.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Kochorashvili,ficha,Mediocampista,amarillas,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Félix Correia,ficha,Mediocampista,titular,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Félix Correia,ficha,Mediocampista,nota_cronista,6.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Félix Correia,ficha,Mediocampista,nota_sofascore,6.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Félix Correia,ficha,Mediocampista,min,65.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Félix Correia,ficha,Mediocampista,asis,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Félix Correia,ficha,Mediocampista,asis_sg,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Félix Correia,ficha,Mediocampista,tiros,2.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Fofana,ficha,Mediocampista,titular,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Fofana,ficha,Mediocampista,nota_cronista,8.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Fofana,ficha,Mediocampista,nota_sofascore,7.6,5
+22598,15,2026-12-07 21:00,Sevilla,local,Fofana,ficha,Mediocampista,min,90.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Fofana,ficha,Mediocampista,goles,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Vargas,ficha,Mediocampista,titular,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Vargas,ficha,Mediocampista,nota_cronista,9.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Vargas,ficha,Mediocampista,nota_sofascore,8.8,5
+22598,15,2026-12-07 21:00,Sevilla,local,Vargas,ficha,Mediocampista,min,74.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Vargas,ficha,Mediocampista,goles,2.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Vargas,ficha,Mediocampista,asis_sg,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Vargas,ficha,Mediocampista,amarillas,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Vargas,ficha,Mediocampista,tiros,2.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Stassin,ficha,Delantero,titular,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Stassin,ficha,Delantero,nota_cronista,6.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Stassin,ficha,Delantero,nota_sofascore,6.6,5
+22598,15,2026-12-07 21:00,Sevilla,local,Stassin,ficha,Delantero,min,65.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Stassin,ficha,Delantero,asis,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Stassin,ficha,Delantero,asis_sg,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Rafa,ficha,Portero,titular,0.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Fran González,ficha,Portero,titular,0.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Cardoso,ficha,Defensa,titular,0.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Julio Díaz,ficha,Defensa,titular,0.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Sangante,ficha,Defensa,titular,0.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Sangante,ficha,Defensa,nota_cronista,5.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Sangante,ficha,Defensa,nota_sofascore,6.5,5
+22598,15,2026-12-07 21:00,Sevilla,local,Sangante,ficha,Defensa,min,6.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Adrián Pérez,adrian-perez-3,Defensa,titular,0.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Guridi,ficha,Mediocampista,titular,0.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Manu Bueno,ficha,Mediocampista,titular,0.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Ejuke,ficha,Mediocampista,titular,0.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Ejuke,ficha,Mediocampista,nota_cronista,7.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Ejuke,ficha,Mediocampista,nota_sofascore,8.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Ejuke,ficha,Mediocampista,min,25.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Ejuke,ficha,Mediocampista,asis,2.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Ejuke,ficha,Mediocampista,asis_sg,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Guillén,ficha,Mediocampista,titular,0.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Scuri,marc-scuri,Mediocampista,titular,0.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Peque,ficha,Mediocampista,titular,0.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Peque,ficha,Mediocampista,nota_cronista,7.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Peque,ficha,Mediocampista,nota_sofascore,7.6,5
+22598,15,2026-12-07 21:00,Sevilla,local,Peque,ficha,Mediocampista,min,16.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Peque,ficha,Mediocampista,goles,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Romero,ficha,Delantero,titular,0.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Romero,ficha,Delantero,nota_cronista,7.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Romero,ficha,Delantero,nota_sofascore,7.1,5
+22598,15,2026-12-07 21:00,Sevilla,local,Romero,ficha,Delantero,min,25.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Romero,ficha,Delantero,goles,1.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Ure,ficha,Delantero,titular,0.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Ure,ficha,Delantero,nota_cronista,5.0,5
+22598,15,2026-12-07 21:00,Sevilla,local,Ure,ficha,Delantero,nota_sofascore,6.4,5
+22598,15,2026-12-07 21:00,Sevilla,local,Ure,ficha,Delantero,min,16.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Herrero,ficha,Portero,titular,1.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Herrero,ficha,Portero,nota_cronista,4.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Herrero,ficha,Portero,nota_sofascore,4.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Herrero,ficha,Portero,min,90.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Murillo,ficha,Defensa,titular,1.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Murillo,ficha,Defensa,nota_cronista,3.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Murillo,ficha,Defensa,nota_sofascore,5.3,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Murillo,ficha,Defensa,min,90.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Murillo,ficha,Defensa,amarillas,1.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Puga,ficha,Defensa,titular,1.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Puga,ficha,Defensa,nota_cronista,4.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Puga,ficha,Defensa,nota_sofascore,6.3,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Puga,ficha,Defensa,min,80.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Puga,ficha,Defensa,amarillas,1.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Recio,ficha,Defensa,titular,1.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Recio,ficha,Defensa,nota_cronista,3.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Recio,ficha,Defensa,nota_sofascore,5.7,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Recio,ficha,Defensa,min,56.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Recio,ficha,Defensa,amarillas,1.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Joaquín,ficha,Mediocampista,titular,1.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Joaquín,ficha,Mediocampista,nota_cronista,4.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Joaquín,ficha,Mediocampista,nota_sofascore,6.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Joaquín,ficha,Mediocampista,min,56.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Pablo Martínez,ficha,Mediocampista,titular,1.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Pablo Martínez,ficha,Mediocampista,nota_cronista,2.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Pablo Martínez,ficha,Mediocampista,nota_sofascore,6.1,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Pablo Martínez,ficha,Mediocampista,min,90.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Cajuste,ficha,Mediocampista,titular,1.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Cajuste,ficha,Mediocampista,nota_cronista,3.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Cajuste,ficha,Mediocampista,nota_sofascore,7.8,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Cajuste,ficha,Mediocampista,min,70.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Larrubia,ficha,Mediocampista,titular,1.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Larrubia,ficha,Mediocampista,nota_cronista,4.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Larrubia,ficha,Mediocampista,nota_sofascore,6.3,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Larrubia,ficha,Mediocampista,min,90.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Merino,ficha,Mediocampista,titular,1.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Merino,ficha,Mediocampista,nota_cronista,3.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Merino,ficha,Mediocampista,nota_sofascore,6.5,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Merino,ficha,Mediocampista,min,70.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Niño,ficha,Delantero,titular,1.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Niño,ficha,Delantero,nota_cronista,4.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Niño,ficha,Delantero,nota_sofascore,6.9,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Niño,ficha,Delantero,min,90.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Chupete,ficha,Delantero,titular,1.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Chupete,ficha,Delantero,nota_cronista,5.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Chupete,ficha,Delantero,nota_sofascore,6.3,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Chupete,ficha,Delantero,min,90.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Carlos López,ficha,Portero,titular,0.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Céspedes,ficha,Portero,titular,0.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Galilea,ficha,Defensa,titular,0.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Calero,ficha,Defensa,titular,0.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Berrocal,ficha,Defensa,titular,0.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Berrocal,ficha,Defensa,nota_sofascore,6.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Berrocal,ficha,Defensa,min,10.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Salinas,ficha,Defensa,titular,0.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Salinas,ficha,Defensa,nota_cronista,3.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Salinas,ficha,Defensa,nota_sofascore,5.8,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Salinas,ficha,Defensa,min,34.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Óscar,oscar-gonzalez-1,Defensa,titular,0.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Enríquez,ficha,Mediocampista,titular,0.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Enríquez,ficha,Mediocampista,nota_cronista,3.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Enríquez,ficha,Mediocampista,nota_sofascore,6.4,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Enríquez,ficha,Mediocampista,min,34.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Juan Cruz,ficha,Mediocampista,titular,0.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Juan Cruz,ficha,Mediocampista,nota_cronista,3.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Juan Cruz,ficha,Mediocampista,nota_sofascore,6.7,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Juan Cruz,ficha,Mediocampista,min,20.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Rafa Rodríguez,ficha,Mediocampista,titular,0.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Lorenzo,ficha,Mediocampista,titular,0.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Lorenzo,ficha,Mediocampista,nota_cronista,3.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Lorenzo,ficha,Mediocampista,nota_sofascore,6.5,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Lorenzo,ficha,Mediocampista,min,20.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Juani,juani,Mediocampista,titular,0.0,5
+22598,15,2026-12-07 21:00,Málaga,visitante,Jauregi,ficha,Delantero,titular,0.0,5
