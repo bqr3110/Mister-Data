@@ -22644,3 +22644,146 @@ partido,jornada,fecha,equipo,lado,jugador,slug,posicion,evento,cantidad,v
 22598,15,2026-12-07 21:00,Málaga,visitante,Lorenzo,ficha,Mediocampista,min,20.0,5
 22598,15,2026-12-07 21:00,Málaga,visitante,Juani,juani,Mediocampista,titular,0.0,5
 22598,15,2026-12-07 21:00,Málaga,visitante,Jauregi,ficha,Delantero,titular,0.0,5
+22602,16,2026-12-11 21:00,Elche,local,Dituro,ficha,Portero,titular,1.0,5
+22602,16,2026-12-11 21:00,Elche,local,Dituro,ficha,Portero,nota_cronista,7.0,5
+22602,16,2026-12-11 21:00,Elche,local,Dituro,ficha,Portero,nota_sofascore,7.7,5
+22602,16,2026-12-11 21:00,Elche,local,Dituro,ficha,Portero,min,90.0,5
+22602,16,2026-12-11 21:00,Elche,local,Bigas,ficha,Defensa,titular,1.0,5
+22602,16,2026-12-11 21:00,Elche,local,Bigas,ficha,Defensa,nota_cronista,5.0,5
+22602,16,2026-12-11 21:00,Elche,local,Bigas,ficha,Defensa,nota_sofascore,6.8,5
+22602,16,2026-12-11 21:00,Elche,local,Bigas,ficha,Defensa,min,45.0,5
+22602,16,2026-12-11 21:00,Elche,local,Chust,ficha,Defensa,titular,1.0,5
+22602,16,2026-12-11 21:00,Elche,local,Chust,ficha,Defensa,nota_cronista,6.0,5
+22602,16,2026-12-11 21:00,Elche,local,Chust,ficha,Defensa,nota_sofascore,7.1,5
+22602,16,2026-12-11 21:00,Elche,local,Chust,ficha,Defensa,min,90.0,5
+22602,16,2026-12-11 21:00,Elche,local,Sangaré,ficha,Defensa,titular,1.0,5
+22602,16,2026-12-11 21:00,Elche,local,Sangaré,ficha,Defensa,nota_cronista,6.0,5
+22602,16,2026-12-11 21:00,Elche,local,Sangaré,ficha,Defensa,nota_sofascore,7.8,5
+22602,16,2026-12-11 21:00,Elche,local,Sangaré,ficha,Defensa,min,73.0,5
+22602,16,2026-12-11 21:00,Elche,local,Revivo,ficha,Defensa,titular,1.0,5
+22602,16,2026-12-11 21:00,Elche,local,Revivo,ficha,Defensa,nota_cronista,5.0,5
+22602,16,2026-12-11 21:00,Elche,local,Revivo,ficha,Defensa,nota_sofascore,7.0,5
+22602,16,2026-12-11 21:00,Elche,local,Revivo,ficha,Defensa,min,90.0,5
+22602,16,2026-12-11 21:00,Elche,local,Villar,ficha,Mediocampista,titular,1.0,5
+22602,16,2026-12-11 21:00,Elche,local,Villar,ficha,Mediocampista,nota_cronista,5.0,5
+22602,16,2026-12-11 21:00,Elche,local,Villar,ficha,Mediocampista,nota_sofascore,7.0,5
+22602,16,2026-12-11 21:00,Elche,local,Villar,ficha,Mediocampista,min,58.0,5
+22602,16,2026-12-11 21:00,Elche,local,Villar,ficha,Mediocampista,asis_sg,1.0,5
+22602,16,2026-12-11 21:00,Elche,local,Tete Morente,ficha,Mediocampista,titular,1.0,5
+22602,16,2026-12-11 21:00,Elche,local,Tete Morente,ficha,Mediocampista,nota_cronista,7.0,5
+22602,16,2026-12-11 21:00,Elche,local,Tete Morente,ficha,Mediocampista,nota_sofascore,8.0,5
+22602,16,2026-12-11 21:00,Elche,local,Tete Morente,ficha,Mediocampista,min,90.0,5
+22602,16,2026-12-11 21:00,Elche,local,Valera,ficha,Mediocampista,titular,1.0,5
+22602,16,2026-12-11 21:00,Elche,local,Valera,ficha,Mediocampista,nota_cronista,7.0,5
+22602,16,2026-12-11 21:00,Elche,local,Valera,ficha,Mediocampista,nota_sofascore,7.2,5
+22602,16,2026-12-11 21:00,Elche,local,Valera,ficha,Mediocampista,min,90.0,5
+22602,16,2026-12-11 21:00,Elche,local,Aguado,ficha,Mediocampista,titular,1.0,5
+22602,16,2026-12-11 21:00,Elche,local,Aguado,ficha,Mediocampista,nota_cronista,6.0,5
+22602,16,2026-12-11 21:00,Elche,local,Aguado,ficha,Mediocampista,nota_sofascore,7.1,5
+22602,16,2026-12-11 21:00,Elche,local,Aguado,ficha,Mediocampista,min,80.0,5
+22602,16,2026-12-11 21:00,Elche,local,Aguado,ficha,Mediocampista,amarillas,1.0,5
+22602,16,2026-12-11 21:00,Elche,local,Martim Neto,ficha,Mediocampista,titular,1.0,5
+22602,16,2026-12-11 21:00,Elche,local,Martim Neto,ficha,Mediocampista,nota_cronista,6.0,5
+22602,16,2026-12-11 21:00,Elche,local,Martim Neto,ficha,Mediocampista,nota_sofascore,6.5,5
+22602,16,2026-12-11 21:00,Elche,local,Martim Neto,ficha,Mediocampista,min,90.0,5
+22602,16,2026-12-11 21:00,Elche,local,Fer Niño,ficha,Delantero,titular,1.0,5
+22602,16,2026-12-11 21:00,Elche,local,Fer Niño,ficha,Delantero,nota_cronista,5.0,5
+22602,16,2026-12-11 21:00,Elche,local,Fer Niño,ficha,Delantero,nota_sofascore,6.7,5
+22602,16,2026-12-11 21:00,Elche,local,Fer Niño,ficha,Delantero,min,73.0,5
+22602,16,2026-12-11 21:00,Elche,local,Iturbe,ficha,Portero,titular,0.0,5
+22602,16,2026-12-11 21:00,Elche,local,Bambo,ficha,Defensa,titular,0.0,5
+22602,16,2026-12-11 21:00,Elche,local,Barzic,ficha,Defensa,titular,0.0,5
+22602,16,2026-12-11 21:00,Elche,local,Lomónaco,ficha,Defensa,titular,0.0,5
+22602,16,2026-12-11 21:00,Elche,local,Josan,ficha,Mediocampista,titular,0.0,5
+22602,16,2026-12-11 21:00,Elche,local,Josan,ficha,Mediocampista,nota_cronista,6.0,5
+22602,16,2026-12-11 21:00,Elche,local,Josan,ficha,Mediocampista,nota_sofascore,6.7,5
+22602,16,2026-12-11 21:00,Elche,local,Josan,ficha,Mediocampista,min,17.0,5
+22602,16,2026-12-11 21:00,Elche,local,Diangana,ficha,Mediocampista,titular,0.0,5
+22602,16,2026-12-11 21:00,Elche,local,Diangana,ficha,Mediocampista,nota_cronista,5.0,5
+22602,16,2026-12-11 21:00,Elche,local,Diangana,ficha,Mediocampista,nota_sofascore,6.5,5
+22602,16,2026-12-11 21:00,Elche,local,Diangana,ficha,Mediocampista,min,10.0,5
+22602,16,2026-12-11 21:00,Elche,local,Ali Houary,ficha,Mediocampista,titular,0.0,5
+22602,16,2026-12-11 21:00,Elche,local,Redondo,ficha,Mediocampista,titular,0.0,5
+22602,16,2026-12-11 21:00,Elche,local,Redondo,ficha,Mediocampista,nota_cronista,5.0,5
+22602,16,2026-12-11 21:00,Elche,local,Redondo,ficha,Mediocampista,nota_sofascore,7.1,5
+22602,16,2026-12-11 21:00,Elche,local,Redondo,ficha,Mediocampista,min,45.0,5
+22602,16,2026-12-11 21:00,Elche,local,Redondo,ficha,Mediocampista,amarillas,1.0,5
+22602,16,2026-12-11 21:00,Elche,local,Cepeda,ficha,Mediocampista,titular,0.0,5
+22602,16,2026-12-11 21:00,Elche,local,Morcillo,ficha,Mediocampista,titular,0.0,5
+22602,16,2026-12-11 21:00,Elche,local,Morcillo,ficha,Mediocampista,nota_cronista,5.0,5
+22602,16,2026-12-11 21:00,Elche,local,Morcillo,ficha,Mediocampista,nota_sofascore,6.7,5
+22602,16,2026-12-11 21:00,Elche,local,Morcillo,ficha,Mediocampista,min,32.0,5
+22602,16,2026-12-11 21:00,Elche,local,Ponce,ficha,Delantero,titular,0.0,5
+22602,16,2026-12-11 21:00,Elche,local,Osorio,ficha,Delantero,titular,0.0,5
+22602,16,2026-12-11 21:00,Elche,local,Osorio,ficha,Delantero,nota_sofascore,6.6,5
+22602,16,2026-12-11 21:00,Elche,local,Osorio,ficha,Delantero,min,17.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Vlachodimos,ficha,Portero,titular,1.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Vlachodimos,ficha,Portero,nota_cronista,6.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Vlachodimos,ficha,Portero,nota_sofascore,7.2,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Vlachodimos,ficha,Portero,min,90.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Iglesias,ficha,Defensa,titular,1.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Iglesias,ficha,Defensa,nota_cronista,6.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Iglesias,ficha,Defensa,nota_sofascore,7.6,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Iglesias,ficha,Defensa,min,90.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Kike Salas,ficha,Defensa,titular,1.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Kike Salas,ficha,Defensa,nota_cronista,7.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Kike Salas,ficha,Defensa,nota_sofascore,7.3,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Kike Salas,ficha,Defensa,min,90.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Suazo,ficha,Defensa,titular,1.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Suazo,ficha,Defensa,nota_cronista,5.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Suazo,ficha,Defensa,nota_sofascore,7.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Suazo,ficha,Defensa,min,90.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Suazo,ficha,Defensa,amarillas,1.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Castrín,ficha,Defensa,titular,1.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Castrín,ficha,Defensa,nota_cronista,7.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Castrín,ficha,Defensa,nota_sofascore,8.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Castrín,ficha,Defensa,min,90.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Agoume,ficha,Mediocampista,titular,1.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Agoume,ficha,Mediocampista,nota_cronista,5.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Agoume,ficha,Mediocampista,nota_sofascore,7.6,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Agoume,ficha,Mediocampista,min,90.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Kochorashvili,ficha,Mediocampista,titular,1.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Kochorashvili,ficha,Mediocampista,nota_cronista,6.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Kochorashvili,ficha,Mediocampista,nota_sofascore,6.8,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Kochorashvili,ficha,Mediocampista,min,72.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Félix Correia,ficha,Mediocampista,titular,1.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Félix Correia,ficha,Mediocampista,nota_cronista,6.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Félix Correia,ficha,Mediocampista,nota_sofascore,6.5,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Félix Correia,ficha,Mediocampista,min,82.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Fofana,ficha,Mediocampista,titular,1.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Fofana,ficha,Mediocampista,nota_cronista,7.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Fofana,ficha,Mediocampista,nota_sofascore,6.6,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Fofana,ficha,Mediocampista,min,90.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Vargas,ficha,Mediocampista,titular,1.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Vargas,ficha,Mediocampista,nota_cronista,6.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Vargas,ficha,Mediocampista,nota_sofascore,6.8,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Vargas,ficha,Mediocampista,min,73.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Stassin,ficha,Delantero,titular,1.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Stassin,ficha,Delantero,nota_cronista,5.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Stassin,ficha,Delantero,nota_sofascore,6.8,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Stassin,ficha,Delantero,min,61.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Rafa,ficha,Portero,titular,0.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Fran González,ficha,Portero,titular,0.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Cardoso,ficha,Defensa,titular,0.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Julio Díaz,ficha,Defensa,titular,0.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Sangante,ficha,Defensa,titular,0.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Adrián Pérez,adrian-perez-3,Defensa,titular,0.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Guridi,ficha,Mediocampista,titular,0.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Guridi,ficha,Mediocampista,nota_cronista,5.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Guridi,ficha,Mediocampista,nota_sofascore,6.6,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Guridi,ficha,Mediocampista,min,18.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Manu Bueno,ficha,Mediocampista,titular,0.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Ejuke,ficha,Mediocampista,titular,0.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Ejuke,ficha,Mediocampista,nota_cronista,6.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Ejuke,ficha,Mediocampista,nota_sofascore,6.5,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Ejuke,ficha,Mediocampista,min,17.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Scuri,marc-scuri,Mediocampista,titular,0.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Peque,ficha,Mediocampista,titular,0.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Peque,ficha,Mediocampista,nota_cronista,5.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Peque,ficha,Mediocampista,nota_sofascore,6.5,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Peque,ficha,Mediocampista,min,8.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Romero,ficha,Delantero,titular,0.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Romero,ficha,Delantero,nota_cronista,5.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Romero,ficha,Delantero,nota_sofascore,6.4,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Romero,ficha,Delantero,min,29.0,5
+22602,16,2026-12-11 21:00,Sevilla,visitante,Ure,ficha,Delantero,titular,0.0,5
