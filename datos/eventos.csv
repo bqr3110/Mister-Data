@@ -23409,3 +23409,447 @@ partido,jornada,fecha,equipo,lado,jugador,slug,posicion,evento,cantidad,v
 22609,16,2026-12-12 16:15,Rayo,visitante,Nteka,ficha,Delantero,nota_sofascore,6.4,5
 22609,16,2026-12-12 16:15,Rayo,visitante,Nteka,ficha,Delantero,min,21.0,5
 22609,16,2026-12-12 16:15,Rayo,visitante,Alemão,ficha,Delantero,titular,0.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Oblak,ficha,Portero,titular,1.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Oblak,ficha,Portero,nota_cronista,4.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Oblak,ficha,Portero,nota_sofascore,6.5,5
+22600,16,2026-12-13 14:00,Atlético,local,Oblak,ficha,Portero,min,90.0,5
+22600,16,2026-12-13 14:00,Atlético,local,M. Llorente,ficha,Defensa,titular,1.0,5
+22600,16,2026-12-13 14:00,Atlético,local,M. Llorente,ficha,Defensa,nota_cronista,4.0,5
+22600,16,2026-12-13 14:00,Atlético,local,M. Llorente,ficha,Defensa,nota_sofascore,6.5,5
+22600,16,2026-12-13 14:00,Atlético,local,M. Llorente,ficha,Defensa,min,54.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Grimaldo,ficha,Defensa,titular,1.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Grimaldo,ficha,Defensa,nota_cronista,7.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Grimaldo,ficha,Defensa,nota_sofascore,7.8,5
+22600,16,2026-12-13 14:00,Atlético,local,Grimaldo,ficha,Defensa,min,90.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Grimaldo,ficha,Defensa,goles,1.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Hancko,ficha,Defensa,titular,1.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Hancko,ficha,Defensa,nota_cronista,5.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Hancko,ficha,Defensa,nota_sofascore,6.5,5
+22600,16,2026-12-13 14:00,Atlético,local,Hancko,ficha,Defensa,min,90.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Romero,ficha,Defensa,titular,1.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Romero,ficha,Defensa,nota_cronista,4.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Romero,ficha,Defensa,nota_sofascore,6.6,5
+22600,16,2026-12-13 14:00,Atlético,local,Romero,ficha,Defensa,min,55.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Koke,ficha,Mediocampista,titular,1.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Koke,ficha,Mediocampista,nota_cronista,5.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Koke,ficha,Mediocampista,nota_sofascore,7.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Koke,ficha,Mediocampista,min,65.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Kang-In Lee,ficha,Mediocampista,titular,1.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Kang-In Lee,ficha,Mediocampista,nota_cronista,5.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Kang-In Lee,ficha,Mediocampista,nota_sofascore,7.5,5
+22600,16,2026-12-13 14:00,Atlético,local,Kang-In Lee,ficha,Mediocampista,min,90.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Kang-In Lee,ficha,Mediocampista,asis_sg,1.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Giuliano,ficha,Mediocampista,titular,1.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Giuliano,ficha,Mediocampista,nota_cronista,4.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Giuliano,ficha,Mediocampista,nota_sofascore,6.8,5
+22600,16,2026-12-13 14:00,Atlético,local,Giuliano,ficha,Mediocampista,min,55.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Giuliano,ficha,Mediocampista,amarillas,1.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Barrios,ficha,Mediocampista,titular,1.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Barrios,ficha,Mediocampista,nota_cronista,4.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Barrios,ficha,Mediocampista,nota_sofascore,6.9,5
+22600,16,2026-12-13 14:00,Atlético,local,Barrios,ficha,Mediocampista,min,75.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Barrios,ficha,Mediocampista,amarillas,1.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Cardoso,ficha,Mediocampista,titular,1.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Cardoso,ficha,Mediocampista,nota_cronista,4.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Cardoso,ficha,Mediocampista,nota_sofascore,6.1,5
+22600,16,2026-12-13 14:00,Atlético,local,Cardoso,ficha,Mediocampista,min,90.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Jonathan David,ficha,Delantero,titular,1.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Jonathan David,ficha,Delantero,nota_cronista,2.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Jonathan David,ficha,Delantero,nota_sofascore,6.2,5
+22600,16,2026-12-13 14:00,Atlético,local,Jonathan David,ficha,Delantero,min,90.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Jonathan David,ficha,Delantero,amarillas,1.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Musso,ficha,Portero,titular,0.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Esquivel,ficha,Portero,titular,0.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Le Normand,ficha,Defensa,titular,0.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Le Normand,ficha,Defensa,nota_cronista,5.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Le Normand,ficha,Defensa,nota_sofascore,7.5,5
+22600,16,2026-12-13 14:00,Atlético,local,Le Normand,ficha,Defensa,min,35.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Pubill,ficha,Defensa,titular,0.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Pubill,ficha,Defensa,nota_cronista,6.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Pubill,ficha,Defensa,nota_sofascore,6.7,5
+22600,16,2026-12-13 14:00,Atlético,local,Pubill,ficha,Defensa,min,35.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Dani Martínez,ficha,Defensa,titular,0.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Hueso,romeo-hueso,Defensa,titular,0.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Mendoza,ficha,Mediocampista,titular,0.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Mendoza,ficha,Mediocampista,nota_cronista,2.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Mendoza,ficha,Mediocampista,nota_sofascore,6.6,5
+22600,16,2026-12-13 14:00,Atlético,local,Mendoza,ficha,Mediocampista,min,25.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Hjulmand,ficha,Mediocampista,titular,0.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Hjulmand,ficha,Mediocampista,nota_cronista,4.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Hjulmand,ficha,Mediocampista,nota_sofascore,6.8,5
+22600,16,2026-12-13 14:00,Atlético,local,Hjulmand,ficha,Mediocampista,min,15.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Vargas,ficha,Mediocampista,titular,0.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Castillo,ficha,Mediocampista,titular,0.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Doménech,ficha,Delantero,titular,0.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Ortiz,ficha,Mediocampista,titular,0.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Ortiz,ficha,Mediocampista,nota_cronista,5.0,5
+22600,16,2026-12-13 14:00,Atlético,local,Ortiz,ficha,Mediocampista,nota_sofascore,6.3,5
+22600,16,2026-12-13 14:00,Atlético,local,Ortiz,ficha,Mediocampista,min,36.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Dimitrievski,ficha,Portero,titular,1.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Dimitrievski,ficha,Portero,nota_cronista,5.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Dimitrievski,ficha,Portero,nota_sofascore,5.8,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Dimitrievski,ficha,Portero,min,90.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Gayà,ficha,Defensa,titular,1.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Gayà,ficha,Defensa,nota_cronista,8.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Gayà,ficha,Defensa,nota_sofascore,6.3,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Gayà,ficha,Defensa,min,90.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Arnau,ficha,Defensa,titular,1.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Arnau,ficha,Defensa,nota_cronista,7.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Arnau,ficha,Defensa,nota_sofascore,7.6,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Arnau,ficha,Defensa,min,90.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Arnau,ficha,Defensa,asis_sg,1.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Copete,ficha,Defensa,titular,1.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Copete,ficha,Defensa,nota_cronista,7.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Copete,ficha,Defensa,nota_sofascore,5.8,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Copete,ficha,Defensa,min,90.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Tárrega,ficha,Defensa,titular,1.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Tárrega,ficha,Defensa,nota_cronista,8.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Tárrega,ficha,Defensa,nota_sofascore,6.7,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Tárrega,ficha,Defensa,min,90.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Rioja,ficha,Mediocampista,titular,1.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Rioja,ficha,Mediocampista,nota_cronista,7.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Rioja,ficha,Mediocampista,nota_sofascore,6.5,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Rioja,ficha,Mediocampista,min,75.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Rioja,ficha,Mediocampista,asis,1.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Rioja,ficha,Mediocampista,asis_sg,1.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Guido,ficha,Mediocampista,titular,1.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Guido,ficha,Mediocampista,nota_cronista,6.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Guido,ficha,Mediocampista,nota_sofascore,6.8,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Guido,ficha,Mediocampista,min,90.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Guido,ficha,Mediocampista,amarillas,1.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Javi Guerra,ficha,Mediocampista,titular,1.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Javi Guerra,ficha,Mediocampista,nota_cronista,7.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Javi Guerra,ficha,Mediocampista,nota_sofascore,6.4,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Javi Guerra,ficha,Mediocampista,min,65.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Ugrinic,ficha,Mediocampista,titular,1.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Ugrinic,ficha,Mediocampista,nota_cronista,7.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Ugrinic,ficha,Mediocampista,nota_sofascore,6.4,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Ugrinic,ficha,Mediocampista,min,75.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Danjuma,ficha,Delantero,titular,1.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Danjuma,ficha,Delantero,nota_cronista,10.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Danjuma,ficha,Delantero,nota_sofascore,7.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Danjuma,ficha,Delantero,min,84.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Danjuma,ficha,Delantero,goles,1.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Danjuma,ficha,Delantero,tiros,2.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Sadiq,ficha,Delantero,titular,1.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Sadiq,ficha,Delantero,nota_cronista,8.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Sadiq,ficha,Delantero,nota_sofascore,7.2,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Sadiq,ficha,Delantero,min,65.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Sadiq,ficha,Delantero,goles,1.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Rivero,ficha,Portero,titular,0.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Van Oevelen,ficha,Portero,titular,0.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Foulquier,ficha,Defensa,titular,0.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Maffeo,ficha,Defensa,titular,0.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Maffeo,ficha,Defensa,nota_cronista,6.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Maffeo,ficha,Defensa,nota_sofascore,6.8,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Maffeo,ficha,Defensa,min,15.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Diakhaby,ficha,Defensa,titular,0.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,De Haas,ficha,Defensa,titular,0.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Pepelu,ficha,Mediocampista,titular,0.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Pepelu,ficha,Mediocampista,nota_cronista,6.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Pepelu,ficha,Mediocampista,nota_sofascore,6.7,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Pepelu,ficha,Mediocampista,min,25.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Elliott,ficha,Mediocampista,titular,0.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Otorbi,ficha,Mediocampista,titular,0.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Mayol,ficha,Mediocampista,titular,0.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Mayol,ficha,Mediocampista,nota_cronista,6.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Mayol,ficha,Mediocampista,nota_sofascore,6.5,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Mayol,ficha,Mediocampista,min,15.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Raba,ficha,Delantero,titular,0.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Raba,ficha,Delantero,nota_cronista,5.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Raba,ficha,Delantero,nota_sofascore,6.4,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Raba,ficha,Delantero,min,6.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Duro,ficha,Delantero,titular,0.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Duro,ficha,Delantero,nota_cronista,0.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Duro,ficha,Delantero,nota_sofascore,5.9,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Duro,ficha,Delantero,min,22.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Duro,ficha,Delantero,rojas,1.0,5
+22600,16,2026-12-13 14:00,Valencia,visitante,Blázquez,ficha,Delantero,titular,0.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Leo Román,ficha,Portero,titular,1.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Leo Román,ficha,Portero,nota_cronista,7.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Leo Román,ficha,Portero,nota_sofascore,7.3,5
+22601,16,2026-12-13 16:15,Deportivo,local,Leo Román,ficha,Portero,min,90.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Giménez,ficha,Defensa,titular,1.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Giménez,ficha,Defensa,nota_cronista,7.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Giménez,ficha,Defensa,nota_sofascore,8.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Giménez,ficha,Defensa,min,90.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Giménez,ficha,Defensa,amarillas,1.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Altimira,ficha,Defensa,titular,1.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Altimira,ficha,Defensa,nota_cronista,7.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Altimira,ficha,Defensa,nota_sofascore,7.4,5
+22601,16,2026-12-13 16:15,Deportivo,local,Altimira,ficha,Defensa,min,90.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Quagliata,ficha,Defensa,titular,1.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Quagliata,ficha,Defensa,nota_cronista,7.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Quagliata,ficha,Defensa,nota_sofascore,6.5,5
+22601,16,2026-12-13 16:15,Deportivo,local,Quagliata,ficha,Defensa,min,90.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Loureiro,ficha,Defensa,titular,1.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Loureiro,ficha,Defensa,nota_cronista,8.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Loureiro,ficha,Defensa,nota_sofascore,7.2,5
+22601,16,2026-12-13 16:15,Deportivo,local,Loureiro,ficha,Defensa,min,90.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Loureiro,ficha,Defensa,asis,1.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Loureiro,ficha,Defensa,asis_sg,1.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Mario,ficha,Mediocampista,titular,1.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Mario,ficha,Mediocampista,nota_cronista,6.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Mario,ficha,Mediocampista,nota_sofascore,6.8,5
+22601,16,2026-12-13 16:15,Deportivo,local,Mario,ficha,Mediocampista,min,72.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Casadó,ficha,Mediocampista,titular,1.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Casadó,ficha,Mediocampista,nota_cronista,6.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Casadó,ficha,Mediocampista,nota_sofascore,6.9,5
+22601,16,2026-12-13 16:15,Deportivo,local,Casadó,ficha,Mediocampista,min,67.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Amatucci,ficha,Mediocampista,titular,1.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Amatucci,ficha,Mediocampista,nota_cronista,7.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Amatucci,ficha,Mediocampista,nota_sofascore,7.1,5
+22601,16,2026-12-13 16:15,Deportivo,local,Amatucci,ficha,Mediocampista,min,88.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Aubameyang,ficha,Delantero,titular,1.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Aubameyang,ficha,Delantero,nota_cronista,6.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Aubameyang,ficha,Delantero,nota_sofascore,6.2,5
+22601,16,2026-12-13 16:15,Deportivo,local,Aubameyang,ficha,Delantero,min,90.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Mella,ficha,Mediocampista,titular,1.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Mella,ficha,Mediocampista,nota_cronista,7.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Mella,ficha,Mediocampista,nota_sofascore,6.9,5
+22601,16,2026-12-13 16:15,Deportivo,local,Mella,ficha,Mediocampista,min,88.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Bil Nsongo,ficha,Delantero,titular,1.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Bil Nsongo,ficha,Delantero,nota_cronista,8.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Bil Nsongo,ficha,Delantero,nota_sofascore,7.5,5
+22601,16,2026-12-13 16:15,Deportivo,local,Bil Nsongo,ficha,Delantero,min,73.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Bil Nsongo,ficha,Delantero,goles,1.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Álvaro,ficha,Portero,titular,0.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Ximo,ficha,Defensa,titular,0.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Angeliño,ficha,Defensa,titular,0.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Comas,ficha,Defensa,titular,0.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Noubi,ficha,Defensa,titular,0.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Riki,ficha,Mediocampista,titular,0.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Riki,ficha,Mediocampista,min,2.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Luismi,ficha,Mediocampista,titular,0.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Luismi,ficha,Mediocampista,nota_cronista,6.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Luismi,ficha,Mediocampista,nota_sofascore,6.5,5
+22601,16,2026-12-13 16:15,Deportivo,local,Luismi,ficha,Mediocampista,min,23.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Luismi,ficha,Mediocampista,amarillas,1.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Villares,ficha,Mediocampista,titular,0.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Villares,ficha,Mediocampista,nota_cronista,5.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Villares,ficha,Mediocampista,nota_sofascore,6.4,5
+22601,16,2026-12-13 16:15,Deportivo,local,Villares,ficha,Mediocampista,min,18.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Asp Jensen,ficha,Mediocampista,titular,0.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,A. Traoré,ficha,Delantero,titular,0.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,A. Traoré,ficha,Delantero,min,2.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Yeremay,ficha,Delantero,titular,0.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Yeremay,ficha,Delantero,nota_cronista,5.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Yeremay,ficha,Delantero,nota_sofascore,6.8,5
+22601,16,2026-12-13 16:15,Deportivo,local,Yeremay,ficha,Delantero,min,17.0,5
+22601,16,2026-12-13 16:15,Deportivo,local,Eddahchouri,ficha,Delantero,titular,0.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Unai Simón,ficha,Portero,titular,1.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Unai Simón,ficha,Portero,nota_cronista,4.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Unai Simón,ficha,Portero,nota_sofascore,6.2,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Unai Simón,ficha,Portero,min,90.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Laporte,ficha,Defensa,titular,1.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Laporte,ficha,Defensa,nota_cronista,6.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Laporte,ficha,Defensa,nota_sofascore,6.7,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Laporte,ficha,Defensa,min,90.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Yuri,ficha,Defensa,titular,1.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Yuri,ficha,Defensa,nota_cronista,7.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Yuri,ficha,Defensa,nota_sofascore,7.7,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Yuri,ficha,Defensa,min,90.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Areso,ficha,Defensa,titular,1.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Areso,ficha,Defensa,nota_cronista,6.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Areso,ficha,Defensa,nota_sofascore,6.3,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Areso,ficha,Defensa,min,63.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Paredes,ficha,Defensa,titular,1.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Paredes,ficha,Defensa,nota_cronista,6.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Paredes,ficha,Defensa,nota_sofascore,6.4,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Paredes,ficha,Defensa,min,63.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Paredes,ficha,Defensa,amarillas,1.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,R. de Galarreta,ficha,Mediocampista,titular,1.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,R. de Galarreta,ficha,Mediocampista,nota_cronista,8.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,R. de Galarreta,ficha,Mediocampista,nota_sofascore,8.1,5
+22601,16,2026-12-13 16:15,Athletic,visitante,R. de Galarreta,ficha,Mediocampista,min,90.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Berenguer,ficha,Mediocampista,titular,1.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Berenguer,ficha,Mediocampista,nota_cronista,7.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Berenguer,ficha,Mediocampista,nota_sofascore,6.7,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Berenguer,ficha,Mediocampista,min,90.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Sancet,ficha,Mediocampista,titular,1.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Sancet,ficha,Mediocampista,nota_cronista,7.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Sancet,ficha,Mediocampista,nota_sofascore,6.7,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Sancet,ficha,Mediocampista,min,90.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Prados,ficha,Mediocampista,titular,1.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Prados,ficha,Mediocampista,nota_cronista,6.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Prados,ficha,Mediocampista,nota_sofascore,6.4,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Prados,ficha,Mediocampista,min,63.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,I. Williams,ficha,Delantero,titular,1.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,I. Williams,ficha,Delantero,nota_cronista,5.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,I. Williams,ficha,Delantero,nota_sofascore,6.2,5
+22601,16,2026-12-13 16:15,Athletic,visitante,I. Williams,ficha,Delantero,min,77.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,N. Williams,ficha,Delantero,titular,1.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,N. Williams,ficha,Delantero,nota_cronista,7.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,N. Williams,ficha,Delantero,nota_sofascore,6.9,5
+22601,16,2026-12-13 16:15,Athletic,visitante,N. Williams,ficha,Delantero,min,90.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Padilla,ficha,Portero,titular,0.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Yeray,ficha,Defensa,titular,0.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Vivian,ficha,Defensa,titular,0.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Rincón,ficha,Defensa,titular,0.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Johaneko,ficha,Defensa,titular,0.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Navarro,ficha,Mediocampista,titular,0.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Navarro,ficha,Mediocampista,nota_cronista,6.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Navarro,ficha,Mediocampista,nota_sofascore,6.8,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Navarro,ficha,Mediocampista,min,27.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Serrano,ficha,Mediocampista,titular,0.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Jauregizar,ficha,Mediocampista,titular,0.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Canales,ficha,Mediocampista,titular,0.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Canales,ficha,Mediocampista,nota_cronista,6.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Canales,ficha,Mediocampista,nota_sofascore,6.9,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Canales,ficha,Mediocampista,min,27.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Rego,ficha,Mediocampista,titular,0.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Rego,ficha,Mediocampista,nota_cronista,6.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Rego,ficha,Mediocampista,nota_sofascore,6.9,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Rego,ficha,Mediocampista,min,27.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Djaló,ficha,Delantero,titular,0.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Sannadi,ficha,Delantero,titular,0.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Sannadi,ficha,Delantero,nota_cronista,5.0,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Sannadi,ficha,Delantero,nota_sofascore,6.4,5
+22601,16,2026-12-13 16:15,Athletic,visitante,Sannadi,ficha,Delantero,min,13.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Remiro,ficha,Portero,titular,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Remiro,ficha,Portero,nota_cronista,8.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Remiro,ficha,Portero,nota_sofascore,8.4,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Remiro,ficha,Portero,min,90.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Aihen,ficha,Defensa,titular,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Aihen,ficha,Defensa,nota_cronista,7.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Aihen,ficha,Defensa,nota_sofascore,7.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Aihen,ficha,Defensa,min,90.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Aihen,ficha,Defensa,amarillas,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Jon Martín,ficha,Defensa,titular,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Jon Martín,ficha,Defensa,nota_cronista,7.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Jon Martín,ficha,Defensa,nota_sofascore,7.4,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Jon Martín,ficha,Defensa,min,90.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Aramburu,ficha,Defensa,titular,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Aramburu,ficha,Defensa,nota_cronista,7.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Aramburu,ficha,Defensa,nota_sofascore,7.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Aramburu,ficha,Defensa,min,90.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,M. Sarr,ficha,Defensa,titular,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,M. Sarr,ficha,Defensa,nota_cronista,7.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,M. Sarr,ficha,Defensa,nota_sofascore,6.7,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,M. Sarr,ficha,Defensa,min,45.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,M. Sarr,ficha,Defensa,amarillas,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Carlos Soler,ficha,Mediocampista,titular,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Carlos Soler,ficha,Mediocampista,nota_cronista,9.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Carlos Soler,ficha,Mediocampista,nota_sofascore,8.5,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Carlos Soler,ficha,Mediocampista,min,89.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Carlos Soler,ficha,Mediocampista,goles,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Carlos Soler,ficha,Mediocampista,amarillas,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Carlos Soler,ficha,Mediocampista,tiros,3.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Kubo,ficha,Mediocampista,titular,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Kubo,ficha,Mediocampista,nota_cronista,7.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Kubo,ficha,Mediocampista,nota_sofascore,6.5,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Kubo,ficha,Mediocampista,min,90.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Gorrotxategi,ficha,Mediocampista,titular,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Gorrotxategi,ficha,Mediocampista,nota_cronista,7.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Gorrotxategi,ficha,Mediocampista,nota_sofascore,6.9,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Gorrotxategi,ficha,Mediocampista,min,64.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Gorrotxategi,ficha,Mediocampista,amarillas,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Ochieng,ficha,Mediocampista,titular,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Ochieng,ficha,Mediocampista,nota_cronista,7.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Ochieng,ficha,Mediocampista,nota_sofascore,7.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Ochieng,ficha,Mediocampista,min,64.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Oyarzabal,ficha,Delantero,titular,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Oyarzabal,ficha,Delantero,nota_cronista,8.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Oyarzabal,ficha,Delantero,nota_sofascore,7.5,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Oyarzabal,ficha,Delantero,min,89.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Oyarzabal,ficha,Delantero,goles,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Oyarzabal,ficha,Delantero,asis_sg,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Óskarsson,ficha,Delantero,titular,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Óskarsson,ficha,Delantero,nota_cronista,8.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Óskarsson,ficha,Delantero,nota_sofascore,6.9,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Óskarsson,ficha,Delantero,min,90.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Óskarsson,ficha,Delantero,asis,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Marrero,ficha,Portero,titular,0.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Folgado,ficha,Portero,titular,0.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Sergio Gómez,ficha,Defensa,titular,0.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Pacheco,ficha,Defensa,titular,0.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Pacheco,ficha,Defensa,nota_cronista,7.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Pacheco,ficha,Defensa,nota_sofascore,7.2,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Pacheco,ficha,Defensa,min,45.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Fort,ficha,Defensa,titular,0.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Dani Díaz,ficha,Defensa,titular,0.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Beitia,ficha,Defensa,titular,0.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Herrera,ficha,Mediocampista,titular,0.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Herrera,ficha,Mediocampista,nota_cronista,6.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Herrera,ficha,Mediocampista,nota_sofascore,6.7,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Herrera,ficha,Mediocampista,min,26.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,L. Sucic,ficha,Mediocampista,titular,0.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,L. Sucic,ficha,Mediocampista,min,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,L. Sucic,ficha,Mediocampista,amarillas,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Turrientes,ficha,Mediocampista,titular,0.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Turrientes,ficha,Mediocampista,min,1.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Zakharyan,ficha,Mediocampista,titular,0.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Marín,ficha,Mediocampista,titular,0.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Marín,ficha,Mediocampista,nota_cronista,6.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Marín,ficha,Mediocampista,nota_sofascore,6.4,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Marín,ficha,Mediocampista,min,26.0,5
+22608,16,2026-12-13 18:30,Real Sociedad,local,Guedes,ficha,Delantero,titular,0.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Soria,ficha,Portero,titular,1.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Soria,ficha,Portero,nota_cronista,7.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Soria,ficha,Portero,nota_sofascore,7.3,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Soria,ficha,Portero,min,90.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Mojica,ficha,Defensa,titular,1.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Mojica,ficha,Defensa,nota_cronista,4.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Mojica,ficha,Defensa,nota_sofascore,5.8,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Mojica,ficha,Defensa,min,90.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Gudelj,ficha,Mediocampista,titular,1.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Gudelj,ficha,Mediocampista,nota_cronista,6.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Gudelj,ficha,Mediocampista,nota_sofascore,6.8,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Gudelj,ficha,Mediocampista,min,90.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Gudelj,ficha,Mediocampista,asis_sg,1.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Gudelj,ficha,Mediocampista,amarillas,1.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Andrés García,ficha,Defensa,titular,1.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Andrés García,ficha,Defensa,nota_cronista,5.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Andrés García,ficha,Defensa,nota_sofascore,6.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Andrés García,ficha,Defensa,min,90.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Romero,ficha,Defensa,titular,1.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Romero,ficha,Defensa,nota_cronista,4.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Romero,ficha,Defensa,nota_sofascore,6.4,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Romero,ficha,Defensa,min,90.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Romero,ficha,Defensa,amarillas,1.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Francho,ficha,Mediocampista,titular,1.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Francho,ficha,Mediocampista,nota_cronista,5.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Francho,ficha,Mediocampista,nota_sofascore,6.7,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Francho,ficha,Mediocampista,min,90.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Terrats,ficha,Mediocampista,titular,1.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Terrats,ficha,Mediocampista,nota_cronista,5.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Terrats,ficha,Mediocampista,nota_sofascore,6.7,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Terrats,ficha,Mediocampista,min,21.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Mario Martín,ficha,Mediocampista,titular,1.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Mario Martín,ficha,Mediocampista,nota_cronista,5.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Mario Martín,ficha,Mediocampista,nota_sofascore,6.8,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Mario Martín,ficha,Mediocampista,min,73.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Enes Ünal,ficha,Delantero,titular,1.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Enes Ünal,ficha,Delantero,nota_cronista,5.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Enes Ünal,ficha,Delantero,nota_sofascore,7.2,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Enes Ünal,ficha,Delantero,min,90.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Satriano,ficha,Delantero,titular,1.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Satriano,ficha,Delantero,nota_cronista,6.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Satriano,ficha,Delantero,nota_sofascore,6.7,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Satriano,ficha,Delantero,min,72.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Satriano,ficha,Delantero,amarillas,1.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Iván Azón,ficha,Delantero,titular,1.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Iván Azón,ficha,Delantero,nota_cronista,5.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Iván Azón,ficha,Delantero,nota_sofascore,6.6,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Iván Azón,ficha,Delantero,min,80.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Ferrer,diego-ferrer,Portero,titular,0.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Letácek,ficha,Portero,titular,0.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Abqar,ficha,Defensa,titular,0.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Abqar,ficha,Defensa,nota_cronista,5.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Abqar,ficha,Defensa,nota_sofascore,6.9,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Abqar,ficha,Defensa,min,17.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Sazonov,ficha,Defensa,titular,0.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Valou,ficha,Defensa,titular,0.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Davinchi,ficha,Defensa,titular,0.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Davinchi,ficha,Defensa,nota_cronista,4.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Davinchi,ficha,Defensa,nota_sofascore,6.7,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Davinchi,ficha,Defensa,min,67.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Davinchi,ficha,Defensa,rojas,1.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Risco,ficha,Mediocampista,titular,0.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Risco,ficha,Mediocampista,nota_cronista,5.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Risco,ficha,Mediocampista,nota_sofascore,6.5,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Risco,ficha,Mediocampista,min,18.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Mayoral,ficha,Delantero,titular,0.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Mayoral,ficha,Delantero,nota_cronista,5.0,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Mayoral,ficha,Delantero,nota_sofascore,6.5,5
+22608,16,2026-12-13 18:30,Getafe,visitante,Mayoral,ficha,Delantero,min,10.0,5
