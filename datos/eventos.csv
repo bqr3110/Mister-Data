@@ -24233,3 +24233,318 @@ partido,jornada,fecha,equipo,lado,jugador,slug,posicion,evento,cantidad,v
 22618,17,2026-12-19 14:00,Racing,visitante,Villalibre,ficha,Delantero,titular,0.0,5
 22618,17,2026-12-19 14:00,Racing,visitante,Arana,ficha,Delantero,titular,0.0,5
 22618,17,2026-12-19 14:00,Racing,visitante,Guliashvili,ficha,Delantero,titular,0.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Herrera,ficha,Portero,titular,1.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Herrera,ficha,Portero,nota_cronista,6.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Herrera,ficha,Portero,nota_sofascore,6.3,5
+22616,17,2026-12-19 18:30,Osasuna,local,Herrera,ficha,Portero,min,90.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Diego Rico,ficha,Defensa,titular,1.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Diego Rico,ficha,Defensa,nota_cronista,6.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Diego Rico,ficha,Defensa,nota_sofascore,7.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Diego Rico,ficha,Defensa,min,90.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Diego Rico,ficha,Defensa,amarillas,1.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Catena,ficha,Defensa,titular,1.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Catena,ficha,Defensa,nota_cronista,5.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Catena,ficha,Defensa,nota_sofascore,6.4,5
+22616,17,2026-12-19 18:30,Osasuna,local,Catena,ficha,Defensa,min,90.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Boyomo,ficha,Defensa,titular,1.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Boyomo,ficha,Defensa,nota_cronista,4.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Boyomo,ficha,Defensa,nota_sofascore,5.3,5
+22616,17,2026-12-19 18:30,Osasuna,local,Boyomo,ficha,Defensa,min,45.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Boyomo,ficha,Defensa,rojas,1.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Rosier,ficha,Defensa,titular,1.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Rosier,ficha,Defensa,nota_cronista,7.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Rosier,ficha,Defensa,nota_sofascore,6.8,5
+22616,17,2026-12-19 18:30,Osasuna,local,Rosier,ficha,Defensa,min,90.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Rosier,ficha,Defensa,asis_sg,1.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Rubén G.,ficha,Mediocampista,titular,1.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Rubén G.,ficha,Mediocampista,nota_cronista,7.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Rubén G.,ficha,Mediocampista,nota_sofascore,6.7,5
+22616,17,2026-12-19 18:30,Osasuna,local,Rubén G.,ficha,Mediocampista,min,71.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Moi Gómez,ficha,Mediocampista,titular,1.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Moi Gómez,ficha,Mediocampista,nota_cronista,6.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Moi Gómez,ficha,Mediocampista,nota_sofascore,6.7,5
+22616,17,2026-12-19 18:30,Osasuna,local,Moi Gómez,ficha,Mediocampista,min,45.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Oroz,ficha,Mediocampista,titular,1.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Oroz,ficha,Mediocampista,nota_cronista,7.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Oroz,ficha,Mediocampista,nota_sofascore,7.5,5
+22616,17,2026-12-19 18:30,Osasuna,local,Oroz,ficha,Mediocampista,min,90.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Oroz,ficha,Mediocampista,goles,1.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Oroz,ficha,Mediocampista,amarillas,1.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Oroz,ficha,Mediocampista,tiros,2.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Moncayola,ficha,Mediocampista,titular,1.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Moncayola,ficha,Mediocampista,nota_cronista,6.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Moncayola,ficha,Mediocampista,nota_sofascore,6.2,5
+22616,17,2026-12-19 18:30,Osasuna,local,Moncayola,ficha,Mediocampista,min,83.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Moncayola,ficha,Mediocampista,amarillas,1.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Raul Moro,ficha,Mediocampista,titular,1.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Raul Moro,ficha,Mediocampista,nota_cronista,6.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Raul Moro,ficha,Mediocampista,nota_sofascore,6.4,5
+22616,17,2026-12-19 18:30,Osasuna,local,Raul Moro,ficha,Mediocampista,min,71.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Budimir,ficha,Delantero,titular,1.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Budimir,ficha,Delantero,nota_cronista,6.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Budimir,ficha,Delantero,nota_sofascore,6.6,5
+22616,17,2026-12-19 18:30,Osasuna,local,Budimir,ficha,Delantero,min,83.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Budimir,ficha,Delantero,amarillas,1.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Rafa,ficha,Portero,titular,0.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Herrando,ficha,Defensa,titular,0.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Herrando,ficha,Defensa,nota_cronista,6.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Herrando,ficha,Defensa,nota_sofascore,6.5,5
+22616,17,2026-12-19 18:30,Osasuna,local,Herrando,ficha,Defensa,min,45.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Bretones,ficha,Defensa,titular,0.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Arguibide,ficha,Defensa,titular,0.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Arguibide,ficha,Defensa,nota_sofascore,6.6,5
+22616,17,2026-12-19 18:30,Osasuna,local,Arguibide,ficha,Defensa,min,7.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Unai Santos,ficha,Defensa,titular,0.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Yeboah,ficha,Defensa,titular,0.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Torró,ficha,Mediocampista,titular,0.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Torró,ficha,Mediocampista,nota_cronista,5.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Torró,ficha,Mediocampista,nota_sofascore,6.9,5
+22616,17,2026-12-19 18:30,Osasuna,local,Torró,ficha,Mediocampista,min,19.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Kike Barja,ficha,Mediocampista,titular,0.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Kike Barja,ficha,Mediocampista,nota_cronista,6.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Kike Barja,ficha,Mediocampista,nota_sofascore,6.8,5
+22616,17,2026-12-19 18:30,Osasuna,local,Kike Barja,ficha,Mediocampista,min,19.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Dubasin,ficha,Mediocampista,titular,0.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Iker Muñoz,ficha,Mediocampista,titular,0.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Osambela,ficha,Mediocampista,titular,0.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Echegoyen,ficha,Mediocampista,titular,0.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Raúl García,ficha,Delantero,titular,0.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Raúl García,ficha,Delantero,nota_sofascore,6.6,5
+22616,17,2026-12-19 18:30,Osasuna,local,Raúl García,ficha,Delantero,min,7.0,5
+22616,17,2026-12-19 18:30,Osasuna,local,Del Castillo,ficha,Delantero,titular,0.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Luiz Junior,ficha,Portero,titular,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Luiz Junior,ficha,Portero,nota_cronista,3.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Luiz Junior,ficha,Portero,nota_sofascore,7.2,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Luiz Junior,ficha,Portero,min,90.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,S. Cardona,ficha,Defensa,titular,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,S. Cardona,ficha,Defensa,nota_cronista,7.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,S. Cardona,ficha,Defensa,nota_sofascore,7.6,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,S. Cardona,ficha,Defensa,min,90.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,S. Cardona,ficha,Defensa,asis,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,S. Cardona,ficha,Defensa,asis_sg,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Romero,ficha,Defensa,titular,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Romero,ficha,Defensa,nota_cronista,7.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Romero,ficha,Defensa,nota_sofascore,7.6,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Romero,ficha,Defensa,min,58.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Romero,ficha,Defensa,goles,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Mouriño,ficha,Defensa,titular,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Mouriño,ficha,Defensa,nota_cronista,7.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Mouriño,ficha,Defensa,nota_sofascore,7.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Mouriño,ficha,Defensa,min,90.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Logan Costa,ficha,Defensa,titular,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Logan Costa,ficha,Defensa,nota_cronista,7.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Logan Costa,ficha,Defensa,nota_sofascore,7.2,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Logan Costa,ficha,Defensa,min,90.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Logan Costa,ficha,Defensa,amarillas,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Freeman,ficha,Defensa,titular,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Freeman,ficha,Defensa,nota_cronista,7.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Freeman,ficha,Defensa,nota_sofascore,7.2,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Freeman,ficha,Defensa,min,86.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Freeman,ficha,Defensa,amarillas,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Comesaña,ficha,Mediocampista,titular,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Comesaña,ficha,Mediocampista,nota_cronista,6.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Comesaña,ficha,Mediocampista,nota_sofascore,7.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Comesaña,ficha,Mediocampista,min,67.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Comesaña,ficha,Mediocampista,amarillas,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Pape Gueye,ficha,Mediocampista,titular,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Pape Gueye,ficha,Mediocampista,nota_cronista,8.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Pape Gueye,ficha,Mediocampista,nota_sofascore,7.9,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Pape Gueye,ficha,Mediocampista,min,90.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Moleiro,ficha,Mediocampista,titular,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Moleiro,ficha,Mediocampista,nota_cronista,5.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Moleiro,ficha,Mediocampista,nota_sofascore,6.5,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Moleiro,ficha,Mediocampista,min,67.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Pépé,ficha,Delantero,titular,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Pépé,ficha,Delantero,nota_cronista,8.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Pépé,ficha,Delantero,nota_sofascore,7.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Pépé,ficha,Delantero,min,58.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Pépé,ficha,Delantero,asis,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Pépé,ficha,Delantero,asis_sg,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Pépé,ficha,Delantero,amarillas,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Mikautadze,ficha,Delantero,titular,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Mikautadze,ficha,Delantero,nota_cronista,9.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Mikautadze,ficha,Delantero,nota_sofascore,8.5,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Mikautadze,ficha,Delantero,min,90.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Mikautadze,ficha,Delantero,goles,2.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Mikautadze,ficha,Delantero,tiros,5.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Gulacsi,ficha,Portero,titular,0.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Rubén Gómez,ficha,Portero,titular,0.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Foyth,ficha,Defensa,titular,0.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Foyth,ficha,Defensa,nota_sofascore,6.9,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Foyth,ficha,Defensa,min,4.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Pau Navarro,ficha,Defensa,titular,0.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Carlos Macià,ficha,Mediocampista,titular,0.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Carlos Macià,ficha,Mediocampista,nota_cronista,6.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Carlos Macià,ficha,Mediocampista,nota_sofascore,6.6,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Carlos Macià,ficha,Mediocampista,min,23.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Thiam,cheikh-thiam,Mediocampista,titular,0.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Nizar,nizar-el-jmili,Mediocampista,titular,0.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Nizar,nizar-el-jmili,Mediocampista,min,23.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Nizar,nizar-el-jmili,Mediocampista,asis_sg,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Gerard,ficha,Delantero,titular,0.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Gerard,ficha,Delantero,nota_cronista,7.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Gerard,ficha,Delantero,nota_sofascore,6.7,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Gerard,ficha,Delantero,min,32.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Gerard,ficha,Delantero,asis_sg,1.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Ayoze,ficha,Delantero,titular,0.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Ayoze,ficha,Delantero,nota_cronista,5.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Ayoze,ficha,Delantero,nota_sofascore,6.2,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Ayoze,ficha,Delantero,min,32.0,5
+22616,17,2026-12-19 18:30,Villarreal,visitante,Oluwaseyi,ficha,Delantero,titular,0.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Dimitrievski,ficha,Portero,titular,1.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Dimitrievski,ficha,Portero,nota_cronista,4.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Dimitrievski,ficha,Portero,nota_sofascore,7.9,5
+22619,17,2026-12-19 16:15,Valencia,local,Dimitrievski,ficha,Portero,min,90.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Gayà,ficha,Defensa,titular,1.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Gayà,ficha,Defensa,nota_cronista,4.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Gayà,ficha,Defensa,nota_sofascore,6.5,5
+22619,17,2026-12-19 16:15,Valencia,local,Gayà,ficha,Defensa,min,75.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Maffeo,ficha,Defensa,titular,1.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Maffeo,ficha,Defensa,nota_cronista,3.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Maffeo,ficha,Defensa,nota_sofascore,6.5,5
+22619,17,2026-12-19 16:15,Valencia,local,Maffeo,ficha,Defensa,min,58.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Copete,ficha,Defensa,titular,1.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Copete,ficha,Defensa,nota_cronista,2.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Copete,ficha,Defensa,nota_sofascore,5.9,5
+22619,17,2026-12-19 16:15,Valencia,local,Copete,ficha,Defensa,min,64.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Tárrega,ficha,Defensa,titular,1.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Tárrega,ficha,Defensa,nota_cronista,3.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Tárrega,ficha,Defensa,nota_sofascore,6.1,5
+22619,17,2026-12-19 16:15,Valencia,local,Tárrega,ficha,Defensa,min,90.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Tárrega,ficha,Defensa,amarillas,1.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Rioja,ficha,Mediocampista,titular,1.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Rioja,ficha,Mediocampista,nota_cronista,3.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Rioja,ficha,Mediocampista,nota_sofascore,6.3,5
+22619,17,2026-12-19 16:15,Valencia,local,Rioja,ficha,Mediocampista,min,57.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Rioja,ficha,Mediocampista,amarillas,1.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Guido,ficha,Mediocampista,titular,1.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Guido,ficha,Mediocampista,nota_cronista,3.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Guido,ficha,Mediocampista,nota_sofascore,6.8,5
+22619,17,2026-12-19 16:15,Valencia,local,Guido,ficha,Mediocampista,min,75.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Javi Guerra,ficha,Mediocampista,titular,1.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Javi Guerra,ficha,Mediocampista,nota_cronista,4.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Javi Guerra,ficha,Mediocampista,nota_sofascore,7.2,5
+22619,17,2026-12-19 16:15,Valencia,local,Javi Guerra,ficha,Mediocampista,min,90.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Javi Guerra,ficha,Mediocampista,asis_sg,1.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Javi Guerra,ficha,Mediocampista,amarillas,1.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Ugrinic,ficha,Mediocampista,titular,1.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Ugrinic,ficha,Mediocampista,nota_cronista,4.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Ugrinic,ficha,Mediocampista,nota_sofascore,6.6,5
+22619,17,2026-12-19 16:15,Valencia,local,Ugrinic,ficha,Mediocampista,min,90.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Danjuma,ficha,Delantero,titular,1.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Danjuma,ficha,Delantero,nota_cronista,3.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Danjuma,ficha,Delantero,nota_sofascore,6.4,5
+22619,17,2026-12-19 16:15,Valencia,local,Danjuma,ficha,Delantero,min,90.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Sadiq,ficha,Delantero,titular,1.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Sadiq,ficha,Delantero,nota_cronista,3.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Sadiq,ficha,Delantero,nota_sofascore,6.4,5
+22619,17,2026-12-19 16:15,Valencia,local,Sadiq,ficha,Delantero,min,90.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Sadiq,ficha,Delantero,amarillas,1.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Rivero,ficha,Portero,titular,0.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Van Oevelen,ficha,Portero,titular,0.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Foulquier,ficha,Defensa,titular,0.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Diakhaby,ficha,Defensa,titular,0.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Jesús Vázquez,ficha,Defensa,titular,0.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Jesús Vázquez,ficha,Defensa,nota_cronista,3.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Jesús Vázquez,ficha,Defensa,nota_sofascore,6.6,5
+22619,17,2026-12-19 16:15,Valencia,local,Jesús Vázquez,ficha,Defensa,min,15.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Arnau,ficha,Defensa,titular,0.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Arnau,ficha,Defensa,nota_cronista,3.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Arnau,ficha,Defensa,nota_sofascore,6.8,5
+22619,17,2026-12-19 16:15,Valencia,local,Arnau,ficha,Defensa,min,32.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Arnau,ficha,Defensa,amarillas,1.0,5
+22619,17,2026-12-19 16:15,Valencia,local,De Haas,ficha,Defensa,titular,0.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Pepelu,ficha,Mediocampista,titular,0.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Pepelu,ficha,Mediocampista,nota_cronista,3.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Pepelu,ficha,Mediocampista,nota_sofascore,6.5,5
+22619,17,2026-12-19 16:15,Valencia,local,Pepelu,ficha,Mediocampista,min,26.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Elliott,ficha,Mediocampista,titular,0.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Elliott,ficha,Mediocampista,nota_cronista,3.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Elliott,ficha,Mediocampista,nota_sofascore,6.7,5
+22619,17,2026-12-19 16:15,Valencia,local,Elliott,ficha,Mediocampista,min,15.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Otorbi,ficha,Delantero,titular,0.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Otorbi,ficha,Delantero,nota_cronista,3.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Otorbi,ficha,Delantero,nota_sofascore,6.3,5
+22619,17,2026-12-19 16:15,Valencia,local,Otorbi,ficha,Delantero,min,33.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Mayol,ficha,Mediocampista,titular,0.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Raba,ficha,Delantero,titular,0.0,5
+22619,17,2026-12-19 16:15,Valencia,local,Blázquez,ficha,Delantero,titular,0.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Fortuño,ficha,Portero,titular,1.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Fortuño,ficha,Portero,nota_cronista,9.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Fortuño,ficha,Portero,nota_sofascore,7.9,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Fortuño,ficha,Portero,min,90.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,El Hilali,ficha,Defensa,titular,1.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,El Hilali,ficha,Defensa,nota_cronista,8.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,El Hilali,ficha,Defensa,nota_sofascore,7.1,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,El Hilali,ficha,Defensa,min,90.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,El Hilali,ficha,Defensa,asis_sg,1.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Hartman,ficha,Defensa,titular,1.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Hartman,ficha,Defensa,nota_cronista,8.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Hartman,ficha,Defensa,nota_sofascore,6.9,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Hartman,ficha,Defensa,min,90.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Drkusic,ficha,Defensa,titular,1.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Drkusic,ficha,Defensa,nota_cronista,8.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Drkusic,ficha,Defensa,nota_sofascore,6.9,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Drkusic,ficha,Defensa,min,84.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Drkusic,ficha,Defensa,amarillas,1.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Hinojo,ficha,Defensa,titular,1.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Hinojo,ficha,Defensa,nota_cronista,8.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Hinojo,ficha,Defensa,nota_sofascore,6.9,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Hinojo,ficha,Defensa,min,90.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Riedel,ficha,Defensa,titular,1.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Riedel,ficha,Defensa,nota_cronista,8.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Riedel,ficha,Defensa,nota_sofascore,6.8,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Riedel,ficha,Defensa,min,90.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Edu Expósito,ficha,Mediocampista,titular,1.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Edu Expósito,ficha,Mediocampista,nota_cronista,9.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Edu Expósito,ficha,Mediocampista,nota_sofascore,7.7,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Edu Expósito,ficha,Mediocampista,min,73.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Lozano,ficha,Mediocampista,titular,1.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Lozano,ficha,Mediocampista,nota_cronista,8.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Lozano,ficha,Mediocampista,nota_sofascore,7.7,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Lozano,ficha,Mediocampista,min,90.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Bryan,ficha,Mediocampista,titular,1.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Bryan,ficha,Mediocampista,nota_cronista,9.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Bryan,ficha,Mediocampista,nota_sofascore,7.6,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Bryan,ficha,Mediocampista,min,73.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Bryan,ficha,Mediocampista,asis,1.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Bryan,ficha,Mediocampista,asis_sg,1.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Bryan,ficha,Mediocampista,tiros,2.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Javier Hernández,ficha,Mediocampista,titular,1.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Javier Hernández,ficha,Mediocampista,nota_cronista,8.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Javier Hernández,ficha,Mediocampista,nota_sofascore,7.4,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Javier Hernández,ficha,Mediocampista,min,80.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Roberto,ficha,Delantero,titular,1.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Roberto,ficha,Delantero,nota_cronista,9.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Roberto,ficha,Delantero,nota_sofascore,7.6,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Roberto,ficha,Delantero,min,80.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Roberto,ficha,Delantero,goles,1.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Dmitrovic,ficha,Portero,titular,0.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Serred,ficha,Portero,titular,0.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Cabrera,ficha,Defensa,titular,0.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Cabrera,ficha,Defensa,nota_cronista,5.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Cabrera,ficha,Defensa,nota_sofascore,6.8,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Cabrera,ficha,Defensa,min,6.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,U. Núñez,ficha,Defensa,titular,0.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Pere Milla,ficha,Delantero,titular,0.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Pere Milla,ficha,Delantero,nota_cronista,5.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Pere Milla,ficha,Delantero,nota_sofascore,7.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Pere Milla,ficha,Delantero,min,10.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Urko,ficha,Mediocampista,titular,0.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Urko,ficha,Mediocampista,nota_cronista,7.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Urko,ficha,Mediocampista,nota_sofascore,6.4,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Urko,ficha,Mediocampista,min,17.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Jofre,ficha,Mediocampista,titular,0.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Bauzà,ficha,Mediocampista,titular,0.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Álex Santiago,ficha,Mediocampista,titular,0.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Álex Santiago,ficha,Mediocampista,nota_cronista,7.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Álex Santiago,ficha,Mediocampista,nota_sofascore,6.5,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Álex Santiago,ficha,Mediocampista,min,17.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Puado,ficha,Delantero,titular,0.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Marcos,ficha,Delantero,titular,0.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Marcos,ficha,Delantero,nota_cronista,5.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Marcos,ficha,Delantero,nota_sofascore,6.4,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Marcos,ficha,Delantero,min,10.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Marcos,ficha,Delantero,amarillas,1.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Dolan,ficha,Delantero,titular,0.0,5
+22619,17,2026-12-19 16:15,Espanyol,visitante,Makar,makar-vladislavovich-kotovshchikov,Delantero,titular,0.0,5
