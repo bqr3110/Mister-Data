@@ -24163,3 +24163,73 @@ partido,jornada,fecha,equipo,lado,jugador,slug,posicion,evento,cantidad,v
 22607,16,2026-12-13 21:00,Osasuna,visitante,Del Castillo,ficha,Delantero,nota_cronista,5.0,5
 22607,16,2026-12-13 21:00,Osasuna,visitante,Del Castillo,ficha,Delantero,nota_sofascore,6.0,5
 22607,16,2026-12-13 21:00,Osasuna,visitante,Del Castillo,ficha,Delantero,min,32.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Vlachodimos,ficha,Portero,titular,1.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Vlachodimos,ficha,Portero,nota_sofascore,6.5,5
+22618,17,2026-12-19 14:00,Sevilla,local,Iglesias,ficha,Defensa,titular,1.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Iglesias,ficha,Defensa,nota_sofascore,6.8,5
+22618,17,2026-12-19 14:00,Sevilla,local,Iglesias,ficha,Defensa,asis_sg,1.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Kike Salas,ficha,Defensa,titular,1.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Kike Salas,ficha,Defensa,nota_sofascore,6.6,5
+22618,17,2026-12-19 14:00,Sevilla,local,Suazo,ficha,Defensa,titular,1.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Suazo,ficha,Defensa,nota_sofascore,6.5,5
+22618,17,2026-12-19 14:00,Sevilla,local,Castrín,ficha,Defensa,titular,1.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Castrín,ficha,Defensa,nota_sofascore,6.6,5
+22618,17,2026-12-19 14:00,Sevilla,local,Castrín,ficha,Defensa,asis_sg,1.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Guridi,ficha,Mediocampista,titular,1.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Guridi,ficha,Mediocampista,nota_sofascore,6.4,5
+22618,17,2026-12-19 14:00,Sevilla,local,Agoume,ficha,Mediocampista,titular,1.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Agoume,ficha,Mediocampista,nota_sofascore,6.7,5
+22618,17,2026-12-19 14:00,Sevilla,local,Félix Correia,ficha,Mediocampista,titular,1.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Félix Correia,ficha,Mediocampista,nota_sofascore,6.4,5
+22618,17,2026-12-19 14:00,Sevilla,local,Fofana,ficha,Mediocampista,titular,1.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Fofana,ficha,Mediocampista,nota_sofascore,7.4,5
+22618,17,2026-12-19 14:00,Sevilla,local,Vargas,ficha,Delantero,titular,1.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Vargas,ficha,Delantero,nota_sofascore,6.6,5
+22618,17,2026-12-19 14:00,Sevilla,local,Ure,ficha,Delantero,titular,1.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Ure,ficha,Delantero,nota_sofascore,6.7,5
+22618,17,2026-12-19 14:00,Sevilla,local,Ure,ficha,Delantero,goles,1.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Fran González,ficha,Portero,titular,0.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Toscano,carlos-toscano,Portero,titular,0.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Iker Muñoz,iker-munoz-1,Defensa,titular,0.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Julio Díaz,ficha,Defensa,titular,0.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Sangante,ficha,Defensa,titular,0.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Kpebane,tamiou-kpebane,Defensa,titular,0.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Adrián Pérez,adrian-perez-3,Defensa,titular,0.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Kochorashvili,ficha,Mediocampista,titular,0.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Manu Bueno,ficha,Mediocampista,titular,0.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Ejuke,ficha,Mediocampista,titular,0.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Scuri,marc-scuri,Mediocampista,titular,0.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Romero,ficha,Delantero,titular,0.0,5
+22618,17,2026-12-19 14:00,Sevilla,local,Stassin,ficha,Delantero,titular,0.0,5
+22618,17,2026-12-19 14:00,Racing,visitante,Agirrezabala,ficha,Portero,titular,1.0,5
+22618,17,2026-12-19 14:00,Racing,visitante,Agirrezabala,ficha,Portero,nota_sofascore,6.2,5
+22618,17,2026-12-19 14:00,Racing,visitante,Facu González,ficha,Defensa,titular,1.0,5
+22618,17,2026-12-19 14:00,Racing,visitante,Facu González,ficha,Defensa,nota_sofascore,6.4,5
+22618,17,2026-12-19 14:00,Racing,visitante,Belocian,ficha,Defensa,titular,1.0,5
+22618,17,2026-12-19 14:00,Racing,visitante,Belocian,ficha,Defensa,nota_sofascore,6.3,5
+22618,17,2026-12-19 14:00,Racing,visitante,Salinas,ficha,Defensa,titular,1.0,5
+22618,17,2026-12-19 14:00,Racing,visitante,Salinas,ficha,Defensa,nota_sofascore,6.3,5
+22618,17,2026-12-19 14:00,Racing,visitante,Pedro Felipe,ficha,Defensa,titular,1.0,5
+22618,17,2026-12-19 14:00,Racing,visitante,Pedro Felipe,ficha,Defensa,nota_sofascore,6.2,5
+22618,17,2026-12-19 14:00,Racing,visitante,Canales,ficha,Mediocampista,titular,1.0,5
+22618,17,2026-12-19 14:00,Racing,visitante,Canales,ficha,Mediocampista,nota_sofascore,6.5,5
+22618,17,2026-12-19 14:00,Racing,visitante,Iñigo Vicente,ficha,Mediocampista,titular,1.0,5
+22618,17,2026-12-19 14:00,Racing,visitante,Iñigo Vicente,ficha,Mediocampista,nota_sofascore,6.4,5
+22618,17,2026-12-19 14:00,Racing,visitante,Iván Martín,ficha,Mediocampista,titular,1.0,5
+22618,17,2026-12-19 14:00,Racing,visitante,Iván Martín,ficha,Mediocampista,nota_sofascore,6.7,5
+22618,17,2026-12-19 14:00,Racing,visitante,Almeida,ficha,Mediocampista,titular,1.0,5
+22618,17,2026-12-19 14:00,Racing,visitante,Almeida,ficha,Mediocampista,nota_sofascore,6.4,5
+22618,17,2026-12-19 14:00,Racing,visitante,Luque,ficha,Mediocampista,titular,1.0,5
+22618,17,2026-12-19 14:00,Racing,visitante,Luque,ficha,Mediocampista,nota_sofascore,6.7,5
+22618,17,2026-12-19 14:00,Racing,visitante,Zabiri,ficha,Delantero,titular,1.0,5
+22618,17,2026-12-19 14:00,Racing,visitante,Zabiri,ficha,Delantero,nota_sofascore,6.6,5
+22618,17,2026-12-19 14:00,Racing,visitante,Eriksson,ficha,Portero,titular,0.0,5
+22618,17,2026-12-19 14:00,Racing,visitante,Aarón,ficha,Defensa,titular,0.0,5
+22618,17,2026-12-19 14:00,Racing,visitante,Hernando,ficha,Defensa,titular,0.0,5
+22618,17,2026-12-19 14:00,Racing,visitante,Sainz-Maza,ficha,Mediocampista,titular,0.0,5
+22618,17,2026-12-19 14:00,Racing,visitante,Prati,ficha,Mediocampista,titular,0.0,5
+22618,17,2026-12-19 14:00,Racing,visitante,Castellanos,jorge-castellanos,Mediocampista,titular,0.0,5
+22618,17,2026-12-19 14:00,Racing,visitante,Hugo Pérez,hugo-perez-2,Mediocampista,titular,0.0,5
+22618,17,2026-12-19 14:00,Racing,visitante,Villalibre,ficha,Delantero,titular,0.0,5
+22618,17,2026-12-19 14:00,Racing,visitante,Arana,ficha,Delantero,titular,0.0,5
+22618,17,2026-12-19 14:00,Racing,visitante,Guliashvili,ficha,Delantero,titular,0.0,5
