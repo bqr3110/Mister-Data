@@ -24548,3 +24548,155 @@ partido,jornada,fecha,equipo,lado,jugador,slug,posicion,evento,cantidad,v
 22619,17,2026-12-19 16:15,Espanyol,visitante,Marcos,ficha,Delantero,amarillas,1.0,5
 22619,17,2026-12-19 16:15,Espanyol,visitante,Dolan,ficha,Delantero,titular,0.0,5
 22619,17,2026-12-19 16:15,Espanyol,visitante,Makar,makar-vladislavovich-kotovshchikov,Delantero,titular,0.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Joan Garcia,ficha,Portero,titular,1.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Joan Garcia,ficha,Portero,nota_cronista,7.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Joan Garcia,ficha,Portero,nota_sofascore,6.7,5
+22614,17,2026-12-19 21:00,Barcelona,local,Joan Garcia,ficha,Portero,min,63.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Koundé,ficha,Defensa,titular,1.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Koundé,ficha,Defensa,nota_cronista,7.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Koundé,ficha,Defensa,nota_sofascore,6.9,5
+22614,17,2026-12-19 21:00,Barcelona,local,Koundé,ficha,Defensa,min,90.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Eric Garcia,ficha,Defensa,titular,1.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Eric Garcia,ficha,Defensa,nota_cronista,8.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Eric Garcia,ficha,Defensa,nota_sofascore,7.6,5
+22614,17,2026-12-19 21:00,Barcelona,local,Eric Garcia,ficha,Defensa,min,90.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Eric Garcia,ficha,Defensa,asis_sg,1.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Cubarsí,ficha,Defensa,titular,1.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Cubarsí,ficha,Defensa,nota_cronista,7.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Cubarsí,ficha,Defensa,nota_sofascore,7.8,5
+22614,17,2026-12-19 21:00,Barcelona,local,Cubarsí,ficha,Defensa,min,90.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Martín,ficha,Defensa,titular,1.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Martín,ficha,Defensa,nota_cronista,4.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Martín,ficha,Defensa,nota_sofascore,5.7,5
+22614,17,2026-12-19 21:00,Barcelona,local,Martín,ficha,Defensa,min,38.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Martín,ficha,Defensa,rojas,1.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Olmo,ficha,Mediocampista,titular,1.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Olmo,ficha,Mediocampista,nota_cronista,7.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Olmo,ficha,Mediocampista,nota_sofascore,7.2,5
+22614,17,2026-12-19 21:00,Barcelona,local,Olmo,ficha,Mediocampista,min,72.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Rodri,ficha,Mediocampista,titular,1.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Rodri,ficha,Mediocampista,nota_cronista,8.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Rodri,ficha,Mediocampista,nota_sofascore,10.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Rodri,ficha,Mediocampista,min,90.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Rodri,ficha,Mediocampista,asis,1.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Rodri,ficha,Mediocampista,asis_sg,1.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Fermín,ficha,Mediocampista,titular,1.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Fermín,ficha,Mediocampista,nota_cronista,7.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Fermín,ficha,Mediocampista,nota_sofascore,7.2,5
+22614,17,2026-12-19 21:00,Barcelona,local,Fermín,ficha,Mediocampista,min,82.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Raphinha,ficha,Delantero,titular,1.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Raphinha,ficha,Delantero,nota_cronista,9.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Raphinha,ficha,Delantero,nota_sofascore,8.7,5
+22614,17,2026-12-19 21:00,Barcelona,local,Raphinha,ficha,Delantero,min,72.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Raphinha,ficha,Delantero,goles,2.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Raphinha,ficha,Delantero,asis,1.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Raphinha,ficha,Delantero,asis_sg,1.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Raphinha,ficha,Delantero,tiros,2.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Gordon,ficha,Delantero,titular,1.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Gordon,ficha,Delantero,nota_cronista,6.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Gordon,ficha,Delantero,nota_sofascore,7.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Gordon,ficha,Delantero,min,89.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Adeyemi,ficha,Delantero,titular,1.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Adeyemi,ficha,Delantero,nota_cronista,6.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Adeyemi,ficha,Delantero,nota_sofascore,6.3,5
+22614,17,2026-12-19 21:00,Barcelona,local,Adeyemi,ficha,Delantero,min,45.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Szczesny,ficha,Portero,titular,0.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Livakovic,ficha,Portero,titular,0.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Livakovic,ficha,Portero,nota_cronista,6.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Livakovic,ficha,Portero,nota_sofascore,7.5,5
+22614,17,2026-12-19 21:00,Barcelona,local,Livakovic,ficha,Portero,min,27.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Cancelo,ficha,Defensa,titular,0.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Cancelo,ficha,Defensa,nota_cronista,8.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Cancelo,ficha,Defensa,nota_sofascore,7.7,5
+22614,17,2026-12-19 21:00,Barcelona,local,Cancelo,ficha,Defensa,min,45.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Cancelo,ficha,Defensa,goles,1.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Balde,ficha,Defensa,titular,0.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Espart,ficha,Defensa,titular,0.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Espart,ficha,Defensa,nota_cronista,6.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Espart,ficha,Defensa,nota_sofascore,6.8,5
+22614,17,2026-12-19 21:00,Barcelona,local,Espart,ficha,Defensa,min,18.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Álex Campos,alex-campos-1,Defensa,titular,0.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Pedri,ficha,Mediocampista,titular,0.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Pedri,ficha,Mediocampista,nota_cronista,7.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Pedri,ficha,Mediocampista,nota_sofascore,7.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Pedri,ficha,Mediocampista,min,18.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Gavi,ficha,Mediocampista,titular,0.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Gavi,ficha,Mediocampista,min,1.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Bernal,ficha,Mediocampista,titular,0.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Fariñas,ficha,Mediocampista,titular,0.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Gabriel Jesús,ficha,Delantero,titular,0.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Gabriel Jesús,ficha,Delantero,nota_cronista,5.0,5
+22614,17,2026-12-19 21:00,Barcelona,local,Gabriel Jesús,ficha,Delantero,nota_sofascore,6.3,5
+22614,17,2026-12-19 21:00,Barcelona,local,Gabriel Jesús,ficha,Delantero,min,8.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Remiro,ficha,Portero,titular,1.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Remiro,ficha,Portero,nota_cronista,5.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Remiro,ficha,Portero,nota_sofascore,6.4,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Remiro,ficha,Portero,min,90.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Sergio Gómez,ficha,Defensa,titular,1.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Sergio Gómez,ficha,Defensa,nota_cronista,6.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Sergio Gómez,ficha,Defensa,nota_sofascore,6.3,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Sergio Gómez,ficha,Defensa,min,90.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Fort,ficha,Defensa,titular,1.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Fort,ficha,Defensa,nota_cronista,6.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Fort,ficha,Defensa,nota_sofascore,6.3,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Fort,ficha,Defensa,min,89.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Jon Martín,ficha,Defensa,titular,1.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Jon Martín,ficha,Defensa,nota_cronista,5.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Jon Martín,ficha,Defensa,nota_sofascore,6.6,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Jon Martín,ficha,Defensa,min,90.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Jon Martín,ficha,Defensa,amarillas,1.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,M. Sarr,ficha,Defensa,titular,1.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,M. Sarr,ficha,Defensa,nota_cronista,5.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,M. Sarr,ficha,Defensa,nota_sofascore,6.2,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,M. Sarr,ficha,Defensa,min,90.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Kubo,ficha,Mediocampista,titular,1.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Kubo,ficha,Mediocampista,nota_cronista,5.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Kubo,ficha,Mediocampista,nota_sofascore,6.6,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Kubo,ficha,Mediocampista,min,56.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,L. Sucic,ficha,Mediocampista,titular,1.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,L. Sucic,ficha,Mediocampista,nota_cronista,7.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,L. Sucic,ficha,Mediocampista,nota_sofascore,6.9,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,L. Sucic,ficha,Mediocampista,min,90.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,L. Sucic,ficha,Mediocampista,tiros,4.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Turrientes,ficha,Mediocampista,titular,1.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Turrientes,ficha,Mediocampista,nota_cronista,6.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Turrientes,ficha,Mediocampista,nota_sofascore,6.7,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Turrientes,ficha,Mediocampista,min,72.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Gorrotxategi,ficha,Mediocampista,titular,1.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Gorrotxategi,ficha,Mediocampista,nota_cronista,5.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Gorrotxategi,ficha,Mediocampista,nota_sofascore,6.4,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Gorrotxategi,ficha,Mediocampista,min,45.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Guedes,ficha,Delantero,titular,1.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Guedes,ficha,Delantero,nota_cronista,6.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Guedes,ficha,Delantero,nota_sofascore,6.8,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Guedes,ficha,Delantero,min,79.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Guedes,ficha,Delantero,asis_sg,1.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Oyarzabal,ficha,Delantero,titular,1.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Oyarzabal,ficha,Delantero,nota_cronista,6.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Oyarzabal,ficha,Delantero,nota_sofascore,6.5,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Oyarzabal,ficha,Delantero,min,89.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Marrero,ficha,Portero,titular,0.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Folgado,ficha,Portero,titular,0.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Zubeldia,ficha,Defensa,titular,0.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Aihen,ficha,Defensa,titular,0.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Pacheco,ficha,Defensa,titular,0.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Aramburu,ficha,Defensa,titular,0.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Aramburu,ficha,Defensa,min,1.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Dani Díaz,ficha,Mediocampista,titular,0.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Dani Díaz,ficha,Mediocampista,nota_cronista,5.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Dani Díaz,ficha,Mediocampista,nota_sofascore,6.7,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Carlos Soler,ficha,Mediocampista,titular,0.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Herrera,ficha,Mediocampista,titular,0.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Herrera,ficha,Mediocampista,nota_cronista,6.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Herrera,ficha,Mediocampista,nota_sofascore,6.5,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Herrera,ficha,Mediocampista,min,45.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Zakharyan,ficha,Mediocampista,titular,0.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Zakharyan,ficha,Mediocampista,nota_cronista,5.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Zakharyan,ficha,Mediocampista,nota_sofascore,6.7,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Zakharyan,ficha,Mediocampista,min,18.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Marín,ficha,Mediocampista,titular,0.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Aguirre,ficha,Mediocampista,titular,0.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Óskarsson,ficha,Delantero,titular,0.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Óskarsson,ficha,Delantero,nota_cronista,6.0,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Óskarsson,ficha,Delantero,nota_sofascore,6.5,5
+22614,17,2026-12-19 21:00,Real Sociedad,visitante,Óskarsson,ficha,Delantero,min,34.0,5
